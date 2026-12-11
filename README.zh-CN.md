@@ -41,7 +41,7 @@
 
 ## 多智能体形式化工程方法
 
-我们采用**“1 名协调者 + 5 名 Antigravity 子智能体 + 5 路 Codex CLI”**的混合协作架构，全流程执行严格的形式化质量闸门，全程保持 **0 罚分（0 strikes）**。完整方法论与踩坑记录见 [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)：
+我们采用**“1 名协调者 + 5 名 Antigravity 子智能体 + 5 路 Codex CLI”**的混合协作架构，全流程执行严格的形式化质量闸门，全程保持 **0 罚分（0 strikes）**。- 完整方法论与踩坑记录见 [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)，面向 arXiv（`cs.LO` / `math.NT`）与 AI4Math Workshop 的 LaTeX 论文初稿见 [`paper/main.tex`](paper/main.tex)。
 
 - **先排雷后编码（Triage-first）**：动笔前先做数学可行性、依赖闭包（$\le 32$ 社区模块）与常数归一化审计，及时对不可行目标诚实止损 `NO-GO`。
 - **最小导入极速编译**：独立引理仅导入精准 Mathlib 子模块，编译耗时从 `import Mathlib` 的 35–220 秒压缩至 **4–6 秒**，避免多进程并发导致的内存抖动。

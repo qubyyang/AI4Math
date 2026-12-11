@@ -121,6 +121,10 @@ AI4Math/
 ├── manifest.json              # Machine-readable metadata for all 25 proofs
 ├── docs/
 │   └── METHODOLOGY.md         # Multi-agent architecture & formalization findings
+├── paper/
+│   ├── main.tex               # arXiv / AI4Math Workshop LaTeX manuscript
+│   ├── references.bib         # BibTeX bibliography
+│   └── Makefile               # Build PDF & arXiv submission bundle
 └── lean/Conjectures/Goldbach/ # 25 verified Lean 4.36.0 proof modules
 ```
 

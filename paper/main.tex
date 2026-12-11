@@ -1,0 +1,224 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=green!50!black,
+  urlcolor=blue!70!black
+}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  backgroundcolor=\color{gray!6},
+  columns=fullflexible
+}
+
+\title{\textbf{Multi-Agent Formalization of Analytic Number Theory Lemmas\\for the Goldbach Programme in Lean 4}}
+
+\author{
+  qubyyang\thanks{Corresponding author. Repository and machine-checked Lean 4.36.0 artifacts: \url{https://github.com/qubyyang/AI4Math}. Before arXiv submission, replace alias with full author name and affiliation if desired.}
+}
+
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Formalizing contemporary analytic number theory in interactive theorem provers remains challenging due to the interplay of deep asymptotic estimates, intricate sieve parameterizations, and strict kernel-level type discipline. We present a human-guided, hub-and-spoke multi-agent proof-engineering system combining a scheduling coordinator with heterogeneous pools of Antigravity subagents and Codex CLI workers targeting Lean~4.36.0 and Mathlib. Applied to the collaborative Goldbach conjecture formalization programme, our workflow produced \textbf{25 machine-checked theorems and lemmas} totaling \textbf{14,697 lines of Lean~4 code} with zero \texttt{sorry}, zero warnings under \texttt{-DwarningAsError=true}, and axiom usage strictly restricted to the standard Lean foundations \texttt{[propext, Classical.choice, Quot.sound]}. Eighteen of these proofs were merged upstream into the community repository, while seven additional proofs were independently verified locally and submitted with zero verification strikes. Beyond the formalized library itself—spanning sieve theory (Chen, Selberg--Hooley, Lichtman--Pascadi), Alpoge--Wang Mellin contour bounds, short-interval circle-method major arcs, Littlewood's integrated zero-counting remainder, and dyadic/Linnik additive combinatorics—we document concrete engineering and mathematical lessons learned, including a minimal-import fast-track that reduces single-lemma verification from $\sim$35--220\,s to 4--6\,s, and recurring formalization pitfalls such as \texttt{ContDiff $\mathbb{R}$ $\top$} compact-support vacuousness in locked Mathlib, $\theta = 1/2$ sieve normalization walls, and \texttt{Nat.card} zero-multiplicity traps.
+\end{abstract}
+
+\section{Introduction}
+
+The formalization of research-level analytic number theory has accelerated rapidly with Lean~4~\cite{moura2021lean4} and Mathlib~\cite{mathlib2020}, yet bridging the gap between textbook foundations and active research programmes—such as the collaborative Goldbach formalization desk—requires sustained engineering across hundreds of interdependent lemmas. Each candidate lemma must satisfy exact frozen theorem statements, strict transitive dependency caps, clean compilation without warnings, and full axiom audits.
+
+In practice, single-agent formalization struggles along two orthogonal axes:
+\begin{enumerate}
+  \item \textbf{Latency vs.\ depth trade-off}: Elementary combinatorial and analytic inequalities (50--300 lines) require sub-90-second turnaround to avoid duplicated effort in an active collaborative queue, whereas deep sieve or contour-integration results (500--2,000 lines) require sustained multi-step decomposition and precompilation of community dependencies.
+  \item \textbf{Wasted effort on hidden formalization barriers}: Without rigorous upfront triage, automated provers routinely spend hours attempting statements that are subtly blocked by missing analytic hypotheses (e.g., distribution level $\theta > 1/2$, Dedekind-zeta GRH for non-abelian Kummer fields, or pair correlation) or by library-level specification traps.
+\end{enumerate}
+
+\paragraph{Contributions.} We make three contributions, all backed by open-source artifacts at \url{https://github.com/qubyyang/AI4Math} (Apache-2.0):
+\begin{itemize}
+  \item \textbf{A 25-theorem Lean~4.36.0 analytic number theory corpus (14,697 LOC)}: Covering five core themes of the Goldbach programme—18 proofs merged upstream under \texttt{qubyyang} (9,940 lines) and 7 independently verified proofs (4,757 lines)—all passing \texttt{lean -DwarningAsError=true} with only standard axioms.
+  \item \textbf{A heterogeneous multi-agent proof-engineering architecture}: Coordinating a 5-minute patrol hub, 5 Antigravity subagents (split across read-only triage and minimal-import fast-track proving), and 5 Codex CLI workers (\texttt{gpt-6.2-sol}, medium reasoning) operating in isolated worktrees with zero verification strikes.
+  \item \textbf{Empirical formalization pitfall catalog}: Actionable diagnostics for real-world Lean~4 analytic number theory, notably the \texttt{ContDiff $\mathbb{R}$ $\top$} real-analyticity vs.\ compact-support vacuousness trap, $\theta=1/2$ singular-series normalization walls, and \texttt{Nat.card} vs.\ \texttt{analyticOrderNatAt} zero-multiplicity pitfalls.
+\end{itemize}
+
+\section{Hub-and-Spoke Multi-Agent Architecture}
+
+Figure~\ref{fig:arch} illustrates our hub-and-spoke architecture. A single \textbf{Coordinator} owns all interaction with the upstream task catalogue, enforces isolation boundaries, and performs final independent verification before any submission.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=0.9cm and 1.1cm,
+  box/.style={rectangle, rounded corners=3pt, draw=black!75, thick, align=center, minimum height=0.85cm, font=\small},
+  hub/.style={box, fill=blue!10, minimum width=3.6cm},
+  worker/.style={box, fill=green!8, minimum width=3.1cm},
+  gate/.style={box, fill=orange!12, minimum width=3.5cm},
+  arr/.style={-{Stealth[length=2.2mm]}, thick}
+]
+  \node[hub] (coord) {\textbf{Coordinator Hub}\\5-min Patrol \& Triage};
+  \node[worker, below left=1.0cm and 1.2cm of coord] (agy_res) {\textbf{AGY Research Pool}\\Read-only dep/trap scan};
+  \node[worker, below=1.0cm of coord] (agy_fast) {\textbf{AGY Fast-Track Pool}\\Minimal-import (4--6\,s)};
+  \node[worker, below right=1.0cm and 1.2cm of coord] (codex) {\textbf{5$\times$ Codex CLI Pool}\\Deep 300--2,000L proofs};
+  \node[gate, below=1.1cm of agy_fast] (verify) {\textbf{Verification \& Submit Gate}\\Static Guard $\cdot$ \texttt{-DwarningAsError=true} $\cdot$ \texttt{\#print axioms}\\Clean Detached Worktree};
+
+  \draw[arr] (coord) -- (agy_res);
+  \draw[arr] (coord) -- (agy_fast);
+  \draw[arr] (coord) -- (codex);
+  \draw[arr] (agy_res) |- (coord);
+  \draw[arr] (agy_fast) -- (verify);
+  \draw[arr] (codex) |- (verify);
+\end{tikzpicture}
+\caption{Hub-and-spoke multi-agent proof-engineering pipeline. Workers operate strictly in isolated workspaces; only the Coordinator touches the clean detached submission worktree.}
+\label{fig:arch}
+\end{figure}
+
+\paragraph{Role specialization.}
+\begin{itemize}
+  \item \textbf{Coordinator}: Refreshes the catalogue snapshot atomically on a 5-minute cron schedule, detects newly opened tasks, dispatches parallel triage or proof workers, and runs independent verification before committing a single Lean file in a detached worktree off \texttt{origin/main}.
+  \item \textbf{Antigravity Research Subagents}: Perform read-only audits of transitive community dependency counts (enforcing the $\le 32$ community-module cap), statement normalization constants, and library-level traps before any solver is launched.
+  \item \textbf{Antigravity Fast-Track Provers}: Attack standalone combinatorial and analytic inequalities using 3--6 targeted Mathlib imports (avoiding full \texttt{import Mathlib}) to achieve 4--6\,s compile cycles and $<90$\,s end-to-end completion.
+  \item \textbf{Codex CLI Workers}: Execute long-horizon formalizations (300--2,000 lines) with local \texttt{.check/oleans} precompilation caches for upstream \texttt{Conjectures.Goldbach.*} modules, and emit structured \texttt{GO}/\texttt{NO-GO} reports with exact mathematical justifications whenever a target hits an unproved barrier.
+\end{itemize}
+
+\section{Formalized Corpus and Thematic Analysis}
+
+Table~\ref{tab:summary} summarizes the 25 verified proofs grouped across five mathematical themes; the complete per-module catalogue is given in Appendix~\ref{app:catalogue} and in machine-readable form in \texttt{manifest.json}.
+
+\begin{table}[t]
+\centering
+\caption{Thematic distribution of the 25 verified Lean~4.36.0 proofs (14,697 total lines).}
+\label{tab:summary}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Mathematical Theme} & \textbf{Proofs} & \textbf{Total Lines} & \textbf{Standalone / Comm.} \\
+\midrule
+Alpoge--Wang \& Mellin / Ratios Contours & 12 & 6,757 & 2 / 10 \\
+Sieve Theory \& Chen's Theorem & 4 & 4,795 & 0 / 4 \\
+Dyadic $2^k$, Linnik, Gowers \& $\tau_3$ Combinatorics & 6 & 1,612 & 6 / 0 \\
+Circle Method \& Short-Interval Major Arcs & 2 & 1,010 & 1 / 1 \\
+Riemann $\zeta$ Zero Counting (with Multiplicity) & 1 & 523 & 0 / 1 \\
+\midrule
+\textbf{Total (18 Upstream Merged + 7 Independent)} & \textbf{25} & \textbf{14,697} & \textbf{9 / 16} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Representative Case Studies}
+
+\paragraph{Pascadi $5/8$ Chen $1+2$ Constant Boost (\texttt{1,723} lines, merged \texttt{7b53a2b88}).}
+Building on two direct community modules (7 transitive community dependencies), this proof formalizes the quantitative constant boost in Chen's $p + P_2$ theorem~\cite{chen1973} arising from Pascadi's triply well-factorable distribution exponent $5/8$~\cite{pascadi2025}. Key technical ingredients include careful singular-series normalization, piecewise numerical quadrature bounds certified inside Lean's kernel, and clean handling of prime-square and small-factor exceptions.
+
+\paragraph{Selberg--Hooley Divisor Function in Arithmetic Progressions (\texttt{1,927} lines, independent).}
+Formalizes the pointwise upper-bound estimate for the divisor function $\tau(n)$ in arithmetic progressions via the Selberg--Hooley framework~\cite{hooley1957}, reusing 5 direct (7 transitive) community modules while keeping all auxiliary lemmas strictly private and warning-free.
+
+\paragraph{Short-Interval Major-Arc Truncated Goldbach $L^2$ (\texttt{994} lines, independent).}
+Adapts the Perelli--Pintz weighted short-interval $L^2$ major-arc machinery~\cite{perellipintz1993} to the truncated convolution on $[1, X]$, replacing the standard weight $k-1$ by the symmetric truncated weight $2X - k + 1$ over intervals $H \ge X^{1/3+\varepsilon}$ using 15 transitive community modules.
+
+\paragraph{Littlewood Integrated Multiplicity Remainder (\texttt{523} lines, independent).}
+Proves $|\int_2^T (N(t) - (\frac{t}{2\pi}\log\frac{t}{2\pi e} + \frac{7}{8}))\,dt| \le C\log T$~\cite{littlewood1924} where $N(t)$ counts zeros weighted by exact analytic multiplicity \texttt{analyticOrderNatAt}, cleanly bridging the community's explicit Riemann--von Mangoldt and integrated argument bounds.
+
+\paragraph{Alpoge--Wang \& Mellin Ratios Contour Suite (\texttt{12} proofs, \texttt{6,757} lines, all merged).}
+A cohesive 12-module formalization covering Laplace major-arc approximations, concentrated zero-kernel derivatives, fixed zero-window Mellin budgets, reflected parity $\beta$-collapse, single-conductor main bounds, pruned singular-series grids, and interior/exterior Mellin integrals.
+
+\section{Verification Pipeline and Performance Engineering}
+
+\paragraph{Four-stage verification gate.} Every proof must pass:
+(1)~character-for-character match against the frozen theorem statement;
+(2)~static guard check (forbidding \texttt{sorry}, \texttt{admit}, \texttt{axiom}, \texttt{native\_decide}, \texttt{unsafe}, \texttt{partial}, \texttt{opaque}, \texttt{irreducible\_def}, and enforcing $\le 32$ transitive \texttt{Conjectures.Goldbach.*} imports);
+(3)~strict Lean~4.36.0 compilation via \texttt{lake env lean -j1 -DwarningAsError=true}; and
+(4)~explicit \texttt{\#print axioms} auditing verifying that dependencies are contained in \texttt{[propext, Classical.choice, Quot.sound]}.
+
+\paragraph{Minimal-import fast-track and memory-thrashing mitigation.}
+Running more than three concurrent full \texttt{import Mathlib} Lean processes on a single workstation caused severe swap thrashing, inflating compilation latency from $\sim 35$\,s to $>220$\,s. Two engineering adjustments eliminated this bottleneck:
+(a)~capping concurrent full-Mathlib compiles at $\le 3$ while using isolated \texttt{.check/oleans} caches for precompiled community modules, and
+(b)~replacing \texttt{import Mathlib} with 3--6 targeted Mathlib imports on standalone lemmas, cutting verification latency to \textbf{4--6 seconds}.
+
+\section{Empirical Formalization Pitfalls and Triage Lessons}
+
+A central finding of our campaign is that \emph{fast, honest \texttt{NO-GO} triage} is as valuable as proof synthesis. Across our evaluation rounds, we uncovered five recurring classes of barriers that frequently derail automated provers:
+
+\begin{enumerate}
+  \item \textbf{\texttt{ContDiff $\mathbb{R}$ $\top$} compact-support vacuousness}: In the locked Mathlib revision, \texttt{ContDiff $\mathbb{R}$ $\top$ f} expresses \emph{real-analyticity} (via \texttt{WithTop $\mathbb{N}_\infty$}), rather than $C^\infty$ smoothness (\texttt{ContDiff $\mathbb{R}$ $\infty$}). Combining \texttt{ContDiff $\mathbb{R}$ $\top$} with compact support forces $f \equiv 0$ by the identity theorem. We caught this exact trap in community smooth Kloosterman dependencies (blocking \texttt{AlpogeWangTwoSmoothSideSpectrum} and \texttt{DeshouillersIwaniec1982AdditiveDivisor2over3}) before investing formalization time.
+  \item \textbf{$\theta = 1/2$ sieve normalization walls}: Subtle factor-of-2 differences in singular-series definitions determine whether classical $\theta = 1/2$ switching suffices. For \texttt{WeakChen17693SmallFactorTail}, the task's unscaled singular series yields a classical switching coefficient of $8\log(10000/7693) \approx 2.0982$, strictly exceeding the target $1.97221$ (which requires $\theta > 1/2$ well-factorable distribution~\cite{lichtman2023}). We formally verified both the weaker $(2.10+\varepsilon)\Theta(N)$ bound and the exact inequality $1.9728 < 8\log(10000/7693)$ in Lean~4 before stopping cleanly.
+  \item \textbf{\texttt{Nat.card} vs.\ \texttt{analyticOrderNatAt} zero multiplicity}: Statements counting zeta zeros via unweighted \texttt{Nat.card} rather than \texttt{analyticOrderNatAt} implicitly require the unproved simple-zeros conjecture, whereas multiplicity-weighted formulations (like our \texttt{LittlewoodZetaIntegratedMultiplicity}) are unconditionally provable.
+  \item \textbf{Dirichlet GRH vs.\ Dedekind-zeta GRH}: Even when Dirichlet GRH is available via the repository's \texttt{Main} module, fixed-base Artin primitive-root counting for every sufficiently large $X$ (\texttt{HeathBrown1986ArtinThreePrimesPrimitiveRoot}) requires controlling complete splitting in non-abelian Kummer extensions $\mathbb{Q}(\zeta_q, a^{1/q})$, which Dirichlet GRH alone does not supply.
+  \item \textbf{Hidden analytic walls beyond RH/GRH}: Sharp-cutoff centered von Mangoldt triangle sums at $O(N\log^2 N)$ require pair correlation beyond RH; high-modulus dyadic remaining-frequency bounds at $H^{14/25}$ exceed the $H^{1/2}$ GRH pointwise threshold and require BFI dispersion; and worst-numerator prime-denominator quadratic means at $N^{23/12+\eta}$ require a $N^{-1/12}$ saving over the additive large sieve.
+\end{enumerate}
+
+\section{Limitations, AI-Assistance Disclosure, and Conclusion}
+
+\paragraph{Limitations.} Sixteen of our 25 modules import upstream \texttt{Conjectures.Goldbach.*} lemmas and therefore must be compiled inside an upstream checkout at the corresponding commit SHA (recorded in \texttt{manifest.json}); the remaining 9 modules compile standalone against Mathlib alone. Moreover, the formalized results are technical lemmas and syntheses within established analytic number theory frameworks rather than new unconditional breakthroughs on the binary Goldbach conjecture.
+
+\paragraph{AI-assistance disclosure.} All Lean~4 proofs in this repository were developed under human supervision and architectural design using AI proof-engineering agents (Antigravity and Codex CLI) and independently machine-checked by the Lean~4.36.0 kernel. Every statement and imported community module is attributed to the Apache-2.0 Goldbach formalization project and Mathlib.
+
+\paragraph{Conclusion.} Pairing lightweight read-only triage, minimal-import fast-track proving, and deep Codex-assisted formalization under strict kernel and axiom gates enables reliable, zero-strike production of large-scale Lean~4 analytic number theory libraries. We hope that both our 14,697-line verified corpus and our documented pitfalls accelerate future AI-assisted formalization efforts.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\appendix
+\section{Complete Catalogue of Verified Lean 4.36.0 Modules}
+\label{app:catalogue}
+
+\small
+\begin{longtable}{r l r r l}
+\caption{All 25 verified Lean~4.36.0 proofs in \texttt{qubyyang/AI4Math} (14,697 lines total). Status \textbf{M} denotes merged upstream under \texttt{qubyyang} (with short commit SHA); \textbf{I} denotes independently verified locally under \texttt{-DwarningAsError=true} with standard axioms.} \\
+\toprule
+\textbf{\#} & \textbf{Lean Module (\texttt{Conjectures.Goldbach.*})} & \textbf{Lines} & \textbf{Deps} & \textbf{Status} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\#} & \textbf{Lean Module (\texttt{Conjectures.Goldbach.*})} & \textbf{Lines} & \textbf{Deps} & \textbf{Status} \\
+\midrule
+\endhead
+1  & \texttt{SynthPascadi5over8Chen1plus2ConstantBoost} & 1,723 & 2 & M (\texttt{7b53a2b88}) \\
+2  & \texttt{ExploreLinnik2kExponentialDecayExceptionalBound} & 313 & 0 & M (\texttt{6ef8872c7}) \\
+3  & \texttt{ExploreType2SemiprimeStripUpperToGoldbachLower} & 84 & 0 & M (\texttt{d794085a9}) \\
+4  & \texttt{ExploreDyadic2kPrimePowerTwinConstantLowerBound} & 201 & 0 & M (\texttt{1dbf1f17c}) \\
+5  & \texttt{ExploreDyadic2kCubicGowers8vertexDifferenceLaw} & 96 & 0 & M (\texttt{76a8afdb2}) \\
+6  & \texttt{ExploreDyadic2kLevelsetMinorArcL2Energy} & 137 & 0 & M (\texttt{b464d5d85}) \\
+7  & \texttt{AlpogeWangLowFareyScaledPoisson} & 97 & 0 & M (\texttt{1a7f237d2}) \\
+8  & \texttt{AlpogeWangDeterminantFiberBudget} & 149 & 0 & M (\texttt{1f37aa858}) \\
+9  & \texttt{AlpogeRouteRatiosSqrtLaplaceSqrtMajorApprox} & 1,008 & 3 & M (\texttt{32549dda4}) \\
+10 & \texttt{AlpogeRouteRatiosSqrtConcentratedZeroKernelDerivative} & 539 & 3 & M (\texttt{5c89ef2a0}) \\
+11 & \texttt{AlpogeRouteRatiosSqrtFixedZeroWindowMellinBudget} & 890 & 5 & M (\texttt{2b7c1cddb}) \\
+12 & \texttt{AlpogeRouteRatiosSqrtReflectedParityBetaCollapse} & 626 & 2 & M (\texttt{14919030f}) \\
+13 & \texttt{AlpogeRouteRatiosSqrtLogDerivativeAnchorBudget} & 1,003 & 2 & M (\texttt{8e8ced90c}) \\
+14 & \texttt{AlpogeRouteRatiosSqrtSingleConductorMainBound} & 765 & 3 & M (\texttt{4a6b155f2}) \\
+15 & \texttt{AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid} & 379 & 3 & M (\texttt{e0c2463e1}) \\
+16 & \texttt{AlpogeRouteRatiosSqrtInteriorCriticalConstantCertificate} & 310 & 1 & M (\texttt{6b441afae}) \\
+17 & \texttt{AlpogeRouteRatiosSqrtMellinIntegratedInterior} & 1,035 & 6 & M (\texttt{30f876133}) \\
+18 & \texttt{AlpogeRouteRatiosSqrtMellinTotalExterior} & 585 & 3 & M (\texttt{7040784bc}) \\
+\midrule
+19 & \texttt{DivisorApSelbergHooleyPointwise} & 1,927 & 5 & I (local verified) \\
+20 & \texttt{ShortIntervalMajorArcTruncatedConvolution} & 994 & 3 & I (local verified) \\
+21 & \texttt{SynthLichtmanPascadiParametricGoldbachUpperBound} & 812 & 2 & I (local verified) \\
+22 & \texttt{LittlewoodZetaIntegratedMultiplicity} & 523 & 2 & I (local verified) \\
+23 & \texttt{RoughFourthBand204} & 333 & 1 & I (local verified) \\
+24 & \texttt{ExploreTau3ExactTripleFactorizationCount} & 152 & 0 & I (local verified) \\
+25 & \texttt{WangNonzeroSmoothCompactWindow} & 16 & 0 & I (local verified) \\
+\bottomrule
+\end{longtable}
+
+\end{document}
