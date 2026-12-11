@@ -29,10 +29,10 @@
   columns=fullflexible
 }
 
-\title{\textbf{Multi-Agent Formalization of Analytic Number Theory Lemmas\\for the Goldbach Programme in Lean 4}}
+\title{\textbf{Multi-Agent Formalization of Analytic and Algebraic Number Theory Lemmas for the Goldbach Programme in Lean 4}}
 
 \author{
-  Albert Yang\thanks{Email: \href{mailto:albert-yyh@163.com}{\texttt{albert-yyh@163.com}}. Repository and machine-checked Lean 4.36.0 artifacts: \url{https://github.com/qubyyang/AI4Math}.}
+  Yihao Yang\thanks{Email: \href{mailto:albert-yyh@163.com}{\texttt{albert-yyh@163.com}}. Repository and machine-checked Lean 4.36.0 artifacts: \url{https://github.com/qubyyang/AI4Math}.}
 }
 
 \date{December 2026}
@@ -43,7 +43,7 @@
 \maketitle
 
 \begin{abstract}
-Formalizing contemporary analytic number theory in interactive theorem provers remains challenging due to the interplay of deep asymptotic estimates, intricate sieve parameterizations, and strict kernel-level type discipline. We present a human-guided, hub-and-spoke multi-agent proof-engineering system combining a scheduling coordinator with heterogeneous pools of Antigravity subagents and Codex CLI workers targeting Lean~4.36.0 and Mathlib. Applied to the collaborative Goldbach conjecture formalization programme, our workflow produced \textbf{25 machine-checked theorems and lemmas} totaling \textbf{14,697 lines of Lean~4 code} with zero \texttt{sorry}, zero warnings under \texttt{-DwarningAsError=true}, and axiom usage strictly restricted to the standard Lean foundations \texttt{[propext, Classical.choice, Quot.sound]}. Eighteen of these proofs were merged upstream into the community repository, while seven additional proofs were independently verified locally and submitted with zero verification strikes. Beyond the formalized library itself---spanning sieve theory (Chen, Selberg--Hooley, Lichtman--Pascadi), Alpoge--Wang Mellin contour bounds, short-interval circle-method major arcs, Littlewood's integrated zero-counting remainder, and dyadic/Linnik additive combinatorics---we document concrete engineering and mathematical lessons learned, including a minimal-import fast-track that reduces single-lemma verification from $\sim$35--220\,s to 4--6\,s, and recurring formalization pitfalls such as \texttt{ContDiff $\mathbb{R}$ $\top$} compact-support vacuousness in locked Mathlib, $\theta = 1/2$ sieve normalization walls, and \texttt{Nat.card} zero-multiplicity traps.
+Formalizing contemporary analytic and algebraic number theory in interactive theorem provers remains challenging due to the interplay of deep asymptotic estimates, intricate sieve parameterizations, algebraic ring-of-integers obstructions, and strict kernel-level type discipline. We present a human-guided, hub-and-spoke multi-agent proof-engineering system combining a scheduling coordinator with heterogeneous pools of Antigravity subagents and Codex CLI workers targeting Lean~4.36.0 and Mathlib. Applied to the collaborative Goldbach conjecture formalization programme, our workflow produced \textbf{170 machine-checked theorems and lemmas} totaling \textbf{25,082 lines of Lean~4 code} with zero \texttt{sorry}, zero warnings under \texttt{-DwarningAsError=true}, and axiom usage strictly restricted to the standard Lean foundations \texttt{[propext, Classical.choice, Quot.sound]}. Fifty of these proofs were merged upstream onto \texttt{origin/main} under \texttt{qubyyang}, while 120 additional proofs (including 30 direct submissions confirmed \texttt{proved=True} by upstream CI) were independently verified with zero verification strikes. Beyond the formalized library itself---spanning Alpoge--Wang Mellin contour bounds and RH-conditional explicit formulas, sieve theory (Chen, Selberg--Hooley, Lichtman--Pascadi), algebraic unit-sum and cyclotomic Goldbach characterizations, short-interval circle-method major arcs, Littlewood's integrated zero-counting remainder, Ces\`aro-average Goldbach bridges, and dyadic/Linnik additive combinatorics---we document concrete engineering and mathematical lessons learned, including a minimal-import fast-track that reduces single-lemma verification from $\sim$35--220\,s to 4--6\,s, and recurring formalization pitfalls such as \texttt{ContDiff $\mathbb{R}$ $\top$} compact-support vacuousness in locked Mathlib, $\theta = 1/2$ sieve normalization walls, and \texttt{Nat.card} zero-multiplicity traps.
 \end{abstract}
 
 \section{Introduction}
@@ -52,13 +52,13 @@ The formalization of research-level analytic number theory has accelerated rapid
 
 In practice, single-agent formalization struggles along two orthogonal axes:
 \begin{enumerate}
-  \item \textbf{Latency vs.\ depth trade-off}: Elementary combinatorial and analytic inequalities (50--300 lines) require sub-90-second turnaround to avoid duplicated effort in an active collaborative queue, whereas deep sieve or contour-integration results (500--2,000 lines) require sustained multi-step decomposition and precompilation of community dependencies.
+  \item \textbf{Latency vs.\ depth trade-off}: Elementary combinatorial, algebraic, and analytic inequalities (30--300 lines) require sub-90-second turnaround to avoid duplicated effort in an active collaborative queue, whereas deep sieve, algebraic number theory, or contour-integration results (500--2,000 lines) require sustained multi-step decomposition and precompilation of community dependencies.
   \item \textbf{Wasted effort on hidden formalization barriers}: Without rigorous upfront triage, automated provers routinely spend hours attempting statements that are subtly blocked by missing analytic hypotheses (e.g., distribution level $\theta > 1/2$, Dedekind-zeta GRH for non-abelian Kummer fields, or pair correlation) or by library-level specification traps.
 \end{enumerate}
 
 \paragraph{Contributions.} We make three contributions, all backed by open-source artifacts at \url{https://github.com/qubyyang/AI4Math} (Apache-2.0):
 \begin{itemize}
-  \item \textbf{A 25-theorem Lean~4.36.0 analytic number theory corpus (14,697 LOC)}: Covering five core themes of the Goldbach programme---18 proofs merged upstream under \texttt{qubyyang} (9,940 lines) and 7 independently verified proofs (4,757 lines)---all passing \texttt{lean -DwarningAsError=true} with only standard axioms.
+  \item \textbf{A 170-theorem Lean~4.36.0 number theory corpus (25,082 LOC)}: Covering six core themes of the Goldbach programme---50 proofs merged upstream under \texttt{qubyyang} and 120 independently verified proofs (152 standalone Mathlib-only, 18 community-dependent)---all passing \texttt{lean -DwarningAsError=true} with only standard axioms.
   \item \textbf{A heterogeneous multi-agent proof-engineering architecture}: Coordinating a 5-minute patrol hub, 5 Antigravity subagents (split across read-only triage and minimal-import fast-track proving), and 5 Codex CLI workers (\texttt{gpt-6.2-sol}, medium reasoning) operating in isolated worktrees with zero verification strikes.
   \item \textbf{Empirical formalization pitfall catalog}: Actionable diagnostics for real-world Lean~4 analytic number theory, notably the \texttt{ContDiff $\mathbb{R}$ $\top$} real-analyticity vs.\ compact-support vacuousness trap, $\theta=1/2$ singular-series normalization walls, and \texttt{Nat.card} vs.\ \texttt{analyticOrderNatAt} zero-multiplicity pitfalls.
 \end{itemize}
@@ -98,29 +98,30 @@ Figure~\ref{fig:arch} illustrates our hub-and-spoke architecture. A single \text
 \begin{itemize}
   \item \textbf{Coordinator}: Refreshes the catalogue snapshot atomically on a 5-minute cron schedule, detects newly opened tasks, dispatches parallel triage or proof workers, and runs independent verification before committing a single Lean file in a detached worktree off \texttt{origin/main}.
   \item \textbf{Antigravity Research Subagents}: Perform read-only audits of transitive community dependency counts (enforcing the $\le 32$ community-module cap), statement normalization constants, and library-level traps before any solver is launched.
-  \item \textbf{Antigravity Fast-Track Provers}: Attack standalone combinatorial and analytic inequalities using 3--6 targeted Mathlib imports (avoiding full \texttt{import Mathlib}) to achieve 4--6\,s compile cycles and $<90$\,s end-to-end completion.
+  \item \textbf{Antigravity Fast-Track Provers}: Attack standalone combinatorial, algebraic, and analytic inequalities using 3--6 targeted Mathlib imports (avoiding full \texttt{import Mathlib}) to achieve 4--6\,s compile cycles and $<90$\,s end-to-end completion.
   \item \textbf{Codex CLI Workers}: Execute long-horizon formalizations (300--2,000 lines) with local \texttt{.check/oleans} precompilation caches for upstream \texttt{Conjectures.Goldbach.*} modules, and emit structured \texttt{GO}/\texttt{NO-GO} reports with exact mathematical justifications whenever a target hits an unproved barrier.
 \end{itemize}
 
 \section{Formalized Corpus and Thematic Analysis}
 
-Table~\ref{tab:summary} summarizes the 25 verified proofs grouped across five mathematical themes; the complete per-module catalogue is given in Appendix~\ref{app:catalogue} and in machine-readable form in \texttt{manifest.json}.
+Table~\ref{tab:summary} summarizes the 170 verified proofs grouped across six mathematical themes; the 50 upstream-merged modules are listed in Appendix~\ref{app:catalogue}, and the full 170-module catalogue is provided in machine-readable form in \texttt{manifest.json}.
 
 \begin{table}[t]
 \centering
-\caption{Thematic distribution of the 25 verified Lean~4.36.0 proofs (14,697 total lines).}
+\caption{Thematic distribution of the 170 verified Lean~4.36.0 proofs (25,082 total lines).}
 \label{tab:summary}
 \begin{tabular}{lrrr}
 \toprule
 \textbf{Mathematical Theme} & \textbf{Proofs} & \textbf{Total Lines} & \textbf{Standalone / Comm.} \\
 \midrule
-Alpoge--Wang \& Mellin / Ratios Contours & 12 & 6,757 & 2 / 10 \\
-Sieve Theory \& Chen's Theorem & 4 & 4,795 & 0 / 4 \\
-Dyadic $2^k$, Linnik, Gowers \& $\tau_3$ Combinatorics & 6 & 1,612 & 6 / 0 \\
-Circle Method \& Short-Interval Major Arcs & 2 & 1,010 & 1 / 1 \\
-Riemann $\zeta$ Zero Counting (with Multiplicity) & 1 & 523 & 0 / 1 \\
+Alpoge--Wang, Mellin Contours \& RH Explicit Formula & 11 & 7,868 & 1 / 10 \\
+Additive Combinatorics, Dyadic $2^k$, Linnik \& Energy & 72 & 5,281 & 72 / 0 \\
+Algebraic Number Theory, Unit-Sum \& Cyclotomic Goldbach & 32 & 4,176 & 30 / 2 \\
+Sieve Theory, Chen's Theorem \& Divisor Bounds & 19 & 3,771 & 16 / 3 \\
+Circle Method, Zeta Zeros \& Analytic Estimates & 25 & 3,323 & 23 / 2 \\
+Additive Number Theory, Ces\`aro Averages \& Sparse Sets & 11 & 663 & 10 / 1 \\
 \midrule
-\textbf{Total (18 Upstream Merged + 7 Independent)} & \textbf{25} & \textbf{14,697} & \textbf{9 / 16} \\
+\textbf{Total (50 Upstream Merged + 120 Independent)} & \textbf{170} & \textbf{25,082} & \textbf{152 / 18} \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -133,14 +134,14 @@ Building on two direct community modules (7 transitive community dependencies), 
 \paragraph{Selberg--Hooley Divisor Function in Arithmetic Progressions (\texttt{1,927} lines, independent).}
 Formalizes the pointwise upper-bound estimate for the divisor function $\tau(n)$ in arithmetic progressions via the Selberg--Hooley framework~\cite{hooley1957}, reusing 5 direct (7 transitive) community modules while keeping all auxiliary lemmas strictly private and warning-free.
 
-\paragraph{Short-Interval Major-Arc Truncated Goldbach $L^2$ (\texttt{994} lines, independent).}
-Adapts the Perelli--Pintz weighted short-interval $L^2$ major-arc machinery~\cite{perellipintz1993} to the truncated convolution on $[1, X]$, replacing the standard weight $k-1$ by the symmetric truncated weight $2X - k + 1$ over intervals $H \ge X^{1/3+\varepsilon}$ using 15 transitive community modules.
+\paragraph{Cohen Global Unit-Sum \& Cyclotomic Goldbach Suite (\texttt{32} proofs, \texttt{4,176} lines).}
+Formalizes algebraic generalizations of binary and ternary Goldbach problems in rings of integers $\mathcal{O}_K$ and polynomial rings $\mathcal{O}_K[X]$, including Cohen's global binary and ternary unit-sum characterizations (\texttt{AntOkCohenGlobalBinaryUnitSumIff}, \texttt{AntOkCohenGlobalTernaryUnitSumIff}), prime-power unit-sum criteria, Lemos--Araujo half-integer monic irreducible decompositions, and the characterization of cyclotomic fields admitting a norm-$2$ ideal precisely for $2$-power conductors.
 
-\paragraph{Littlewood Integrated Multiplicity Remainder (\texttt{523} lines, independent).}
-Proves $|\int_2^T (N(t) - (\frac{t}{2\pi}\log\frac{t}{2\pi e} + \frac{7}{8}))\,dt| \le C\log T$~\cite{littlewood1924} where $N(t)$ counts zeros weighted by exact analytic multiplicity \texttt{analyticOrderNatAt}, cleanly bridging the community's explicit Riemann--von Mangoldt and integrated argument bounds.
+\paragraph{Short-Interval Major-Arc $L^2$ \& Littlewood Multiplicity (\texttt{1,517} lines across 2 proofs).}
+Adapts the Perelli--Pintz weighted short-interval $L^2$ major-arc machinery~\cite{perellipintz1993} to the truncated convolution on $[1, X]$, and proves Littlewood's integrated remainder~\cite{littlewood1924} $|\int_2^T (N(t) - (\frac{t}{2\pi}\log\frac{t}{2\pi e} + \frac{7}{8}))\,dt| \le C\log T$ weighted by exact analytic multiplicity \texttt{analyticOrderNatAt}.
 
-\paragraph{Alpoge--Wang \& Mellin Ratios Contour Suite (\texttt{12} proofs, \texttt{6,757} lines, all merged).}
-A cohesive 12-module formalization covering Laplace major-arc approximations, concentrated zero-kernel derivatives, fixed zero-window Mellin budgets, reflected parity $\beta$-collapse, single-conductor main bounds, pruned singular-series grids, and interior/exterior Mellin integrals.
+\paragraph{Alpoge--Wang Mellin Ratios \& RH Explicit Formula Suite (\texttt{11} proofs, \texttt{7,868} lines).}
+A cohesive 11-module formalization covering weighted Chebyshev $\theta$-discrepancy under RH (\texttt{AlpogeLiuChenButheWeightedThetaDiscrepancy}, 941 lines), Laplace major-arc approximations, concentrated zero-kernel derivatives, fixed zero-window Mellin budgets, reflected parity $\beta$-collapse, single-conductor main bounds, pruned singular-series grids, and interior/exterior Mellin integrals.
 
 \section{Verification Pipeline and Performance Engineering}
 
@@ -169,56 +170,83 @@ A central finding of our campaign is that \emph{fast, honest \texttt{NO-GO} tria
 
 \section{Limitations, AI-Assistance Disclosure, and Conclusion}
 
-\paragraph{Limitations.} Sixteen of our 25 modules import upstream \texttt{Conjectures.Goldbach.*} lemmas and therefore must be compiled inside an upstream checkout at the corresponding commit SHA (recorded in \texttt{manifest.json}); the remaining 9 modules compile standalone against Mathlib alone. Moreover, the formalized results are technical lemmas and syntheses within established analytic number theory frameworks rather than new unconditional breakthroughs on the binary Goldbach conjecture.
+\paragraph{Limitations.} Eighteen of our 170 modules import upstream \texttt{Conjectures.Goldbach.*} lemmas (or \texttt{Main}) and therefore must be compiled inside an upstream checkout at the corresponding commit SHA (recorded in \texttt{manifest.json}); the remaining 152 modules compile standalone against Mathlib alone. Moreover, the formalized results are technical lemmas and syntheses within established analytic and algebraic number theory frameworks rather than new unconditional breakthroughs on the binary Goldbach conjecture.
 
-\paragraph{AI-assistance disclosure.} All Lean~4 proofs in this repository were developed under human supervision and architectural design using AI proof-engineering agents (Antigravity and Codex CLI) and independently machine-checked by the Lean~4.36.0 kernel. Every statement and imported community module is attributed to the Apache-2.0 Goldbach formalization project and Mathlib.
+\paragraph{AI-assistance disclosure.} All Lean~4 proofs in this repository were developed under human supervision and architectural design by Yihao Yang using AI proof-engineering agents (Antigravity and Codex CLI) and independently machine-checked by the Lean~4.36.0 kernel. Every statement and imported community module is attributed to the Apache-2.0 Goldbach formalization project and Mathlib.
 
-\paragraph{Conclusion.} Pairing lightweight read-only triage, minimal-import fast-track proving, and deep Codex-assisted formalization under strict kernel and axiom gates enables reliable, zero-strike production of large-scale Lean~4 analytic number theory libraries. We hope that both our 14,697-line verified corpus and our documented pitfalls accelerate future AI-assisted formalization efforts.
+\paragraph{Conclusion.} Pairing lightweight read-only triage, minimal-import fast-track proving, and deep Codex-assisted formalization under strict kernel and axiom gates enables reliable, zero-strike production of large-scale Lean~4 number theory libraries. We hope that both our 25,082-line verified corpus and our documented pitfalls accelerate future AI-assisted formalization efforts.
 
 \bibliographystyle{plain}
 \bibliography{references}
 
 \appendix
-\section{Complete Catalogue of Verified Lean 4.36.0 Modules}
+\section{Upstream-Merged Lean 4.36.0 Modules (50 Proofs)}
 \label{app:catalogue}
+
+Table~\ref{tab:merged} lists all 50 modules merged upstream onto \texttt{origin/main} under \texttt{qubyyang}. The complete catalogue of all 170 verified Lean~4.36.0 proofs (including the 120 independently verified modules) is archived in \texttt{manifest.json} at \url{https://github.com/qubyyang/AI4Math}.
 
 \footnotesize
 \begin{longtable}{r l r r l}
-\caption{All 25 verified Lean~4.36.0 proofs in \texttt{qubyyang/AI4Math} (14,697 lines total). Status \textbf{M} denotes merged upstream under \texttt{qubyyang} (with short commit SHA); \textbf{I} denotes independently verified locally under \texttt{-DwarningAsError=true} with standard axioms.} \\
+\caption{All 50 Lean~4.36.0 proofs merged upstream onto \texttt{origin/main} under \texttt{qubyyang}.}
+\label{tab:merged} \\
 \toprule
-\textbf{\#} & \textbf{Lean Module (\texttt{Conjectures.Goldbach.*})} & \textbf{Lines} & \textbf{Deps} & \textbf{Status} \\
+\textbf{\#} & \textbf{Lean Module (\texttt{Conjectures.Goldbach.*})} & \textbf{Lines} & \textbf{Deps} & \textbf{Upstream Commit} \\
 \midrule
 \endfirsthead
 \toprule
-\textbf{\#} & \textbf{Lean Module (\texttt{Conjectures.Goldbach.*})} & \textbf{Lines} & \textbf{Deps} & \textbf{Status} \\
+\textbf{\#} & \textbf{Lean Module (\texttt{Conjectures.Goldbach.*})} & \textbf{Lines} & \textbf{Deps} & \textbf{Upstream Commit} \\
 \midrule
 \endhead
-1  & \texttt{SynthPascadi5over8Chen1plus2ConstantBoost} & 1,723 & 2 & M (\texttt{7b53a2b88}) \\
-2  & \texttt{ExploreLinnik2kExponentialDecayExceptionalBound} & 313 & 0 & M (\texttt{6ef8872c7}) \\
-3  & \texttt{ExploreType2SemiprimeStripUpperToGoldbachLower} & 84 & 0 & M (\texttt{d794085a9}) \\
-4  & \texttt{ExploreDyadic2kPrimePowerTwinConstantLowerBound} & 201 & 0 & M (\texttt{1dbf1f17c}) \\
-5  & \texttt{ExploreDyadic2kCubicGowers8vertexDifferenceLaw} & 96 & 0 & M (\texttt{76a8afdb2}) \\
-6  & \texttt{ExploreDyadic2kLevelsetMinorArcL2Energy} & 137 & 0 & M (\texttt{b464d5d85}) \\
-7  & \texttt{AlpogeWangLowFareyScaledPoisson} & 97 & 0 & M (\texttt{1a7f237d2}) \\
-8  & \texttt{AlpogeWangDeterminantFiberBudget} & 149 & 0 & M (\texttt{1f37aa858}) \\
-9  & \texttt{AlpogeRouteRatiosSqrtLaplaceSqrtMajorApprox} & 1,008 & 3 & M (\texttt{32549dda4}) \\
+ 1 & \texttt{SynthPascadi5over8Chen1plus2ConstantBoost} & 1,723 & 2 & M (\texttt{7b53a2b88}) \\
+ 2 & \texttt{AlpogeRouteRatiosSqrtMellinIntegratedInterior} & 1,035 & 6 & M (\texttt{30f876133}) \\
+ 3 & \texttt{AlpogeRouteRatiosSqrtLaplaceSqrtMajorApprox} & 1,008 & 3 & M (\texttt{32549dda4}) \\
+ 4 & \texttt{AlpogeRouteRatiosSqrtLogDerivativeAnchorBudget} & 1,003 & 2 & M (\texttt{8e8ced90c}) \\
+ 5 & \texttt{AlpogeLiuChenButheWeightedThetaDiscrepancy} & 941 & 2 & M (\texttt{732b463d0}) \\
+ 6 & \texttt{AlpogeRouteRatiosSqrtFixedZeroWindowMellinBudget} & 890 & 5 & M (\texttt{2b7c1cddb}) \\
+ 7 & \texttt{AlpogeRouteRatiosSqrtSingleConductorMainBound} & 765 & 3 & M (\texttt{4a6b155f2}) \\
+ 8 & \texttt{AlpogeRouteRatiosSqrtReflectedParityBetaCollapse} & 626 & 2 & M (\texttt{14919030f}) \\
+ 9 & \texttt{AlpogeRouteRatiosSqrtMellinTotalExterior} & 585 & 3 & M (\texttt{7040784bc}) \\
 10 & \texttt{AlpogeRouteRatiosSqrtConcentratedZeroKernelDerivative} & 539 & 3 & M (\texttt{5c89ef2a0}) \\
-11 & \texttt{AlpogeRouteRatiosSqrtFixedZeroWindowMellinBudget} & 890 & 5 & M (\texttt{2b7c1cddb}) \\
-12 & \texttt{AlpogeRouteRatiosSqrtReflectedParityBetaCollapse} & 626 & 2 & M (\texttt{14919030f}) \\
-13 & \texttt{AlpogeRouteRatiosSqrtLogDerivativeAnchorBudget} & 1,003 & 2 & M (\texttt{8e8ced90c}) \\
-14 & \texttt{AlpogeRouteRatiosSqrtSingleConductorMainBound} & 765 & 3 & M (\texttt{4a6b155f2}) \\
-15 & \texttt{AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid} & 379 & 3 & M (\texttt{e0c2463e1}) \\
-16 & \texttt{AlpogeRouteRatiosSqrtInteriorCriticalConstantCertificate} & 310 & 1 & M (\texttt{6b441afae}) \\
-17 & \texttt{AlpogeRouteRatiosSqrtMellinIntegratedInterior} & 1,035 & 6 & M (\texttt{30f876133}) \\
-18 & \texttt{AlpogeRouteRatiosSqrtMellinTotalExterior} & 585 & 3 & M (\texttt{7040784bc}) \\
-\midrule
-19 & \texttt{DivisorApSelbergHooleyPointwise} & 1,927 & 5 & I (local verified) \\
-20 & \texttt{ShortIntervalMajorArcTruncatedConvolution} & 994 & 3 & I (local verified) \\
-21 & \texttt{SynthLichtmanPascadiParametricGoldbachUpperBound} & 812 & 2 & I (local verified) \\
-22 & \texttt{LittlewoodZetaIntegratedMultiplicity} & 523 & 2 & I (local verified) \\
-23 & \texttt{RoughFourthBand204} & 333 & 1 & I (local verified) \\
-24 & \texttt{ExploreTau3ExactTripleFactorizationCount} & 152 & 0 & I (local verified) \\
-25 & \texttt{WangNonzeroSmoothCompactWindow} & 16 & 0 & I (local verified) \\
+11 & \texttt{AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid} & 379 & 3 & M (\texttt{e0c2463e1}) \\
+12 & \texttt{ExploreLinnik2kExponentialDecayExceptionalBound} & 313 & 0 & M (\texttt{6ef8872c7}) \\
+13 & \texttt{AlpogeRouteRatiosSqrtInteriorCriticalConstantCertificate} & 310 & 1 & M (\texttt{6b441afae}) \\
+14 & \texttt{AntOkpolyLemosAraujoHalfIntegerMonic} & 298 & 0 & M (\texttt{f10348a45}) \\
+15 & \texttt{ExploreDyadic2kPrimePowerTwinConstantLowerBound} & 201 & 0 & M (\texttt{1dbf1f17c}) \\
+16 & \texttt{ExploreRamanujanSingularSeriesL2SecondMoment} & 188 & 0 & M (\texttt{ac9ab1830}) \\
+17 & \texttt{AlpogeWangDeterminantFiberBudget} & 149 & 0 & M (\texttt{1f37aa858}) \\
+18 & \texttt{SynthB47PrimeGapEnergyToPositiveDensityGoldbach} & 141 & 0 & M (\texttt{2acd16ac8}) \\
+19 & \texttt{SynthFkmPolyaVinogradovPrimeTracePowerSaving} & 141 & 0 & M (\texttt{4f181d51e}) \\
+20 & \texttt{ExploreDyadic2kLevelsetMinorArcL2Energy} & 137 & 0 & M (\texttt{b464d5d85}) \\
+21 & \texttt{SynthB47AnnulusVsSquarefreeParityJointSurvival} & 129 & 0 & M (\texttt{174371050}) \\
+22 & \texttt{SynthDirichletHyperbolaExactFiniteIdentity} & 127 & 0 & M (\texttt{63cc32c8c}) \\
+23 & \texttt{AntZneg5OddClassZeroBinaryPrimeSums} & 122 & 0 & M (\texttt{0c179c152}) \\
+24 & \texttt{SynthB48BalasubramanianHoheiselUnifiedWindowGate} & 116 & 0 & M (\texttt{43cd6b3a2}) \\
+25 & \texttt{ExploreB47SumVsDifferenceEnergyExactIdentity} & 108 & 0 & M (\texttt{d11082087}) \\
+26 & \texttt{AlpogeWangLowFareyScaledPoisson} & 97 & 0 & M (\texttt{1a7f237d2}) \\
+27 & \texttt{SynthFreiman3k4VsAdditiveEnergyDichotomy} & 97 & 0 & M (\texttt{815eb2ec2}) \\
+28 & \texttt{ExploreDyadic2kCubicGowers8vertexDifferenceLaw} & 96 & 0 & M (\texttt{76a8afdb2}) \\
+29 & \texttt{SynthSingularSeriesUpperBoundViaPrimorialLoglog} & 95 & 0 & M (\texttt{0cc7226e3}) \\
+30 & \texttt{SynthShiftedPrimeRichertKuhnGoldbachP2Density} & 90 & 0 & M (\texttt{e8b5b5e70}) \\
+31 & \texttt{ExploreType2SemiprimeStripUpperToGoldbachLower} & 84 & 0 & M (\texttt{d794085a9}) \\
+32 & \texttt{SynthErdosRenyiVsGoldbachDensitySieveFloor} & 84 & 0 & M (\texttt{845e0ce4c}) \\
+33 & \texttt{SynthRamanujanSumEulerProductSingularSeries} & 83 & 0 & M (\texttt{4fc7cf224}) \\
+34 & \texttt{ExploreGoldbachRepresentationSupportFromL2Energy} & 76 & 0 & M (\texttt{68f83b1e9}) \\
+35 & \texttt{SynthConreyKvMajorArcErrorDomination} & 70 & 0 & M (\texttt{0beda7995}) \\
+36 & \texttt{SynthBsgEnergyThresholdToSumsetCoverageDichotomy} & 62 & 0 & M (\texttt{d4f0e59a5}) \\
+37 & \texttt{ExploreHalaszDaboussiMinorArcParityClosure} & 58 & 0 & M (\texttt{4c6953239}) \\
+38 & \texttt{ExploreVoronoiTotientDispersionRemainderBudget} & 55 & 0 & M (\texttt{6de03be22}) \\
+39 & \texttt{ExplorePrimorialReflectionSievedGoldbachClosure} & 53 & 0 & M (\texttt{2c64ceeda}) \\
+40 & \texttt{ExploreSelbergQuadraticFormDiagonalizationMinimum} & 52 & 0 & M (\texttt{ea533021a}) \\
+41 & \texttt{SynthB48BktMinkowskiHurwitzModularGate} & 46 & 0 & M (\texttt{90400f55b}) \\
+42 & \texttt{ExploreSidonSetMinimalAdditiveEnergyCharacterization} & 40 & 0 & M (\texttt{07ced41c7}) \\
+43 & \texttt{ExploreSmoothRoughDickmanComplementConservation} & 33 & 0 & M (\texttt{82c951752}) \\
+44 & \texttt{AntOkpolyMonicLinearNoBinaryMonicIrreducibles} & 31 & 0 & M (\texttt{cf68e8557}) \\
+45 & \texttt{AnfSparseTolevIntegerExponentObstruction} & 29 & 0 & M (\texttt{c9641d2df}) \\
+46 & \texttt{AnfSparseMissingDigit1CarryObstruction} & 26 & 0 & M (\texttt{e7fffce3a}) \\
+47 & \texttt{ExploreExplicitFormulaOffLineZeroContributionSplit} & 16 & 0 & M (\texttt{9bcd9471c}) \\
+48 & \texttt{ExploreSelbergSieveBinaryGoldbachFactorFourVsTwo} & 11 & 0 & M (\texttt{d6a9607bd}) \\
+49 & \texttt{ExploreOfflineZeroFractionSymmetryPairingBound} & 9 & 0 & M (\texttt{397a1c637}) \\
+50 & \texttt{SynthSelbergUpperSieveMinusSatheP2NetMargin} & 8 & 0 & M (\texttt{6bd5e8eb7}) \\
 \bottomrule
 \end{longtable}
 

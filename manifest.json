@@ -1,5 +1,7 @@
 {
   "repository": "https://github.com/qubyyang/AI4Math",
+  "author": "Yihao Yang",
+  "email": "albert-yyh@163.com",
   "license": "Apache-2.0",
   "lean_version": "4.36.0",
   "axioms": [
@@ -7,150 +9,49 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "total_proofs": 25,
-  "merged_upstream_count": 18,
-  "independent_verified_count": 7,
-  "total_lines": 14697,
+  "total_proofs": 170,
+  "merged_upstream_count": 50,
+  "independent_verified_count": 120,
+  "standalone_mathlib_count": 152,
+  "total_lines": 25082,
   "proofs": [
     {
-      "gap_id": "L-goldbach-synth-pascadi-5over8-chen-1plus2-constant-boost",
-      "module": "Conjectures.Goldbach.SynthPascadi5over8Chen1plus2ConstantBoost",
-      "file": "lean/Conjectures/Goldbach/SynthPascadi5over8Chen1plus2ConstantBoost.lean",
+      "gap_id": "L-goldbach-alpoge-liu-chen-buthe-weighted-theta-discrepancy",
+      "module": "Conjectures.Goldbach.AlpogeLiuChenButheWeightedThetaDiscrepancy",
+      "file": "lean/Conjectures/Goldbach/AlpogeLiuChenButheWeightedThetaDiscrepancy.lean",
       "status": "merged_upstream",
-      "upstream_commit": "7b53a2b88",
-      "upstream_commit_full": "7b53a2b885aad538a99b4ae35b92eaa256a431c1",
       "date": "2026-12-11",
-      "lines": 1723,
+      "lines": 941,
       "community_imports": [
-        "Conjectures.Goldbach.CentralPrimeAlmostPrimeSeven",
-        "Conjectures.Goldbach.Mertens1874ThreePrimeTheorems"
+        "Main",
+        "Conjectures.Goldbach.ZetaTruncatedExplicitPsi"
       ],
-      "standalone_mathlib": false
-    },
-    {
-      "gap_id": "L-goldbach-explore-linnik-2k-exponential-decay-exceptional-bound",
-      "module": "Conjectures.Goldbach.ExploreLinnik2kExponentialDecayExceptionalBound",
-      "file": "lean/Conjectures/Goldbach/ExploreLinnik2kExponentialDecayExceptionalBound.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "6ef8872c7",
-      "upstream_commit_full": "6ef8872c7a85c0863741d4957a250dd50cc313ca",
-      "date": "2026-12-11",
-      "lines": 313,
-      "community_imports": [],
-      "standalone_mathlib": true
-    },
-    {
-      "gap_id": "L-goldbach-explore-type2-semiprime-strip-upper-to-goldbach-lower",
-      "module": "Conjectures.Goldbach.ExploreType2SemiprimeStripUpperToGoldbachLower",
-      "file": "lean/Conjectures/Goldbach/ExploreType2SemiprimeStripUpperToGoldbachLower.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "d794085a9",
-      "upstream_commit_full": "d794085a9ecd93d461a65215b593b23f5caa4c86",
-      "date": "2026-12-11",
-      "lines": 84,
-      "community_imports": [],
-      "standalone_mathlib": true
-    },
-    {
-      "gap_id": "L-goldbach-explore-dyadic-2k-prime-power-twin-constant-lower-bound",
-      "module": "Conjectures.Goldbach.ExploreDyadic2kPrimePowerTwinConstantLowerBound",
-      "file": "lean/Conjectures/Goldbach/ExploreDyadic2kPrimePowerTwinConstantLowerBound.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "1dbf1f17c",
-      "upstream_commit_full": "1dbf1f17c32efe80c51b89ef97903afe5100fd2d",
-      "date": "2026-12-11",
-      "lines": 201,
-      "community_imports": [],
-      "standalone_mathlib": true
-    },
-    {
-      "gap_id": "L-goldbach-explore-dyadic-2k-cubic-gowers-8vertex-difference-law",
-      "module": "Conjectures.Goldbach.ExploreDyadic2kCubicGowers8vertexDifferenceLaw",
-      "file": "lean/Conjectures/Goldbach/ExploreDyadic2kCubicGowers8vertexDifferenceLaw.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "76a8afdb2",
-      "upstream_commit_full": "76a8afdb27565ed64eb65089bf665c96ca1a5f73",
-      "date": "2026-12-11",
-      "lines": 96,
-      "community_imports": [],
-      "standalone_mathlib": true
-    },
-    {
-      "gap_id": "L-goldbach-explore-dyadic-2k-levelset-minor-arc-l2-energy",
-      "module": "Conjectures.Goldbach.ExploreDyadic2kLevelsetMinorArcL2Energy",
-      "file": "lean/Conjectures/Goldbach/ExploreDyadic2kLevelsetMinorArcL2Energy.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "b464d5d85",
-      "upstream_commit_full": "b464d5d85aeb3e7a4282214c239ad35a2d87fda3",
-      "date": "2026-12-11",
-      "lines": 137,
-      "community_imports": [],
-      "standalone_mathlib": true
-    },
-    {
-      "gap_id": "L-goldbach-alpoge-wang-low-farey-scaled-poisson",
-      "module": "Conjectures.Goldbach.AlpogeWangLowFareyScaledPoisson",
-      "file": "lean/Conjectures/Goldbach/AlpogeWangLowFareyScaledPoisson.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "1a7f237d2",
-      "upstream_commit_full": "1a7f237d2630b8a7a9304509b0c4de32741f7eaa",
-      "date": "2026-12-10",
-      "lines": 97,
-      "community_imports": [],
-      "standalone_mathlib": true
-    },
-    {
-      "gap_id": "L-goldbach-alpoge-wang-determinant-fiber-budget",
-      "module": "Conjectures.Goldbach.AlpogeWangDeterminantFiberBudget",
-      "file": "lean/Conjectures/Goldbach/AlpogeWangDeterminantFiberBudget.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "1f37aa858",
-      "upstream_commit_full": "1f37aa85872ebd4a06d1b4b5759247d43a1c2c22",
-      "date": "2026-12-10",
-      "lines": 149,
-      "community_imports": [],
-      "standalone_mathlib": true
-    },
-    {
-      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-laplace-sqrt-major-approx",
-      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLaplaceSqrtMajorApprox",
-      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtLaplaceSqrtMajorApprox.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "32549dda4",
-      "upstream_commit_full": "32549dda403c9dbced35e67f1f18d699ea964f61",
-      "date": "2026-12-10",
-      "lines": 1008,
-      "community_imports": [
-        "Conjectures.Goldbach.GrhGoldbachExceptionDensity",
-        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLaplaceHalfPowerKernel",
-        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLaplaceSqrtGammaProfile"
-      ],
-      "standalone_mathlib": false
+      "standalone_mathlib": false,
+      "upstream_commit": "732b463d0",
+      "upstream_commit_full": "732b463d0ac41cfd8c1e4e5813d5198fbb16f38e"
     },
     {
       "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-concentrated-zero-kernel-derivative",
       "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtConcentratedZeroKernelDerivative",
       "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtConcentratedZeroKernelDerivative.lean",
       "status": "merged_upstream",
-      "upstream_commit": "5c89ef2a0",
-      "upstream_commit_full": "5c89ef2a00d80443f4c160e6811361aa77fc4bff",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "lines": 539,
       "community_imports": [
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtConcentratedAnchoredProfileFourierDecay.Atom",
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtConcentratedAnchoredProfileFourierDecay",
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtConcentratedAnchoredProfileFourierDecay.Fourier"
       ],
-      "standalone_mathlib": false
+      "standalone_mathlib": false,
+      "upstream_commit": "5c89ef2a0",
+      "upstream_commit_full": "5c89ef2a00d80443f4c160e6811361aa77fc4bff"
     },
     {
       "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-fixed-zero-window-mellin-budget",
       "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtFixedZeroWindowMellinBudget",
       "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtFixedZeroWindowMellinBudget.lean",
       "status": "merged_upstream",
-      "upstream_commit": "2b7c1cddb",
-      "upstream_commit_full": "2b7c1cddb28dc175b4510a231cc1854e649d4e14",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "lines": 890,
       "community_imports": [
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtPrimitiveConductorCriticalThreshold.Threshold",
@@ -159,92 +60,61 @@
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLogDerivativeAnchorExterior.Moment",
         "Conjectures.Goldbach.AlpogeRoutePrimitiveConductorWeightedMaximum"
       ],
-      "standalone_mathlib": false
-    },
-    {
-      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-reflected-parity-beta-collapse",
-      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtReflectedParityBetaCollapse",
-      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtReflectedParityBetaCollapse.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "14919030f",
-      "upstream_commit_full": "14919030fb22e25ab655d42bc9a6aed8ad7d1910",
-      "date": "2026-12-10",
-      "lines": 626,
-      "community_imports": [
-        "Conjectures.Goldbach.GouRatiosPointwiseContinuation.BetaIoi",
-        "Conjectures.Goldbach.GouRatiosPointwiseContinuation.MellinPairing"
-      ],
-      "standalone_mathlib": false
-    },
-    {
-      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-log-derivative-anchor-budget",
-      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLogDerivativeAnchorBudget",
-      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtLogDerivativeAnchorBudget.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "8e8ced90c",
-      "upstream_commit_full": "8e8ced90ce4507626d9063f8682f642eb21fccd4",
-      "date": "2026-12-10",
-      "lines": 1003,
-      "community_imports": [
-        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtShiftedLogDerivativeMellin",
-        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtPrincipalEndpoint.Totient"
-      ],
-      "standalone_mathlib": false
-    },
-    {
-      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-single-conductor-main-bound",
-      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtSingleConductorMainBound",
-      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtSingleConductorMainBound.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "4a6b155f2",
-      "upstream_commit_full": "4a6b155f2fd38c40357e781e2637af55b8ce328e",
-      "date": "2026-12-10",
-      "lines": 765,
-      "community_imports": [
-        "Conjectures.Goldbach.GouRatiosPointwiseContinuation.MainContours",
-        "Conjectures.Goldbach.GouRatiosPointwiseContinuation.Principal",
-        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid"
-      ],
-      "standalone_mathlib": false
-    },
-    {
-      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-pruned-singular-series-grid",
-      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid",
-      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid.lean",
-      "status": "merged_upstream",
-      "upstream_commit": "e0c2463e1",
-      "upstream_commit_full": "e0c2463e18cba6e7a9f69f78d2d6285f91654235",
-      "date": "2026-12-10",
-      "lines": 379,
-      "community_imports": [
-        "Conjectures.Goldbach.AlpogeRouteRatiosPrincipalPositiveDivisorBudget",
-        "Conjectures.Goldbach.AlpogeRouteRatiosPrincipalResidueSelectorEnvelope",
-        "Conjectures.Goldbach.AlpogeRouteRatiosPrincipalWeightedDivisorReindex"
-      ],
-      "standalone_mathlib": false
+      "standalone_mathlib": false,
+      "upstream_commit": "2b7c1cddb",
+      "upstream_commit_full": "2b7c1cddb28dc175b4510a231cc1854e649d4e14"
     },
     {
       "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-interior-critical-constant-certificate",
       "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtInteriorCriticalConstantCertificate",
       "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtInteriorCriticalConstantCertificate.lean",
       "status": "merged_upstream",
-      "upstream_commit": "6b441afae",
-      "upstream_commit_full": "6b441afaedc39a7c370ae076ff8880c315785800",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "lines": 310,
       "community_imports": [
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtMellinTotalInterior"
       ],
-      "standalone_mathlib": false
+      "standalone_mathlib": false,
+      "upstream_commit": "6b441afae",
+      "upstream_commit_full": "6b441afaedc39a7c370ae076ff8880c315785800"
+    },
+    {
+      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-laplace-sqrt-major-approx",
+      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLaplaceSqrtMajorApprox",
+      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtLaplaceSqrtMajorApprox.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 1008,
+      "community_imports": [
+        "Conjectures.Goldbach.GrhGoldbachExceptionDensity",
+        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLaplaceHalfPowerKernel",
+        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLaplaceSqrtGammaProfile"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "32549dda4",
+      "upstream_commit_full": "32549dda403c9dbced35e67f1f18d699ea964f61"
+    },
+    {
+      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-log-derivative-anchor-budget",
+      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtLogDerivativeAnchorBudget",
+      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtLogDerivativeAnchorBudget.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 1003,
+      "community_imports": [
+        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtShiftedLogDerivativeMellin",
+        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtPrincipalEndpoint.Totient"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "8e8ced90c",
+      "upstream_commit_full": "8e8ced90ce4507626d9063f8682f642eb21fccd4"
     },
     {
       "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-mellin-integrated-interior",
       "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtMellinIntegratedInterior",
       "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtMellinIntegratedInterior.lean",
       "status": "merged_upstream",
-      "upstream_commit": "30f876133",
-      "upstream_commit_full": "30f8761335580be044751e006bb9e9ae2f067e77",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "lines": 1035,
       "community_imports": [
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtMellinEffectiveInterior",
@@ -254,48 +124,497 @@
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtMellinExplicitParity",
         "Conjectures.Goldbach.GouRatiosPointwiseContinuation.Parity"
       ],
-      "standalone_mathlib": false
+      "standalone_mathlib": false,
+      "upstream_commit": "30f876133",
+      "upstream_commit_full": "30f8761335580be044751e006bb9e9ae2f067e77"
     },
     {
       "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-mellin-total-exterior",
       "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtMellinTotalExterior",
       "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtMellinTotalExterior.lean",
       "status": "merged_upstream",
-      "upstream_commit": "7040784bc",
-      "upstream_commit_full": "7040784bc0bc66dfd6f1050910df6a7967759058",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "lines": 585,
       "community_imports": [
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtMellinActualTail",
         "Conjectures.Goldbach.AlpogeRouteRatiosSqrtMellinReflectedTail",
         "Conjectures.Goldbach.AlpogeRouteWeightedConductorBudget"
       ],
-      "standalone_mathlib": false
+      "standalone_mathlib": false,
+      "upstream_commit": "7040784bc",
+      "upstream_commit_full": "7040784bc0bc66dfd6f1050910df6a7967759058"
     },
     {
-      "gap_id": "L-goldbach-synth-lichtman-pascadi-parametric-goldbach-upper-bound",
-      "module": "Conjectures.Goldbach.SynthLichtmanPascadiParametricGoldbachUpperBound",
-      "file": "lean/Conjectures/Goldbach/SynthLichtmanPascadiParametricGoldbachUpperBound.lean",
-      "status": "independent_verified",
-      "upstream_commit": null,
-      "upstream_commit_full": null,
+      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-pruned-singular-series-grid",
+      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid",
+      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid.lean",
+      "status": "merged_upstream",
       "date": "2026-12-11",
-      "lines": 812,
+      "lines": 379,
       "community_imports": [
-        "Conjectures.Goldbach.CentralPrimeAlmostPrimeSeven",
-        "Conjectures.Goldbach.Mertens1874ThreePrimeTheorems"
+        "Conjectures.Goldbach.AlpogeRouteRatiosPrincipalPositiveDivisorBudget",
+        "Conjectures.Goldbach.AlpogeRouteRatiosPrincipalResidueSelectorEnvelope",
+        "Conjectures.Goldbach.AlpogeRouteRatiosPrincipalWeightedDivisorReindex"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "e0c2463e1",
+      "upstream_commit_full": "e0c2463e18cba6e7a9f69f78d2d6285f91654235"
+    },
+    {
+      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-reflected-parity-beta-collapse",
+      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtReflectedParityBetaCollapse",
+      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtReflectedParityBetaCollapse.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 626,
+      "community_imports": [
+        "Conjectures.Goldbach.GouRatiosPointwiseContinuation.BetaIoi",
+        "Conjectures.Goldbach.GouRatiosPointwiseContinuation.MellinPairing"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "14919030f",
+      "upstream_commit_full": "14919030fb22e25ab655d42bc9a6aed8ad7d1910"
+    },
+    {
+      "gap_id": "L-goldbach-alpoge-route-ratios-sqrt-single-conductor-main-bound",
+      "module": "Conjectures.Goldbach.AlpogeRouteRatiosSqrtSingleConductorMainBound",
+      "file": "lean/Conjectures/Goldbach/AlpogeRouteRatiosSqrtSingleConductorMainBound.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 765,
+      "community_imports": [
+        "Conjectures.Goldbach.GouRatiosPointwiseContinuation.MainContours",
+        "Conjectures.Goldbach.GouRatiosPointwiseContinuation.Principal",
+        "Conjectures.Goldbach.AlpogeRouteRatiosSqrtPrunedSingularSeriesGrid"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "4a6b155f2",
+      "upstream_commit_full": "4a6b155f2fd38c40357e781e2637af55b8ce328e"
+    },
+    {
+      "gap_id": "L-goldbach-alpoge-wang-determinant-fiber-budget",
+      "module": "Conjectures.Goldbach.AlpogeWangDeterminantFiberBudget",
+      "file": "lean/Conjectures/Goldbach/AlpogeWangDeterminantFiberBudget.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 149,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "1f37aa858",
+      "upstream_commit_full": "1f37aa85872ebd4a06d1b4b5759247d43a1c2c22"
+    },
+    {
+      "gap_id": "L-goldbach-alpoge-wang-low-farey-scaled-poisson",
+      "module": "Conjectures.Goldbach.AlpogeWangLowFareyScaledPoisson",
+      "file": "lean/Conjectures/Goldbach/AlpogeWangLowFareyScaledPoisson.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 97,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "1a7f237d2",
+      "upstream_commit_full": "1a7f237d2630b8a7a9304509b0c4de32741f7eaa"
+    },
+    {
+      "gap_id": "L-goldbach-anf-cesaro-bhowmik-ruzsa-inverse-theorem",
+      "module": "Conjectures.Goldbach.AnfCesaroBhowmikRuzsaInverseTheorem",
+      "file": "lean/Conjectures/Goldbach/AnfCesaroBhowmikRuzsaInverseTheorem.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 139,
+      "community_imports": [
+        "Main",
+        "Conjectures.Goldbach.RhSchoenfeldPsi"
       ],
       "standalone_mathlib": false
     },
     {
-      "gap_id": "L-goldbach-wang-nonzero-smooth-compact-window",
-      "module": "Conjectures.Goldbach.WangNonzeroSmoothCompactWindow",
-      "file": "lean/Conjectures/Goldbach/WangNonzeroSmoothCompactWindow.lean",
+      "gap_id": "L-goldbach-anf-cesaro-chebyshev-to-goldbach-bridge",
+      "module": "Conjectures.Goldbach.AnfCesaroChebyshevToGoldbachBridge",
+      "file": "lean/Conjectures/Goldbach/AnfCesaroChebyshevToGoldbachBridge.lean",
       "status": "independent_verified",
-      "upstream_commit": null,
-      "upstream_commit_full": null,
+      "date": "2026-12-11",
+      "lines": 174,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-anf-cesaro-order2-binomial-bridge",
+      "module": "Conjectures.Goldbach.AnfCesaroOrder2BinomialBridge",
+      "file": "lean/Conjectures/Goldbach/AnfCesaroOrder2BinomialBridge.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 76,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-anf-hlpower-square-target-criterion",
+      "module": "Conjectures.Goldbach.AnfHlpowerSquareTargetCriterion",
+      "file": "lean/Conjectures/Goldbach/AnfHlpowerSquareTargetCriterion.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 41,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-anf-minp-double-counting-coverage-bound",
+      "module": "Conjectures.Goldbach.AnfMinpDoubleCountingCoverageBound",
+      "file": "lean/Conjectures/Goldbach/AnfMinpDoubleCountingCoverageBound.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 33,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-anf-minp-first-jump-nineteen-benchmark",
+      "module": "Conjectures.Goldbach.AnfMinpFirstJumpNineteenBenchmark",
+      "file": "lean/Conjectures/Goldbach/AnfMinpFirstJumpNineteenBenchmark.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 10,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-anf-minp-goldbach-prime-mod6-gap-six",
+      "module": "Conjectures.Goldbach.AnfMinpGoldbachPrimeMod6GapSix",
+      "file": "lean/Conjectures/Goldbach/AnfMinpGoldbachPrimeMod6GapSix.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 30,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-anf-minp-unbounded-factorial-theorem",
+      "module": "Conjectures.Goldbach.AnfMinpUnboundedFactorialTheorem",
+      "file": "lean/Conjectures/Goldbach/AnfMinpUnboundedFactorialTheorem.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 20,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-anf-sparse-missing-digit1-carry-obstruction",
+      "module": "Conjectures.Goldbach.AnfSparseMissingDigit1CarryObstruction",
+      "file": "lean/Conjectures/Goldbach/AnfSparseMissingDigit1CarryObstruction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 26,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "e7fffce3a",
+      "upstream_commit_full": "e7fffce3a7c73a2d662fab375ce88b675c2e1f1f"
+    },
+    {
+      "gap_id": "L-goldbach-anf-sparse-ps-binary-subcritical-obstruction",
+      "module": "Conjectures.Goldbach.AnfSparsePsBinarySubcriticalObstruction",
+      "file": "lean/Conjectures/Goldbach/AnfSparsePsBinarySubcriticalObstruction.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 85,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-anf-sparse-tolev-integer-exponent-obstruction",
+      "module": "Conjectures.Goldbach.AnfSparseTolevIntegerExponentObstruction",
+      "file": "lean/Conjectures/Goldbach/AnfSparseTolevIntegerExponentObstruction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 29,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "c9641d2df",
+      "upstream_commit_full": "c9641d2dfef93e2a44d2ab0efb312e935fac48a5"
+    },
+    {
+      "gap_id": "L-goldbach-ant-cyclo-cohen-quotient-complete-non-two-power",
+      "module": "Conjectures.Goldbach.AntCycloCohenQuotientCompleteNonTwoPower",
+      "file": "lean/Conjectures/Goldbach/AntCycloCohenQuotientCompleteNonTwoPower.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 123,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-cyclo-field-finrank-totient",
+      "module": "Conjectures.Goldbach.AntCycloFieldFinrankTotient",
+      "file": "lean/Conjectures/Goldbach/AntCycloFieldFinrankTotient.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 12,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-cyclo-five-two-inert-norm-sixteen",
+      "module": "Conjectures.Goldbach.AntCycloFiveTwoInertNormSixteen",
+      "file": "lean/Conjectures/Goldbach/AntCycloFiveTwoInertNormSixteen.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 50,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-cyclo-poly-eval-one-composite-nonpower",
+      "module": "Conjectures.Goldbach.AntCycloPolyEvalOneCompositeNonpower",
+      "file": "lean/Conjectures/Goldbach/AntCycloPolyEvalOneCompositeNonpower.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 15,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-absnorm-one-iff-top",
+      "module": "Conjectures.Goldbach.AntOkAbsnormOneIffTop",
+      "file": "lean/Conjectures/Goldbach/AntOkAbsnormOneIffTop.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 9,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-cohen-global-binary-unit-sum-iff",
+      "module": "Conjectures.Goldbach.AntOkCohenGlobalBinaryUnitSumIff",
+      "file": "lean/Conjectures/Goldbach/AntOkCohenGlobalBinaryUnitSumIff.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 95,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-cohen-global-ternary-unit-sum-iff",
+      "module": "Conjectures.Goldbach.AntOkCohenGlobalTernaryUnitSumIff",
+      "file": "lean/Conjectures/Goldbach/AntOkCohenGlobalTernaryUnitSumIff.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 97,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-norm-two-binary-prime-obstruction",
+      "module": "Conjectures.Goldbach.AntOkNormTwoBinaryPrimeObstruction",
+      "file": "lean/Conjectures/Goldbach/AntOkNormTwoBinaryPrimeObstruction.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 29,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-norm-two-quotient-zmod-two",
+      "module": "Conjectures.Goldbach.AntOkNormTwoQuotientZmodTwo",
+      "file": "lean/Conjectures/Goldbach/AntOkNormTwoQuotientZmodTwo.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 20,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-norm-two-ternary-parity-class",
+      "module": "Conjectures.Goldbach.AntOkNormTwoTernaryParityClass",
+      "file": "lean/Conjectures/Goldbach/AntOkNormTwoTernaryParityClass.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 30,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-pid-iff-irreducible-prime",
+      "module": "Conjectures.Goldbach.AntOkPidIffIrreduciblePrime",
+      "file": "lean/Conjectures/Goldbach/AntOkPidIffIrreduciblePrime.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 17,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-prime-power-unit-sum-iff",
+      "module": "Conjectures.Goldbach.AntOkPrimePowerUnitSumIff",
+      "file": "lean/Conjectures/Goldbach/AntOkPrimePowerUnitSumIff.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 87,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-residue-unit-sum-iff-norm-ne-two",
+      "module": "Conjectures.Goldbach.AntOkResidueUnitSumIffNormNeTwo",
+      "file": "lean/Conjectures/Goldbach/AntOkResidueUnitSumIffNormNeTwo.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 51,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-two-or-three-units-at-most-one-norm-two",
+      "module": "Conjectures.Goldbach.AntOkTwoOrThreeUnitsAtMostOneNormTwo",
+      "file": "lean/Conjectures/Goldbach/AntOkTwoOrThreeUnitsAtMostOneNormTwo.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 127,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-ok-unit-scaling-binary-prime-sum",
+      "module": "Conjectures.Goldbach.AntOkUnitScalingBinaryPrimeSum",
+      "file": "lean/Conjectures/Goldbach/AntOkUnitScalingBinaryPrimeSum.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 23,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-okpoly-lemos-araujo-half-integer-monic",
+      "module": "Conjectures.Goldbach.AntOkpolyLemosAraujoHalfIntegerMonic",
+      "file": "lean/Conjectures/Goldbach/AntOkpolyLemosAraujoHalfIntegerMonic.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 298,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "f10348a45",
+      "upstream_commit_full": "f10348a45ff98624addd78467686d4d537b510ed"
+    },
+    {
+      "gap_id": "L-goldbach-ant-okpoly-monic-linear-no-binary-monic-irreducibles",
+      "module": "Conjectures.Goldbach.AntOkpolyMonicLinearNoBinaryMonicIrreducibles",
+      "file": "lean/Conjectures/Goldbach/AntOkpolyMonicLinearNoBinaryMonicIrreducibles.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 31,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "cf68e8557",
+      "upstream_commit_full": "cf68e85571a750300aafdae24cb146cd0dc855ed"
+    },
+    {
+      "gap_id": "L-goldbach-ant-param-quadalg-norm-add-and-parallelogram",
+      "module": "Conjectures.Goldbach.AntParamQuadalgNormAddAndParallelogram",
+      "file": "lean/Conjectures/Goldbach/AntParamQuadalgNormAddAndParallelogram.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 15,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-param-quadalg-prime-norm-irreducible",
+      "module": "Conjectures.Goldbach.AntParamQuadalgPrimeNormIrreducible",
+      "file": "lean/Conjectures/Goldbach/AntParamQuadalgPrimeNormIrreducible.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 18,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-param-zsqrtd-even-d-parity-law",
+      "module": "Conjectures.Goldbach.AntParamZsqrtdEvenDParityLaw",
+      "file": "lean/Conjectures/Goldbach/AntParamZsqrtdEvenDParityLaw.lean",
+      "status": "independent_verified",
       "date": "2026-12-11",
       "lines": 16,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-param-zsqrtd-prime-norm-irreducible",
+      "module": "Conjectures.Goldbach.AntParamZsqrtdPrimeNormIrreducible",
+      "file": "lean/Conjectures/Goldbach/AntParamZsqrtdPrimeNormIrreducible.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 19,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-waring-ok-norm-two-ideal-square-sum-parity",
+      "module": "Conjectures.Goldbach.AntWaringOkNormTwoIdealSquareSumParity",
+      "file": "lean/Conjectures/Goldbach/AntWaringOkNormTwoIdealSquareSumParity.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 30,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-zneg2-ramified-two-unique-norm-two",
+      "module": "Conjectures.Goldbach.AntZneg2RamifiedTwoUniqueNormTwo",
+      "file": "lean/Conjectures/Goldbach/AntZneg2RamifiedTwoUniqueNormTwo.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 82,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-zneg2-units-and-norm-nonneg",
+      "module": "Conjectures.Goldbach.AntZneg2UnitsAndNormNonneg",
+      "file": "lean/Conjectures/Goldbach/AntZneg2UnitsAndNormNonneg.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 32,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-zneg5-every-prime-element-odd-norm",
+      "module": "Conjectures.Goldbach.AntZneg5EveryPrimeElementOddNorm",
+      "file": "lean/Conjectures/Goldbach/AntZneg5EveryPrimeElementOddNorm.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 130,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-zneg5-no-norm-two-or-three-and-units",
+      "module": "Conjectures.Goldbach.AntZneg5NoNormTwoOrThreeAndUnits",
+      "file": "lean/Conjectures/Goldbach/AntZneg5NoNormTwoOrThreeAndUnits.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 49,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-ant-zneg5-odd-class-zero-binary-prime-sums",
+      "module": "Conjectures.Goldbach.AntZneg5OddClassZeroBinaryPrimeSums",
+      "file": "lean/Conjectures/Goldbach/AntZneg5OddClassZeroBinaryPrimeSums.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 122,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "0c179c152",
+      "upstream_commit_full": "0c179c1526b3020640fc61b199373bbc57b4c17e"
+    },
+    {
+      "gap_id": "L-goldbach-ant-zneg5-two-three-irreducible-not-prime",
+      "module": "Conjectures.Goldbach.AntZneg5TwoThreeIrreducibleNotPrime",
+      "file": "lean/Conjectures/Goldbach/AntZneg5TwoThreeIrreducibleNotPrime.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 166,
       "community_imports": [],
       "standalone_mathlib": true
     },
@@ -304,8 +623,6 @@
       "module": "Conjectures.Goldbach.DivisorApSelbergHooleyPointwise",
       "file": "lean/Conjectures/Goldbach/DivisorApSelbergHooleyPointwise.lean",
       "status": "independent_verified",
-      "upstream_commit": null,
-      "upstream_commit_full": null,
       "date": "2026-12-11",
       "lines": 1927,
       "community_imports": [
@@ -318,12 +635,684 @@
       "standalone_mathlib": false
     },
     {
+      "gap_id": "L-goldbach-explore-additive-energy-representation-l2-cauchy-lower",
+      "module": "Conjectures.Goldbach.ExploreAdditiveEnergyRepresentationL2CauchyLower",
+      "file": "lean/Conjectures/Goldbach/ExploreAdditiveEnergyRepresentationL2CauchyLower.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 25,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-b47-squarefree-mobius-parity-exact-split",
+      "module": "Conjectures.Goldbach.ExploreB47SquarefreeMobiusParityExactSplit",
+      "file": "lean/Conjectures/Goldbach/ExploreB47SquarefreeMobiusParityExactSplit.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 71,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-b47-sum-vs-difference-energy-exact-identity",
+      "module": "Conjectures.Goldbach.ExploreB47SumVsDifferenceEnergyExactIdentity",
+      "file": "lean/Conjectures/Goldbach/ExploreB47SumVsDifferenceEnergyExactIdentity.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 108,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "d11082087",
+      "upstream_commit_full": "d110820879a8d3289aa77b25d3b6ed63cf4f48bb"
+    },
+    {
+      "gap_id": "L-goldbach-explore-b48-hurwitz-sqrt5-farey-safety-margin",
+      "module": "Conjectures.Goldbach.ExploreB48HurwitzSqrt5FareySafetyMargin",
+      "file": "lean/Conjectures/Goldbach/ExploreB48HurwitzSqrt5FareySafetyMargin.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 39,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-b48-ingham-divisor-moment-log-convexity",
+      "module": "Conjectures.Goldbach.ExploreB48InghamDivisorMomentLogConvexity",
+      "file": "lean/Conjectures/Goldbach/ExploreB48InghamDivisorMomentLogConvexity.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 80,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-b49-restricted-sumset-diagonal-split-identity",
+      "module": "Conjectures.Goldbach.ExploreB49RestrictedSumsetDiagonalSplitIdentity",
+      "file": "lean/Conjectures/Goldbach/ExploreB49RestrictedSumsetDiagonalSplitIdentity.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 118,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-bdh-variance-markov-bad-modulus-count",
+      "module": "Conjectures.Goldbach.ExploreBdhVarianceMarkovBadModulusCount",
+      "file": "lean/Conjectures/Goldbach/ExploreBdhVarianceMarkovBadModulusCount.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 57,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-bilinear-type2-cauchy-schwarz-weyl-transfer",
+      "module": "Conjectures.Goldbach.ExploreBilinearType2CauchySchwarzWeylTransfer",
+      "file": "lean/Conjectures/Goldbach/ExploreBilinearType2CauchySchwarzWeylTransfer.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 109,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-brun-titchmarsh-regime-crossover-goldfeld-iwaniec",
+      "module": "Conjectures.Goldbach.ExploreBrunTitchmarshRegimeCrossoverGoldfeldIwaniec",
+      "file": "lean/Conjectures/Goldbach/ExploreBrunTitchmarshRegimeCrossoverGoldfeldIwaniec.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 11,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-brun-titchmarsh-sum-over-moduli-reciprocal-totient",
+      "module": "Conjectures.Goldbach.ExploreBrunTitchmarshSumOverModuliReciprocalTotient",
+      "file": "lean/Conjectures/Goldbach/ExploreBrunTitchmarshSumOverModuliReciprocalTotient.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 42,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-brun-titchmarsh-switched-triple-upper-transfer",
+      "module": "Conjectures.Goldbach.ExploreBrunTitchmarshSwitchedTripleUpperTransfer",
+      "file": "lean/Conjectures/Goldbach/ExploreBrunTitchmarshSwitchedTripleUpperTransfer.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 25,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-buchstab-identity-two-scale-exact-sifting",
+      "module": "Conjectures.Goldbach.ExploreBuchstabIdentityTwoScaleExactSifting",
+      "file": "lean/Conjectures/Goldbach/ExploreBuchstabIdentityTwoScaleExactSifting.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 99,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-burgess-r2-r3-quadratic-nonresidue-exponent-ladder",
+      "module": "Conjectures.Goldbach.ExploreBurgessR2R3QuadraticNonresidueExponentLadder",
+      "file": "lean/Conjectures/Goldbach/ExploreBurgessR2R3QuadraticNonresidueExponentLadder.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 13,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-chebyshev-central-binomial-prime-counting-envelope",
+      "module": "Conjectures.Goldbach.ExploreChebyshevCentralBinomialPrimeCountingEnvelope",
+      "file": "lean/Conjectures/Goldbach/ExploreChebyshevCentralBinomialPrimeCountingEnvelope.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 28,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-chen-p2-vs-switched-p3-positive-density-criterion",
+      "module": "Conjectures.Goldbach.ExploreChenP2VsSwitchedP3PositiveDensityCriterion",
+      "file": "lean/Conjectures/Goldbach/ExploreChenP2VsSwitchedP3PositiveDensityCriterion.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 49,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-dispersion-cauchy-bilinear-variance-split",
+      "module": "Conjectures.Goldbach.ExploreDispersionCauchyBilinearVarianceSplit",
+      "file": "lean/Conjectures/Goldbach/ExploreDispersionCauchyBilinearVarianceSplit.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 45,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-dyadic-2k-cubic-gowers-8vertex-difference-law",
+      "module": "Conjectures.Goldbach.ExploreDyadic2kCubicGowers8vertexDifferenceLaw",
+      "file": "lean/Conjectures/Goldbach/ExploreDyadic2kCubicGowers8vertexDifferenceLaw.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 96,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "76a8afdb2",
+      "upstream_commit_full": "76a8afdb27565ed64eb65089bf665c96ca1a5f73"
+    },
+    {
+      "gap_id": "L-goldbach-explore-dyadic-2k-levelset-minor-arc-l2-energy",
+      "module": "Conjectures.Goldbach.ExploreDyadic2kLevelsetMinorArcL2Energy",
+      "file": "lean/Conjectures/Goldbach/ExploreDyadic2kLevelsetMinorArcL2Energy.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 137,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b464d5d85",
+      "upstream_commit_full": "b464d5d85aeb3e7a4282214c239ad35a2d87fda3"
+    },
+    {
+      "gap_id": "L-goldbach-explore-dyadic-2k-prime-power-twin-constant-lower-bound",
+      "module": "Conjectures.Goldbach.ExploreDyadic2kPrimePowerTwinConstantLowerBound",
+      "file": "lean/Conjectures/Goldbach/ExploreDyadic2kPrimePowerTwinConstantLowerBound.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 201,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "1dbf1f17c",
+      "upstream_commit_full": "1dbf1f17c32efe80c51b89ef97903afe5100fd2d"
+    },
+    {
+      "gap_id": "L-goldbach-explore-dyadic-2k-zero-pair-interference-positivity-reduction",
+      "module": "Conjectures.Goldbach.ExploreDyadic2kZeroPairInterferencePositivityReduction",
+      "file": "lean/Conjectures/Goldbach/ExploreDyadic2kZeroPairInterferencePositivityReduction.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 438,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-erdos-fuchs-representation-variance-doubling",
+      "module": "Conjectures.Goldbach.ExploreErdosFuchsRepresentationVarianceDoubling",
+      "file": "lean/Conjectures/Goldbach/ExploreErdosFuchsRepresentationVarianceDoubling.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 63,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-explicit-formula-off-line-zero-contribution-split",
+      "module": "Conjectures.Goldbach.ExploreExplicitFormulaOffLineZeroContributionSplit",
+      "file": "lean/Conjectures/Goldbach/ExploreExplicitFormulaOffLineZeroContributionSplit.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 16,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "9bcd9471c",
+      "upstream_commit_full": "9bcd9471cc8366e26a122e6eaf1808932f078a41"
+    },
+    {
+      "gap_id": "L-goldbach-explore-gallagher-dyadic-exponent-balance-window",
+      "module": "Conjectures.Goldbach.ExploreGallagherDyadicExponentBalanceWindow",
+      "file": "lean/Conjectures/Goldbach/ExploreGallagherDyadicExponentBalanceWindow.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 21,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-gallagher-hybrid-vs-naive-product-saving",
+      "module": "Conjectures.Goldbach.ExploreGallagherHybridVsNaiveProductSaving",
+      "file": "lean/Conjectures/Goldbach/ExploreGallagherHybridVsNaiveProductSaving.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 11,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-goldbach-representation-support-from-l2-energy",
+      "module": "Conjectures.Goldbach.ExploreGoldbachRepresentationSupportFromL2Energy",
+      "file": "lean/Conjectures/Goldbach/ExploreGoldbachRepresentationSupportFromL2Energy.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 76,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "68f83b1e9",
+      "upstream_commit_full": "68f83b1e94872f4ef6d449e2c54ffa0f5c3dca47"
+    },
+    {
+      "gap_id": "L-goldbach-explore-greaves-truncated-weight-comparison",
+      "module": "Conjectures.Goldbach.ExploreGreavesTruncatedWeightComparison",
+      "file": "lean/Conjectures/Goldbach/ExploreGreavesTruncatedWeightComparison.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 23,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-halasz-daboussi-minor-arc-parity-closure",
+      "module": "Conjectures.Goldbach.ExploreHalaszDaboussiMinorArcParityClosure",
+      "file": "lean/Conjectures/Goldbach/ExploreHalaszDaboussiMinorArcParityClosure.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 58,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "4c6953239",
+      "upstream_commit_full": "4c695323918c7346cb3b2d210a65556872533a6f"
+    },
+    {
+      "gap_id": "L-goldbach-explore-huxley-subdivision-large-values-telescoping",
+      "module": "Conjectures.Goldbach.ExploreHuxleySubdivisionLargeValuesTelescoping",
+      "file": "lean/Conjectures/Goldbach/ExploreHuxleySubdivisionLargeValuesTelescoping.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 45,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-kloosterman-fraction-bilinear-cauchy-doubling",
+      "module": "Conjectures.Goldbach.ExploreKloostermanFractionBilinearCauchyDoubling",
+      "file": "lean/Conjectures/Goldbach/ExploreKloostermanFractionBilinearCauchyDoubling.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 74,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-kloosterman-sum-modulus-chinese-factorization",
+      "module": "Conjectures.Goldbach.ExploreKloostermanSumModulusChineseFactorization",
+      "file": "lean/Conjectures/Goldbach/ExploreKloostermanSumModulusChineseFactorization.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 110,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-kuhn-richert-weight-exact-pr-positivity",
+      "module": "Conjectures.Goldbach.ExploreKuhnRichertWeightExactPrPositivity",
+      "file": "lean/Conjectures/Goldbach/ExploreKuhnRichertWeightExactPrPositivity.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 71,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-kuznetsov-kim-sarnak-spectral-penalty-saving",
+      "module": "Conjectures.Goldbach.ExploreKuznetsovKimSarnakSpectralPenaltySaving",
+      "file": "lean/Conjectures/Goldbach/ExploreKuznetsovKimSarnakSpectralPenaltySaving.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 18,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-large-values-dyadic-zero-count-aggregation",
+      "module": "Conjectures.Goldbach.ExploreLargeValuesDyadicZeroCountAggregation",
+      "file": "lean/Conjectures/Goldbach/ExploreLargeValuesDyadicZeroCountAggregation.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 38,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-linnik-2k-exponential-decay-exceptional-bound",
+      "module": "Conjectures.Goldbach.ExploreLinnik2kExponentialDecayExceptionalBound",
+      "file": "lean/Conjectures/Goldbach/ExploreLinnik2kExponentialDecayExceptionalBound.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 313,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "6ef8872c7",
+      "upstream_commit_full": "6ef8872c7a85c0863741d4957a250dd50cc313ca"
+    },
+    {
+      "gap_id": "L-goldbach-explore-maass-eigenvalue-spectral-parameter-duality",
+      "module": "Conjectures.Goldbach.ExploreMaassEigenvalueSpectralParameterDuality",
+      "file": "lean/Conjectures/Goldbach/ExploreMaassEigenvalueSpectralParameterDuality.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 13,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-mv-sharp-additive-large-sieve-farey-gain",
+      "module": "Conjectures.Goldbach.ExploreMvSharpAdditiveLargeSieveFareyGain",
+      "file": "lean/Conjectures/Goldbach/ExploreMvSharpAdditiveLargeSieveFareyGain.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 12,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-nagura-shells-to-goldbach-complement-localization",
+      "module": "Conjectures.Goldbach.ExploreNaguraShellsToGoldbachComplementLocalization",
+      "file": "lean/Conjectures/Goldbach/ExploreNaguraShellsToGoldbachComplementLocalization.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 38,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-offline-zero-fraction-symmetry-pairing-bound",
+      "module": "Conjectures.Goldbach.ExploreOfflineZeroFractionSymmetryPairingBound",
+      "file": "lean/Conjectures/Goldbach/ExploreOfflineZeroFractionSymmetryPairingBound.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 9,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "397a1c637",
+      "upstream_commit_full": "397a1c637b130c39e308a44a2a5599b617c9b01b"
+    },
+    {
+      "gap_id": "L-goldbach-explore-page-siegel-zero-repulsion-exclusion-interval",
+      "module": "Conjectures.Goldbach.ExplorePageSiegelZeroRepulsionExclusionInterval",
+      "file": "lean/Conjectures/Goldbach/ExplorePageSiegelZeroRepulsionExclusionInterval.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 41,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-parametric-major-arc-l4-exceptional-bound",
+      "module": "Conjectures.Goldbach.ExploreParametricMajorArcL4ExceptionalBound",
+      "file": "lean/Conjectures/Goldbach/ExploreParametricMajorArcL4ExceptionalBound.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 179,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-primorial-reflection-sieved-goldbach-closure",
+      "module": "Conjectures.Goldbach.ExplorePrimorialReflectionSievedGoldbachClosure",
+      "file": "lean/Conjectures/Goldbach/ExplorePrimorialReflectionSievedGoldbachClosure.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 53,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "2c64ceeda",
+      "upstream_commit_full": "2c64ceeda9261fcca81ce104e51e36290689637e"
+    },
+    {
+      "gap_id": "L-goldbach-explore-ramanujan-singular-series-l2-second-moment",
+      "module": "Conjectures.Goldbach.ExploreRamanujanSingularSeriesL2SecondMoment",
+      "file": "lean/Conjectures/Goldbach/ExploreRamanujanSingularSeriesL2SecondMoment.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 188,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "ac9ab1830",
+      "upstream_commit_full": "ac9ab1830cbe1483df54809b5662c5fadfdbc24e"
+    },
+    {
+      "gap_id": "L-goldbach-explore-richert-weighted-sum-to-pr-lower-bound",
+      "module": "Conjectures.Goldbach.ExploreRichertWeightedSumToPrLowerBound",
+      "file": "lean/Conjectures/Goldbach/ExploreRichertWeightedSumToPrLowerBound.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 121,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-sathe-selberg-poisson-shell-ratio-identity",
+      "module": "Conjectures.Goldbach.ExploreSatheSelbergPoissonShellRatioIdentity",
+      "file": "lean/Conjectures/Goldbach/ExploreSatheSelbergPoissonShellRatioIdentity.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 51,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-selberg-lambda-squared-nonneg-indicator-majorant",
+      "module": "Conjectures.Goldbach.ExploreSelbergLambdaSquaredNonnegIndicatorMajorant",
+      "file": "lean/Conjectures/Goldbach/ExploreSelbergLambdaSquaredNonnegIndicatorMajorant.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 23,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-selberg-quadratic-form-diagonalization-minimum",
+      "module": "Conjectures.Goldbach.ExploreSelbergQuadraticFormDiagonalizationMinimum",
+      "file": "lean/Conjectures/Goldbach/ExploreSelbergQuadraticFormDiagonalizationMinimum.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 52,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "ea533021a",
+      "upstream_commit_full": "ea533021a46d674ff57afdee65147b12e5eb9d57"
+    },
+    {
+      "gap_id": "L-goldbach-explore-selberg-sieve-binary-goldbach-factor-four-vs-two",
+      "module": "Conjectures.Goldbach.ExploreSelbergSieveBinaryGoldbachFactorFourVsTwo",
+      "file": "lean/Conjectures/Goldbach/ExploreSelbergSieveBinaryGoldbachFactorFourVsTwo.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 11,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "d6a9607bd",
+      "upstream_commit_full": "d6a9607bd91d2043aa6ced90c879ba9cb958ea94"
+    },
+    {
+      "gap_id": "L-goldbach-explore-sidon-set-minimal-additive-energy-characterization",
+      "module": "Conjectures.Goldbach.ExploreSidonSetMinimalAdditiveEnergyCharacterization",
+      "file": "lean/Conjectures/Goldbach/ExploreSidonSetMinimalAdditiveEnergyCharacterization.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 40,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "07ced41c7",
+      "upstream_commit_full": "07ced41c70b344d80484246fa7c152644dd2a761"
+    },
+    {
+      "gap_id": "L-goldbach-explore-sieve-upper-lower-gap-to-bilinear-deficit",
+      "module": "Conjectures.Goldbach.ExploreSieveUpperLowerGapToBilinearDeficit",
+      "file": "lean/Conjectures/Goldbach/ExploreSieveUpperLowerGapToBilinearDeficit.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 121,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-smooth-rough-dickman-complement-conservation",
+      "module": "Conjectures.Goldbach.ExploreSmoothRoughDickmanComplementConservation",
+      "file": "lean/Conjectures/Goldbach/ExploreSmoothRoughDickmanComplementConservation.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 33,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "82c951752",
+      "upstream_commit_full": "82c9517524ed11be55ec5836979f3ed9e47fe510"
+    },
+    {
+      "gap_id": "L-goldbach-explore-tatuzawa-effective-siegel-dichotomy-exception",
+      "module": "Conjectures.Goldbach.ExploreTatuzawaEffectiveSiegelDichotomyException",
+      "file": "lean/Conjectures/Goldbach/ExploreTatuzawaEffectiveSiegelDichotomyException.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 34,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-tau3-exact-triple-factorization-count",
+      "module": "Conjectures.Goldbach.ExploreTau3ExactTripleFactorizationCount",
+      "file": "lean/Conjectures/Goldbach/ExploreTau3ExactTripleFactorizationCount.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 152,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-tau3-level-progression-hierarchy-58-21-9",
+      "module": "Conjectures.Goldbach.ExploreTau3LevelProgressionHierarchy58Part21Part9",
+      "file": "lean/Conjectures/Goldbach/ExploreTau3LevelProgressionHierarchy58Part21Part9.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 21,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-trace-bilinear-saving-to-shifted-ap-cancellation",
+      "module": "Conjectures.Goldbach.ExploreTraceBilinearSavingToShiftedApCancellation",
+      "file": "lean/Conjectures/Goldbach/ExploreTraceBilinearSavingToShiftedApCancellation.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 22,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-trace-correlation-diagonal-offdiagonal-split",
+      "module": "Conjectures.Goldbach.ExploreTraceCorrelationDiagonalOffdiagonalSplit",
+      "file": "lean/Conjectures/Goldbach/ExploreTraceCorrelationDiagonalOffdiagonalSplit.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 55,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-trilinear-type-i3-modulus-split-bound",
+      "module": "Conjectures.Goldbach.ExploreTrilinearTypeI3ModulusSplitBound",
+      "file": "lean/Conjectures/Goldbach/ExploreTrilinearTypeI3ModulusSplitBound.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 32,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-turan-kubilius-chebyshev-deviation-shell-bound",
+      "module": "Conjectures.Goldbach.ExploreTuranKubiliusChebyshevDeviationShellBound",
+      "file": "lean/Conjectures/Goldbach/ExploreTuranKubiliusChebyshevDeviationShellBound.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 28,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-twf-5over8-sieve-margin-to-chen-lift",
+      "module": "Conjectures.Goldbach.ExploreTwf5over8SieveMarginToChenLift",
+      "file": "lean/Conjectures/Goldbach/ExploreTwf5over8SieveMarginToChenLift.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 37,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-type2-semiprime-strip-upper-to-goldbach-lower",
+      "module": "Conjectures.Goldbach.ExploreType2SemiprimeStripUpperToGoldbachLower",
+      "file": "lean/Conjectures/Goldbach/ExploreType2SemiprimeStripUpperToGoldbachLower.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 84,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "d794085a9",
+      "upstream_commit_full": "d794085a9ecd93d461a65215b593b23f5caa4c86"
+    },
+    {
+      "gap_id": "L-goldbach-explore-van-der-corput-second-derivative-minimax-sqrt",
+      "module": "Conjectures.Goldbach.ExploreVanDerCorputSecondDerivativeMinimaxSqrt",
+      "file": "lean/Conjectures/Goldbach/ExploreVanDerCorputSecondDerivativeMinimaxSqrt.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 44,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-vaughan-type1-type2-exponential-sum-split",
+      "module": "Conjectures.Goldbach.ExploreVaughanType1Type2ExponentialSumSplit",
+      "file": "lean/Conjectures/Goldbach/ExploreVaughanType1Type2ExponentialSumSplit.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 256,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-voronoi-totient-dispersion-remainder-budget",
+      "module": "Conjectures.Goldbach.ExploreVoronoiTotientDispersionRemainderBudget",
+      "file": "lean/Conjectures/Goldbach/ExploreVoronoiTotientDispersionRemainderBudget.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 55,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "6de03be22",
+      "upstream_commit_full": "6de03be22f059692e5a9459afdde05bec54c670d"
+    },
+    {
+      "gap_id": "L-goldbach-explore-watt-exceptional-maass-weighted-spectral-sum",
+      "module": "Conjectures.Goldbach.ExploreWattExceptionalMaassWeightedSpectralSum",
+      "file": "lean/Conjectures/Goldbach/ExploreWattExceptionalMaassWeightedSpectralSum.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 22,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-explore-weyl-vs-bdg-minor-arc-saving-crossover",
+      "module": "Conjectures.Goldbach.ExploreWeylVsBdgMinorArcSavingCrossover",
+      "file": "lean/Conjectures/Goldbach/ExploreWeylVsBdgMinorArcSavingCrossover.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 34,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
       "gap_id": "L-goldbach-littlewood-zeta-integrated-multiplicity",
       "module": "Conjectures.Goldbach.LittlewoodZetaIntegratedMultiplicity",
       "file": "lean/Conjectures/Goldbach/LittlewoodZetaIntegratedMultiplicity.lean",
       "status": "independent_verified",
-      "upstream_commit": null,
-      "upstream_commit_full": null,
       "date": "2026-12-11",
       "lines": 523,
       "community_imports": [
@@ -337,8 +1326,6 @@
       "module": "Conjectures.Goldbach.RoughFourthBand204",
       "file": "lean/Conjectures/Goldbach/RoughFourthBand204.lean",
       "status": "independent_verified",
-      "upstream_commit": null,
-      "upstream_commit_full": null,
       "date": "2026-12-11",
       "lines": 333,
       "community_imports": [
@@ -351,8 +1338,6 @@
       "module": "Conjectures.Goldbach.ShortIntervalMajorArcTruncatedConvolution",
       "file": "lean/Conjectures/Goldbach/ShortIntervalMajorArcTruncatedConvolution.lean",
       "status": "independent_verified",
-      "upstream_commit": null,
-      "upstream_commit_full": null,
       "date": "2026-12-11",
       "lines": 994,
       "community_imports": [
@@ -363,14 +1348,538 @@
       "standalone_mathlib": false
     },
     {
-      "gap_id": "L-goldbach-explore-tau3-exact-triple-factorization-count",
-      "module": "Conjectures.Goldbach.ExploreTau3ExactTripleFactorizationCount",
-      "file": "lean/Conjectures/Goldbach/ExploreTau3ExactTripleFactorizationCount.lean",
-      "status": "independent_verified",
-      "upstream_commit": null,
-      "upstream_commit_full": null,
+      "gap_id": "L-goldbach-synth-b47-annulus-vs-squarefree-parity-joint-survival",
+      "module": "Conjectures.Goldbach.SynthB47AnnulusVsSquarefreeParityJointSurvival",
+      "file": "lean/Conjectures/Goldbach/SynthB47AnnulusVsSquarefreeParityJointSurvival.lean",
+      "status": "merged_upstream",
       "date": "2026-12-11",
-      "lines": 152,
+      "lines": 129,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "174371050",
+      "upstream_commit_full": "174371050d315c4eb3d5712ceb61eb70d084c184"
+    },
+    {
+      "gap_id": "L-goldbach-synth-b47-duffin-schaeffer-baker-minor-arc-l2-survival",
+      "module": "Conjectures.Goldbach.SynthB47DuffinSchaefferBakerMinorArcL2Survival",
+      "file": "lean/Conjectures/Goldbach/SynthB47DuffinSchaefferBakerMinorArcL2Survival.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 54,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b47-erdos-tetali-kfold-vs-cauchy-energy-floor",
+      "module": "Conjectures.Goldbach.SynthB47ErdosTetaliKfoldVsCauchyEnergyFloor",
+      "file": "lean/Conjectures/Goldbach/SynthB47ErdosTetaliKfoldVsCauchyEnergyFloor.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 101,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b47-khintchine-duffin-schaeffer-coprime-compression",
+      "module": "Conjectures.Goldbach.SynthB47KhintchineDuffinSchaefferCoprimeCompression",
+      "file": "lean/Conjectures/Goldbach/SynthB47KhintchineDuffinSchaefferCoprimeCompression.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 70,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b47-plunnecke-ruzsa-doubling-coverage-floor",
+      "module": "Conjectures.Goldbach.SynthB47PlunneckeRuzsaDoublingCoverageFloor",
+      "file": "lean/Conjectures/Goldbach/SynthB47PlunneckeRuzsaDoublingCoverageFloor.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 57,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b47-prime-gap-energy-to-positive-density-goldbach",
+      "module": "Conjectures.Goldbach.SynthB47PrimeGapEnergyToPositiveDensityGoldbach",
+      "file": "lean/Conjectures/Goldbach/SynthB47PrimeGapEnergyToPositiveDensityGoldbach.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 141,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "2acd16ac8",
+      "upstream_commit_full": "2acd16ac81efd234268ca5a9ed404dac1ef8bf00"
+    },
+    {
+      "gap_id": "L-goldbach-synth-b47-ruzsa-distance-symmetry-and-triangle",
+      "module": "Conjectures.Goldbach.SynthB47RuzsaDistanceSymmetryAndTriangle",
+      "file": "lean/Conjectures/Goldbach/SynthB47RuzsaDistanceSymmetryAndTriangle.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 112,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b47-squarefree-erdos-kac-intersection-floor",
+      "module": "Conjectures.Goldbach.SynthB47SquarefreeErdosKacIntersectionFloor",
+      "file": "lean/Conjectures/Goldbach/SynthB47SquarefreeErdosKacIntersectionFloor.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 66,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b48-balasubramanian-hoheisel-unified-window-gate",
+      "module": "Conjectures.Goldbach.SynthB48BalasubramanianHoheiselUnifiedWindowGate",
+      "file": "lean/Conjectures/Goldbach/SynthB48BalasubramanianHoheiselUnifiedWindowGate.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 116,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "43cd6b3a2",
+      "upstream_commit_full": "43cd6b3a2bfd9c4712c359132f64a111657188f0"
+    },
+    {
+      "gap_id": "L-goldbach-synth-b48-bkt-finite-field-sum-product-dichotomy",
+      "module": "Conjectures.Goldbach.SynthB48BktFiniteFieldSumProductDichotomy",
+      "file": "lean/Conjectures/Goldbach/SynthB48BktFiniteFieldSumProductDichotomy.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 31,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b48-bkt-minkowski-hurwitz-modular-gate",
+      "module": "Conjectures.Goldbach.SynthB48BktMinkowskiHurwitzModularGate",
+      "file": "lean/Conjectures/Goldbach/SynthB48BktMinkowskiHurwitzModularGate.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 46,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "90400f55b",
+      "upstream_commit_full": "90400f55b59ab2cb563efbba6a616eb1cd2c5419"
+    },
+    {
+      "gap_id": "L-goldbach-synth-b48-littlewood-s1-window-superlog-damping",
+      "module": "Conjectures.Goldbach.SynthB48LittlewoodS1WindowSuperlogDamping",
+      "file": "lean/Conjectures/Goldbach/SynthB48LittlewoodS1WindowSuperlogDamping.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 52,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b48-minkowski-2d-modular-lattice-splitting",
+      "module": "Conjectures.Goldbach.SynthB48Minkowski2dModularLatticeSplitting",
+      "file": "lean/Conjectures/Goldbach/SynthB48Minkowski2dModularLatticeSplitting.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 23,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b48-szemeredi-trotter-rich-lines-and-elekes",
+      "module": "Conjectures.Goldbach.SynthB48SzemerediTrotterRichLinesAndElekes",
+      "file": "lean/Conjectures/Goldbach/SynthB48SzemerediTrotterRichLinesAndElekes.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 67,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b49-deligne-hecke-satake-normalized-bound",
+      "module": "Conjectures.Goldbach.SynthB49DeligneHeckeSatakeNormalizedBound",
+      "file": "lean/Conjectures/Goldbach/SynthB49DeligneHeckeSatakeNormalizedBound.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 26,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b49-deligne-ingham-dusart-spectral-gate",
+      "module": "Conjectures.Goldbach.SynthB49DeligneInghamDusartSpectralGate",
+      "file": "lean/Conjectures/Goldbach/SynthB49DeligneInghamDusartSpectralGate.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 80,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b49-deligne-squarefree-divisor-domination",
+      "module": "Conjectures.Goldbach.SynthB49DeligneSquarefreeDivisorDomination",
+      "file": "lean/Conjectures/Goldbach/SynthB49DeligneSquarefreeDivisorDomination.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 39,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b49-dusart-nth-prime-sandwich-gap-ceiling",
+      "module": "Conjectures.Goldbach.SynthB49DusartNthPrimeSandwichGapCeiling",
+      "file": "lean/Conjectures/Goldbach/SynthB49DusartNthPrimeSandwichGapCeiling.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 47,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-b49-kusmin-landau-to-erdos-turan-discrepancy",
+      "module": "Conjectures.Goldbach.SynthB49KusminLandauToErdosTuranDiscrepancy",
+      "file": "lean/Conjectures/Goldbach/SynthB49KusminLandauToErdosTuranDiscrepancy.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 81,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-bsg-energy-threshold-to-sumset-coverage-dichotomy",
+      "module": "Conjectures.Goldbach.SynthBsgEnergyThresholdToSumsetCoverageDichotomy",
+      "file": "lean/Conjectures/Goldbach/SynthBsgEnergyThresholdToSumsetCoverageDichotomy.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 62,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "d4f0e59a5",
+      "upstream_commit_full": "d4f0e59a5621c99369c94af0f5d1fbe580cec5b1"
+    },
+    {
+      "gap_id": "L-goldbach-synth-burgess-tatuzawa-character-sum-major-arc-closure",
+      "module": "Conjectures.Goldbach.SynthBurgessTatuzawaCharacterSumMajorArcClosure",
+      "file": "lean/Conjectures/Goldbach/SynthBurgessTatuzawaCharacterSumMajorArcClosure.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 34,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-burgess-vs-polya-vinogradov-short-sum-crossover",
+      "module": "Conjectures.Goldbach.SynthBurgessVsPolyaVinogradovShortSumCrossover",
+      "file": "lean/Conjectures/Goldbach/SynthBurgessVsPolyaVinogradovShortSumCrossover.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 34,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-conrey-kv-major-arc-error-domination",
+      "module": "Conjectures.Goldbach.SynthConreyKvMajorArcErrorDomination",
+      "file": "lean/Conjectures/Goldbach/SynthConreyKvMajorArcErrorDomination.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 70,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "0beda7995",
+      "upstream_commit_full": "0beda7995f61cbb869cc24030c12949a4ae97af6"
+    },
+    {
+      "gap_id": "L-goldbach-synth-critical-line-proportion-levinson-conrey-pratt-hierarchy",
+      "module": "Conjectures.Goldbach.SynthCriticalLineProportionLevinsonConreyPrattHierarchy",
+      "file": "lean/Conjectures/Goldbach/SynthCriticalLineProportionLevinsonConreyPrattHierarchy.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 11,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-dirichlet-hyperbola-exact-finite-identity",
+      "module": "Conjectures.Goldbach.SynthDirichletHyperbolaExactFiniteIdentity",
+      "file": "lean/Conjectures/Goldbach/SynthDirichletHyperbolaExactFiniteIdentity.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 127,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "63cc32c8c",
+      "upstream_commit_full": "63cc32c8cf749179a3f35683eb7b716548543148"
+    },
+    {
+      "gap_id": "L-goldbach-synth-erdos-renyi-vs-goldbach-density-sieve-floor",
+      "module": "Conjectures.Goldbach.SynthErdosRenyiVsGoldbachDensitySieveFloor",
+      "file": "lean/Conjectures/Goldbach/SynthErdosRenyiVsGoldbachDensitySieveFloor.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 84,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "845e0ce4c",
+      "upstream_commit_full": "845e0ce4c992123ff47b2e1e9bfab671b2497d98"
+    },
+    {
+      "gap_id": "L-goldbach-synth-fkm-polya-vinogradov-prime-trace-power-saving",
+      "module": "Conjectures.Goldbach.SynthFkmPolyaVinogradovPrimeTracePowerSaving",
+      "file": "lean/Conjectures/Goldbach/SynthFkmPolyaVinogradovPrimeTracePowerSaving.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 141,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "4f181d51e",
+      "upstream_commit_full": "4f181d51e66d0ede275c551644db847d00b37790"
+    },
+    {
+      "gap_id": "L-goldbach-synth-fouvry-iwaniec-9over17-tau3-sieve-remainder-bound",
+      "module": "Conjectures.Goldbach.SynthFouvryIwaniec9over17Tau3SieveRemainderBound",
+      "file": "lean/Conjectures/Goldbach/SynthFouvryIwaniec9over17Tau3SieveRemainderBound.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 68,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-fouvry-michel-3over4-vs-polya-vinogradov-threshold",
+      "module": "Conjectures.Goldbach.SynthFouvryMichel3over4VsPolyaVinogradovThreshold",
+      "file": "lean/Conjectures/Goldbach/SynthFouvryMichel3over4VsPolyaVinogradovThreshold.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 22,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-freiman-3k4-vs-additive-energy-dichotomy",
+      "module": "Conjectures.Goldbach.SynthFreiman3k4VsAdditiveEnergyDichotomy",
+      "file": "lean/Conjectures/Goldbach/SynthFreiman3k4VsAdditiveEnergyDichotomy.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 97,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "815eb2ec2",
+      "upstream_commit_full": "815eb2ec2c47a30de9ead57b6e4fb63d5c05881e"
+    },
+    {
+      "gap_id": "L-goldbach-synth-gallagher-hybrid-large-sieve-unit-coefficient-ceiling",
+      "module": "Conjectures.Goldbach.SynthGallagherHybridLargeSieveUnitCoefficientCeiling",
+      "file": "lean/Conjectures/Goldbach/SynthGallagherHybridLargeSieveUnitCoefficientCeiling.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 36,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-gm24-b-30over13-almost-all-short-goldbach-density",
+      "module": "Conjectures.Goldbach.SynthGm24B30over13AlmostAllShortGoldbachDensity",
+      "file": "lean/Conjectures/Goldbach/SynthGm24B30over13AlmostAllShortGoldbachDensity.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 84,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-halasz-pretentious-distance-triangle-inequality",
+      "module": "Conjectures.Goldbach.SynthHalaszPretentiousDistanceTriangleInequality",
+      "file": "lean/Conjectures/Goldbach/SynthHalaszPretentiousDistanceTriangleInequality.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 141,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-hardy-littlewood-second-moment-mellin-tail",
+      "module": "Conjectures.Goldbach.SynthHardyLittlewoodSecondMomentMellinTail",
+      "file": "lean/Conjectures/Goldbach/SynthHardyLittlewoodSecondMomentMellinTail.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 66,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-kneser-stabilizer-exceptional-set-sandwich",
+      "module": "Conjectures.Goldbach.SynthKneserStabilizerExceptionalSetSandwich",
+      "file": "lean/Conjectures/Goldbach/SynthKneserStabilizerExceptionalSetSandwich.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 30,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-kuznetsov-kim-sarnak-unconditional-85over96-saving",
+      "module": "Conjectures.Goldbach.SynthKuznetsovKimSarnakUnconditional85over96Saving",
+      "file": "lean/Conjectures/Goldbach/SynthKuznetsovKimSarnakUnconditional85over96Saving.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 18,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-lichtman-33907-upper-to-goldbach-density-ceiling",
+      "module": "Conjectures.Goldbach.SynthLichtman33907UpperToGoldbachDensityCeiling",
+      "file": "lean/Conjectures/Goldbach/SynthLichtman33907UpperToGoldbachDensityCeiling.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 44,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-lichtman-pascadi-parametric-goldbach-upper-bound",
+      "module": "Conjectures.Goldbach.SynthLichtmanPascadiParametricGoldbachUpperBound",
+      "file": "lean/Conjectures/Goldbach/SynthLichtmanPascadiParametricGoldbachUpperBound.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 812,
+      "community_imports": [
+        "Conjectures.Goldbach.CentralPrimeAlmostPrimeSeven",
+        "Conjectures.Goldbach.Mertens1874ThreePrimeTheorems"
+      ],
+      "standalone_mathlib": false
+    },
+    {
+      "gap_id": "L-goldbach-synth-motohashi-bt-to-goldbach-chen-p2-upper-ceiling",
+      "module": "Conjectures.Goldbach.SynthMotohashiBtToGoldbachChenP2UpperCeiling",
+      "file": "lean/Conjectures/Goldbach/SynthMotohashiBtToGoldbachChenP2UpperCeiling.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 17,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-pascadi-5over8-chen-1plus2-constant-boost",
+      "module": "Conjectures.Goldbach.SynthPascadi5over8Chen1plus2ConstantBoost",
+      "file": "lean/Conjectures/Goldbach/SynthPascadi5over8Chen1plus2ConstantBoost.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 1723,
+      "community_imports": [
+        "Conjectures.Goldbach.CentralPrimeAlmostPrimeSeven",
+        "Conjectures.Goldbach.Mertens1874ThreePrimeTheorems"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "7b53a2b88",
+      "upstream_commit_full": "7b53a2b885aad538a99b4ae35b92eaa256a431c1"
+    },
+    {
+      "gap_id": "L-goldbach-synth-quasi-rh-3over4-full-binary-exceptional-sqrt",
+      "module": "Conjectures.Goldbach.SynthQuasiRh3over4FullBinaryExceptionalSqrt",
+      "file": "lean/Conjectures/Goldbach/SynthQuasiRh3over4FullBinaryExceptionalSqrt.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 330,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-ramanujan-sum-euler-product-singular-series",
+      "module": "Conjectures.Goldbach.SynthRamanujanSumEulerProductSingularSeries",
+      "file": "lean/Conjectures/Goldbach/SynthRamanujanSumEulerProductSingularSeries.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 83,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "4fc7cf224",
+      "upstream_commit_full": "4fc7cf224b5ab51fb3eb241bf689b56c724493e1"
+    },
+    {
+      "gap_id": "L-goldbach-synth-selberg-upper-sieve-minus-sathe-p2-net-margin",
+      "module": "Conjectures.Goldbach.SynthSelbergUpperSieveMinusSatheP2NetMargin",
+      "file": "lean/Conjectures/Goldbach/SynthSelbergUpperSieveMinusSatheP2NetMargin.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 8,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "6bd5e8eb7",
+      "upstream_commit_full": "6bd5e8eb7032cd3e2c691ab045ab4f7a01d3c7a1"
+    },
+    {
+      "gap_id": "L-goldbach-synth-shifted-prime-richert-kuhn-goldbach-p2-density",
+      "module": "Conjectures.Goldbach.SynthShiftedPrimeRichertKuhnGoldbachP2Density",
+      "file": "lean/Conjectures/Goldbach/SynthShiftedPrimeRichertKuhnGoldbachP2Density.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 90,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "e8b5b5e70",
+      "upstream_commit_full": "e8b5b5e70e7f04791d68cca973f348295a69561a"
+    },
+    {
+      "gap_id": "L-goldbach-synth-short-interval-perelli-pintz-minor-arc-exceptional-reduction",
+      "module": "Conjectures.Goldbach.SynthShortIntervalPerelliPintzMinorArcExceptionalReduction",
+      "file": "lean/Conjectures/Goldbach/SynthShortIntervalPerelliPintzMinorArcExceptionalReduction.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 163,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-singular-series-upper-bound-via-primorial-loglog",
+      "module": "Conjectures.Goldbach.SynthSingularSeriesUpperBoundViaPrimorialLoglog",
+      "file": "lean/Conjectures/Goldbach/SynthSingularSeriesUpperBoundViaPrimorialLoglog.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-11",
+      "lines": 95,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "0cc7226e3",
+      "upstream_commit_full": "0cc7226e373d1f6ffd97b6fc3d67de5dae2a1f79"
+    },
+    {
+      "gap_id": "L-goldbach-synth-sum-product-exponent-hierarchy-elekes-solymosi-rudnev",
+      "module": "Conjectures.Goldbach.SynthSumProductExponentHierarchyElekesSolymosiRudnev",
+      "file": "lean/Conjectures/Goldbach/SynthSumProductExponentHierarchyElekesSolymosiRudnev.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 12,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-turan-hl-explicit-formula-dominance-threshold",
+      "module": "Conjectures.Goldbach.SynthTuranHlExplicitFormulaDominanceThreshold",
+      "file": "lean/Conjectures/Goldbach/SynthTuranHlExplicitFormulaDominanceThreshold.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 46,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-synth-voronoi-short-interval-divisor-window-threshold",
+      "module": "Conjectures.Goldbach.SynthVoronoiShortIntervalDivisorWindowThreshold",
+      "file": "lean/Conjectures/Goldbach/SynthVoronoiShortIntervalDivisorWindowThreshold.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 31,
+      "community_imports": [],
+      "standalone_mathlib": true
+    },
+    {
+      "gap_id": "L-goldbach-wang-nonzero-smooth-compact-window",
+      "module": "Conjectures.Goldbach.WangNonzeroSmoothCompactWindow",
+      "file": "lean/Conjectures/Goldbach/WangNonzeroSmoothCompactWindow.lean",
+      "status": "independent_verified",
+      "date": "2026-12-11",
+      "lines": 16,
       "community_imports": [],
       "standalone_mathlib": true
     }
