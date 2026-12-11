@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these Lean 4 formalizations or methodology, please cite this repository."
+title: "AI4Math: Formalized Analytic Number Theory Lemmas in Lean 4 via Multi-Agent Proof Engineering"
+type: software
+authors:
+  - alias: qubyyang
+repository-code: "https://github.com/qubyyang/AI4Math"
+license: Apache-2.0
+date-released: "2026-12-11"
+keywords:
+  - lean4
+  - mathlib
+  - formal-verification
+  - analytic-number-theory
+  - goldbach-conjecture
+  - ai4math
+  - multi-agent-systems

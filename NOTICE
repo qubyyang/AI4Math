@@ -1,0 +1,14 @@
+AI4Math
+Copyright 2026 qubyyang
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Attribution:
+- Formal theorem statements and imported `Conjectures.Goldbach.*` community
+  modules originate from the collaborative Goldbach formalization project
+  (https://www.goldbach.tech/, Apache-2.0). See `manifest.json` for exact
+  upstream verification commit SHAs.
+- Foundational library: Lean 4 (4.36.0) and Mathlib (Apache-2.0).
+- Mathematical theorems formalized herein credit the original authors in the
+  analytic number theory literature (including Chen, Selberg, Hooley,
+  Littlewood, Perelli–Pintz, Lichtman, Pascadi, Alpoge, Wang, and others).
