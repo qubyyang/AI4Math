@@ -108,18 +108,19 @@ Table~\ref{tab:summary} summarizes the 170 verified proofs grouped across six ma
 
 \begin{table}[t]
 \centering
+\small
 \caption{Thematic distribution of the 170 verified Lean~4.36.0 proofs (25,082 total lines).}
 \label{tab:summary}
 \begin{tabular}{lrrr}
 \toprule
 \textbf{Mathematical Theme} & \textbf{Proofs} & \textbf{Total Lines} & \textbf{Standalone / Comm.} \\
 \midrule
-Alpoge--Wang, Mellin Contours \& RH Explicit Formula & 11 & 7,868 & 1 / 10 \\
-Additive Combinatorics, Dyadic $2^k$, Linnik \& Energy & 72 & 5,281 & 72 / 0 \\
-Algebraic Number Theory, Unit-Sum \& Cyclotomic Goldbach & 32 & 4,176 & 30 / 2 \\
-Sieve Theory, Chen's Theorem \& Divisor Bounds & 19 & 3,771 & 16 / 3 \\
+Alpoge--Wang, Mellin Contours \& RH Explicit Formula & 13 & 8,327 & 2 / 11 \\
+Sieve Theory, Chen's Theorem \& Divisor Bounds & 20 & 5,494 & 16 / 4 \\
+Additive Combinatorics, Dyadic $2^k$, Linnik \& Energy & 73 & 5,482 & 73 / 0 \\
 Circle Method, Zeta Zeros \& Analytic Estimates & 25 & 3,323 & 23 / 2 \\
-Additive Number Theory, Ces\`aro Averages \& Sparse Sets & 11 & 663 & 10 / 1 \\
+Algebraic Number Theory, Unit-Sum \& Cyclotomic & 28 & 1,793 & 28 / 0 \\
+Additive Number Theory, Ces\`aro \& Sparse Sets & 11 & 663 & 10 / 1 \\
 \midrule
 \textbf{Total (50 Upstream Merged + 120 Independent)} & \textbf{170} & \textbf{25,082} & \textbf{152 / 18} \\
 \bottomrule
@@ -134,14 +135,14 @@ Building on two direct community modules (7 transitive community dependencies), 
 \paragraph{Selberg--Hooley Divisor Function in Arithmetic Progressions (\texttt{1,927} lines, independent).}
 Formalizes the pointwise upper-bound estimate for the divisor function $\tau(n)$ in arithmetic progressions via the Selberg--Hooley framework~\cite{hooley1957}, reusing 5 direct (7 transitive) community modules while keeping all auxiliary lemmas strictly private and warning-free.
 
-\paragraph{Cohen Global Unit-Sum \& Cyclotomic Goldbach Suite (\texttt{32} proofs, \texttt{4,176} lines).}
-Formalizes algebraic generalizations of binary and ternary Goldbach problems in rings of integers $\mathcal{O}_K$ and polynomial rings $\mathcal{O}_K[X]$, including Cohen's global binary and ternary unit-sum characterizations (\texttt{AntOkCohenGlobalBinaryUnitSumIff}, \texttt{AntOkCohenGlobalTernaryUnitSumIff}), prime-power unit-sum criteria, Lemos--Araujo half-integer monic irreducible decompositions, and the characterization of cyclotomic fields admitting a norm-$2$ ideal precisely for $2$-power conductors.
+\paragraph{Cohen Global Unit-Sum \& Cyclotomic Goldbach Suite (\texttt{28} standalone proofs, \texttt{1,793} lines).}
+Formalizes algebraic generalizations of binary and ternary Goldbach problems in rings of integers $\mathcal{O}_K$ and polynomial rings $\mathcal{O}_K[X]$ (all 28 modules compile standalone against Mathlib alone; see our companion paper in \texttt{paper-algebraic/}), including Cohen's global binary and ternary unit-sum characterizations (\texttt{AntOkCohenGlobalBinaryUnitSumIff}, \texttt{AntOkCohenGlobalTernaryUnitSumIff}), prime-power unit-sum criteria, Lemos--Ara\'ujo half-integer monic irreducible decompositions, and cyclotomic quotient unit-sum completeness for all non-$2$-power conductors.
 
 \paragraph{Short-Interval Major-Arc $L^2$ \& Littlewood Multiplicity (\texttt{1,517} lines across 2 proofs).}
 Adapts the Perelli--Pintz weighted short-interval $L^2$ major-arc machinery~\cite{perellipintz1993} to the truncated convolution on $[1, X]$, and proves Littlewood's integrated remainder~\cite{littlewood1924} $|\int_2^T (N(t) - (\frac{t}{2\pi}\log\frac{t}{2\pi e} + \frac{7}{8}))\,dt| \le C\log T$ weighted by exact analytic multiplicity \texttt{analyticOrderNatAt}.
 
-\paragraph{Alpoge--Wang Mellin Ratios \& RH Explicit Formula Suite (\texttt{11} proofs, \texttt{7,868} lines).}
-A cohesive 11-module formalization covering weighted Chebyshev $\theta$-discrepancy under RH (\texttt{AlpogeLiuChenButheWeightedThetaDiscrepancy}, 941 lines), Laplace major-arc approximations, concentrated zero-kernel derivatives, fixed zero-window Mellin budgets, reflected parity $\beta$-collapse, single-conductor main bounds, pruned singular-series grids, and interior/exterior Mellin integrals.
+\paragraph{Alpoge--Wang Mellin Ratios \& RH Explicit Formula Suite (\texttt{13} proofs, \texttt{8,327} lines).}
+A cohesive 13-module formalization covering weighted Chebyshev $\theta$-discrepancy under RH (\texttt{AlpogeLiuChenButheWeightedThetaDiscrepancy}, 941 lines), Laplace major-arc approximations, concentrated zero-kernel derivatives, fixed zero-window Mellin budgets, reflected parity $\beta$-collapse, single-conductor main bounds, pruned singular-series grids, low-Farey Poisson / determinant fiber budgets, and interior/exterior Mellin integrals.
 
 \section{Verification Pipeline and Performance Engineering}
 
@@ -185,7 +186,8 @@ A central finding of our campaign is that \emph{fast, honest \texttt{NO-GO} tria
 
 Table~\ref{tab:merged} lists all 50 modules merged upstream onto \texttt{origin/main} under \texttt{qubyyang}. The complete catalogue of all 170 verified Lean~4.36.0 proofs (including the 120 independently verified modules) is archived in \texttt{manifest.json} at \url{https://github.com/qubyyang/AI4Math}.
 
-\footnotesize
+\scriptsize
+\setlength{\tabcolsep}{4pt}
 \begin{longtable}{r l r r l}
 \caption{All 50 Lean~4.36.0 proofs merged upstream onto \texttt{origin/main} under \texttt{qubyyang}.}
 \label{tab:merged} \\

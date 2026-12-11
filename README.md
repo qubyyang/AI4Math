@@ -23,16 +23,16 @@
 
 The 170 verified modules span six core pillars around the binary/ternary Goldbach problems and their algebraic generalizations:
 
-1. **Alpoge–Wang, Mellin Contours & RH Explicit Formula (`7,868` lines across 11 proofs)**
-   - Weighted Chebyshev $\theta$-discrepancy under RH (`AlpogeLiuChenButheWeightedThetaDiscrepancy`, 941 lines), Laplace major-arc approximation, concentrated zero-kernel derivative, fixed zero-window Mellin budget, reflected parity $\beta$-collapse, log-derivative anchor budget, single-conductor main bound, pruned singular-series grid, interior critical constant certificate, and integrated interior/exterior Mellin bounds.
-2. **Additive Combinatorics, Dyadic $2^k$, Linnik & Energy Bounds (`5,281` lines across 72 proofs)**
-   - Dyadic $2^k$ level-set minor-arc $L^2$ energy, cubic Gowers 8-vertex difference law, Linnik $2^k$ exponential-decay exceptional bound, Erdős–Fuchs variance doubling, Freiman $3k-4$ vs. additive energy dichotomy, Plünnecke–Ruzsa / Ruzsa triangle distance, BKT finite-field sum-product dichotomy, Szemerédi–Trotter & Elekes incidence bounds, and $\tau_3$ triple-factorization bounds.
-3. **Algebraic Number Theory & Unit-Sum / Cyclotomic Goldbach (`4,176` lines across 32 proofs)**
-   - Cohen global binary and ternary unit-sum characterizations in rings of integers $\mathcal{O}_K$ (`AntOkCohenGlobalBinaryUnitSumIff`, `AntOkCohenGlobalTernaryUnitSumIff`), prime-power unit-sum criteria, Lemos–Araujo half-integer monic polynomial irreducibles (`AntOkpolyLemosAraujoHalfIntegerMonic`), cyclotomic norm-2 ideal iff $2^k$ (`AntCycloNormTwoIdealIffPowerOfTwo`), and quadratic ring $\mathbb{Z}[\sqrt{-5}], \mathbb{Z}[\sqrt{-2}]$ parity obstructions.
-4. **Sieve Theory, Chen's Theorem & Divisor Bounds (`3,771` lines across 19 proofs)**
+1. **Alpoge–Wang, Mellin Contours & RH Explicit Formula (`8,327` lines across 13 proofs)**
+   - Weighted Chebyshev $\theta$-discrepancy under RH (`AlpogeLiuChenButheWeightedThetaDiscrepancy`, 941 lines), Laplace major-arc approximation, concentrated zero-kernel derivative, fixed zero-window Mellin budget, reflected parity $\beta$-collapse, log-derivative anchor budget, single-conductor main bound, pruned singular-series grid, interior critical constant certificate, low-Farey Poisson / determinant fiber budgets, and integrated interior/exterior Mellin bounds.
+2. **Sieve Theory, Chen's Theorem & Divisor Bounds (`5,494` lines across 20 proofs)**
    - Pascadi's $5/8$ triply well-factorable Chen $1+2$ constant boost (`SynthPascadi5over8Chen1plus2ConstantBoost`, 1,723 lines), Selberg–Hooley pointwise bound for $\tau(n)$ in arithmetic progressions (`DivisorApSelbergHooleyPointwise`, 1,927 lines), Lichtman–Pascadi parametric Goldbach upper bound, and fourth-band rough-number semiprime upper bound.
-5. **Circle Method, Zeta Zeros & Analytic Estimates (`3,323` lines across 25 proofs)**
+3. **Additive Combinatorics, Dyadic $2^k$, Linnik & Energy Bounds (`5,482` lines across 73 proofs)**
+   - Dyadic $2^k$ level-set minor-arc $L^2$ energy, cubic Gowers 8-vertex difference law, Linnik $2^k$ exponential-decay exceptional bound, Erdős–Fuchs variance doubling, Freiman $3k-4$ vs. additive energy dichotomy, Plünnecke–Ruzsa / Ruzsa triangle distance, BKT finite-field sum-product dichotomy, Szemerédi–Trotter & Elekes incidence bounds, and $\tau_3$ triple-factorization bounds.
+4. **Circle Method, Zeta Zeros & Analytic Estimates (`3,323` lines across 25 proofs)**
    - Short-interval major-arc truncated Goldbach $L^2$ convolution (`ShortIntervalMajorArcTruncatedConvolution`, 994 lines), Littlewood's integrated Riemann–von Mangoldt remainder with exact analytic multiplicity `analyticOrderNatAt` (`LittlewoodZetaIntegratedMultiplicity`, 523 lines), Ramanujan singular series $L^2$ second moment, Halász–Daboussi minor-arc parity closure, Dirichlet hyperbola identity, Voronoi dispersion, Kusmin–Landau / Erdős–Turán discrepancy, and Deligne / Dusart / Ingham spectral gates.
+5. **Algebraic Number Theory & Unit-Sum / Cyclotomic Goldbach (`1,793` lines across 28 standalone proofs)**
+   - Cohen global binary, ternary, and two-or-three unit-sum characterizations in rings of integers $\mathcal{O}_K$ (`AntOkCohenGlobalBinaryUnitSumIff`, `AntOkCohenGlobalTernaryUnitSumIff`, `AntOkTwoOrThreeUnitsAtMostOneNormTwo`), prime-power unit-sum criteria, Lemos–Araujo half-integer monic polynomial irreducibles (`AntOkpolyLemosAraujoHalfIntegerMonic`), cyclotomic quotient unit-sum completeness for all non-$2$-power conductors (`AntCycloCohenQuotientCompleteNonTwoPower`), and quadratic ring $\mathbb{Z}[\sqrt{-5}], \mathbb{Z}[\sqrt{-2}]$ parity obstructions.
 6. **Additive Number Theory, Cesàro Averages & Sparse Sets (`663` lines across 11 proofs)**
    - RH-scale Cesàro average Goldbach (`AnfCesaroAverageGoldbachRhScaleOpen`, 326 lines), Bhowmik–Ruzsa inverse theorem (`AnfCesaroBhowmikRuzsaInverseTheorem`, 139 lines), Chebyshev-to-Goldbach Cesàro bridge, missing-digit carry & Tolev integer-exponent obstructions, and `minp` double-counting coverage bounds.
 
@@ -40,7 +40,9 @@ The 170 verified modules span six core pillars around the binary/ternary Goldbac
 
 ## Multi-Agent Proof Engineering Architecture
 
-Our workflow pairs a **Coordinator** (running on a 5-minute patrol schedule) with a heterogeneous pool of **5 Antigravity subagents** and **5 Codex CLI workers**, enforcing strict formal verification gates at every stage with **0 verification strikes**. See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for the full technical write-up and [`paper/main.pdf`](paper/main.pdf) for the arXiv preprint manuscript by **Yihao Yang**.
+Our workflow pairs a **Coordinator** (running on a 5-minute patrol schedule) with a heterogeneous pool of **5 Antigravity subagents** and **5 Codex CLI workers**, enforcing strict formal verification gates at every stage with **0 verification strikes**. See [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md) for the full technical write-up, and our two companion arXiv preprints by **Yihao Yang**:
+- **Paper 1 (`cs.LO` / `cs.AI` / `math.NT`)**: *Multi-Agent Formalization of Analytic and Algebraic Number Theory Lemmas for the Goldbach Programme in Lean 4* — [`paper/main.pdf`](paper/main.pdf) | [`paper/arxiv-submission.tar.gz`](paper/arxiv-submission.tar.gz)
+- **Paper 2 (`math.NT` / `cs.LO`)**: *Formalizing Generalized Goldbach and Unit-Sum Theorems in Rings of Integers and Polynomial Rings in Lean 4* (all 28 standalone Mathlib-only proofs) — [`paper-algebraic/main.pdf`](paper-algebraic/main.pdf) | [`paper-algebraic/arxiv-submission.tar.gz`](paper-algebraic/arxiv-submission.tar.gz)
 
 ---
 

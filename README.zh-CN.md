@@ -23,16 +23,16 @@
 
 170 个已验证模块涵盖现代解析数论与代数数论围绕哥德巴赫问题展开的六大核心方向：
 
-1. **Alpoge–Wang、Mellin 围道与 RH 显式公式（11 篇，共 7,868 行）**
-   - RH 条件下的加权 Chebyshev $\theta$-偏差界（`AlpogeLiuChenButheWeightedThetaDiscrepancy`，941 行），以及 Laplace 主弧逼近、集中零点核导数、固定零点窗 Mellin 预算、反射奇偶 $\beta$-坍缩、对数导数锚点预算、单导子主界、剪枝奇异级数网格、内部临界常数证书与 Mellin 内外积分界。
-2. **加性组合、二进 $2^k$、Linnik 与能量界（72 篇，共 5,281 行）**
-   - 二进 $2^k$ 水平集劣弧 $L^2$ 能量、三次 Gowers 8 顶点差分律、Linnik $2^k$ 指数衰减例外集界、Erdős–Fuchs 方差倍增、Freiman $3k-4$ 与加性能量二分、Plünnecke–Ruzsa / Ruzsa 距离三角不等式、BKT 有限域和积二分、Szemerédi–Trotter 与 Elekes 关联界，以及 $\tau_3$ 三因子分解界。
-3. **代数数论、单位和与分圆域哥德巴赫（32 篇，共 4,176 行）**
-   - 整数环 $\mathcal{O}_K$ 上 Cohen 全局二元与三元单位和充要刻画（`AntOkCohenGlobalBinaryUnitSumIff`、`AntOkCohenGlobalTernaryUnitSumIff`）、素数幂单位和判定、Lemos–Araujo 半整数首一多项式不可约和（`AntOkpolyLemosAraujoHalfIntegerMonic`）、分圆域范数为 2 理想当且仅当 $2^k$（`AntCycloNormTwoIdealIffPowerOfTwo`），以及 $\mathbb{Z}[\sqrt{-5}], \mathbb{Z}[\sqrt{-2}]$ 奇偶障碍。
-4. **筛法理论、陈氏定理与除数界（19 篇，共 3,771 行）**
+1. **Alpoge–Wang、Mellin 围道与 RH 显式公式（13 篇，共 8,327 行）**
+   - RH 条件下的加权 Chebyshev $\theta$-偏差界（`AlpogeLiuChenButheWeightedThetaDiscrepancy`，941 行），以及 Laplace 主弧逼近、集中零点核导数、固定零点窗 Mellin 预算、反射奇偶 $\beta$-坍缩、对数导数锚点预算、单导子主界、剪枝奇异级数网格、内部临界常数证书、低 Farey Poisson / 行列式纤维预算与 Mellin 内外积分界。
+2. **筛法理论、陈氏定理与除数界（20 篇，共 5,494 行）**
    - Pascadi $5/8$ 三重可分解陈氏 $1+2$ 常数提升（`SynthPascadi5over8Chen1plus2ConstantBoost`，1,723 行）、算术级数除数函数 Selberg–Hooley 逐点界（`DivisorApSelbergHooleyPointwise`，1,927 行）、Lichtman–Pascadi 参数化哥德巴赫上界与粗数第四频段半素数上界。
-5. **圆法、$\zeta$ 零点与解析估计（25 篇，共 3,323 行）**
+3. **加性组合、二进 $2^k$、Linnik 与能量界（73 篇，共 5,482 行）**
+   - 二进 $2^k$ 水平集劣弧 $L^2$ 能量、三次 Gowers 8 顶点差分律、Linnik $2^k$ 指数衰减例外集界、Erdős–Fuchs 方差倍增、Freiman $3k-4$ 与加性能量二分、Plünnecke–Ruzsa / Ruzsa 距离三角不等式、BKT 有限域和积二分、Szemerédi–Trotter 与 Elekes 关联界，以及 $\tau_3$ 三因子分解界。
+4. **圆法、$\zeta$ 零点与解析估计（25 篇，共 3,323 行）**
    - 短区间主弧截断哥德巴赫 $L^2$ 卷积（`ShortIntervalMajorArcTruncatedConvolution`，994 行）、按精确解析重数 `analyticOrderNatAt` 计数的 Littlewood 积分余项界（`LittlewoodZetaIntegratedMultiplicity`，523 行）、Ramanujan 奇异级数 $L^2$ 二阶矩、Halász–Daboussi 劣弧奇偶闭合、Dirichlet 双曲线恒等式、Voronoi 弥散、Kusmin–Landau / Erdős–Turán 偏差与 Deligne / Dusart / Ingham 谱闸门。
+5. **代数数论、单位和与分圆域哥德巴赫（28 篇全独立模块，共 1,793 行）**
+   - 整数环 $\mathcal{O}_K$ 上 Cohen 全局二元、三元及“二元或三元”单位和充要刻画（`AntOkCohenGlobalBinaryUnitSumIff`、`AntOkCohenGlobalTernaryUnitSumIff`、`AntOkTwoOrThreeUnitsAtMostOneNormTwo`）、素数幂单位和判定、Lemos–Araujo 半整数首一多项式不可约和（`AntOkpolyLemosAraujoHalfIntegerMonic`）、非 $2$ 次幂分圆域商环单位和完备性（`AntCycloCohenQuotientCompleteNonTwoPower`），以及 $\mathbb{Z}[\sqrt{-5}], \mathbb{Z}[\sqrt{-2}]$ 奇偶障碍。
 6. **加性数论、Cesàro 平均与稀疏集（11 篇，共 663 行）**
    - RH 尺度 Cesàro 平均哥德巴赫（`AnfCesaroAverageGoldbachRhScaleOpen`，326 行）、Bhowmik–Ruzsa 逆定理（`AnfCesaroBhowmikRuzsaInverseTheorem`，139 行）、Chebyshev 到哥德巴赫 Cesàro 桥接、缺位数字进位障碍、Tolev 整数指数障碍及 `minp` 双重计数覆盖界。
 
@@ -40,7 +40,9 @@
 
 ## 多智能体形式化工程方法
 
-我们采用**“1 名协调者（5 分钟定时巡检）+ 5 名 Antigravity 子智能体 + 5 路 Codex CLI”**的混合协作架构，全流程执行严格的形式化质量闸门，全程保持 **0 违例（0 strikes）**。完整方法论见 [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)，面向 arXiv（`cs.LO` / `math.NT`）的预印本论文见 [`paper/main.pdf`](paper/main.pdf)（作者：**Yihao Yang**）。
+我们采用**“1 名协调者（5 分钟定时巡检）+ 5 名 Antigravity 子智能体 + 5 路 Codex CLI”**的混合协作架构，全流程执行严格的形式化质量闸门，全程保持 **0 违例（0 strikes）**。完整方法论见 [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)，两篇面向 arXiv 的互补预印本论文（作者：**Yihao Yang**）均已就绪：
+- **论文一（主投 `cs.LO`，交叉 `cs.AI`, `math.NT`）**：*Multi-Agent Formalization of Analytic and Algebraic Number Theory Lemmas for the Goldbach Programme in Lean 4* — [`paper/main.pdf`](paper/main.pdf) | [`paper/arxiv-submission.tar.gz`](paper/arxiv-submission.tar.gz)
+- **论文二（主投 `math.NT`，交叉 `cs.LO`）**：*Formalizing Generalized Goldbach and Unit-Sum Theorems in Rings of Integers and Polynomial Rings in Lean 4*（28 篇零社区依赖纯 Mathlib 证明）— [`paper-algebraic/main.pdf`](paper-algebraic/main.pdf) | [`paper-algebraic/arxiv-submission.tar.gz`](paper-algebraic/arxiv-submission.tar.gz)
 
 ---
 

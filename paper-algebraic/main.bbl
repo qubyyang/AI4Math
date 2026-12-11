@@ -1,0 +1,44 @@
+\begin{thebibliography}{1}
+
+\bibitem{cohen1972}
+Stephen~D. Cohen.
+\newblock Uniform distribution of polynomials over finite fields.
+\newblock {\em Journal of the London Mathematical Society}, s2-6(1):93--102,
+  1972.
+
+\bibitem{moura2021lean4}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The {L}ean 4 theorem prover and programming language.
+\newblock In {\em Automated Deduction -- CADE 28}, volume 12699 of {\em LNCS},
+  pages 625--635. Springer, 2021.
+
+\bibitem{hayes1965}
+David~R. Hayes.
+\newblock A {G}oldbach theorem for polynomials with integral coefficients.
+\newblock {\em The American Mathematical Monthly}, 72(1):45--46, 1965.
+
+\bibitem{lemos2018}
+Ab{\'i}lio Lemos and Bruno K.~S. Ara{\'u}jo.
+\newblock A {G}oldbach-type theorem for polynomials over rings of integers of
+  imaginary quadratic fields.
+\newblock {\em Journal of Number Theory}, 193:1--12, 2018.
+
+\bibitem{pollack2011}
+Paul Pollack.
+\newblock On polynomial rings with a {G}oldbach property.
+\newblock {\em The American Mathematical Monthly}, 118(1):71--77, 2011.
+
+\bibitem{mathlib2020}
+{The mathlib Community}.
+\newblock The {L}ean mathematical library.
+\newblock In {\em Proceedings of the 9th ACM SIGPLAN International Conference
+  on Certified Programs and Proofs (CPP 2020)}, pages 367--381. ACM, 2020.
+
+\bibitem{yang2026multiagent}
+Yihao Yang.
+\newblock Multi-agent formalization of analytic and algebraic number theory
+  lemmas for the {G}oldbach programme in {L}ean 4, 2026.
+\newblock Preprint and Lean 4.36.0 artifact repository:
+  \url{https://github.com/qubyyang/AI4Math}.
+
+\end{thebibliography}

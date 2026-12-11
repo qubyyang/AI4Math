@@ -1,0 +1,209 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=green!50!black,
+  urlcolor=blue!70!black
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+
+\title{\textbf{Formalizing Generalized Goldbach and Unit-Sum Theorems\\in Rings of Integers and Polynomial Rings in Lean 4}}
+
+\author{
+  Yihao Yang\thanks{Email: \href{mailto:albert-yyh@163.com}{\texttt{albert-yyh@163.com}}. All 28 standalone Mathlib-only Lean~4.36.0 proofs are archived at \url{https://github.com/qubyyang/AI4Math}.}
+}
+
+\date{December 2026}
+
+\sloppy
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We present a self-contained, machine-checked Lean~4.36.0 formalization of \textbf{28 theorems} (\textbf{1,793 lines} of Lean~4 code) on algebraic generalizations of the Goldbach problem in rings of integers $\mathcal{O}_K$, cyclotomic fields $\mathbb{Q}(\zeta_n)$, polynomial rings $\mathcal{O}_K[X]$, and quadratic integer rings $\mathbb{Z}[\sqrt{-5}]$ and $\mathbb{Z}[\sqrt{-2}]$. Every proof compiles strictly standalone against Mathlib alone (zero external community dependencies), passes \texttt{lake env lean -DwarningAsError=true} with zero \texttt{sorry}, and uses only the standard Lean axioms \texttt{[propext, Classical.choice, Quot.sound]}. Our formalization establishes: (1)~complete local-to-global necessary and sufficient characterizations of binary, ternary, and two-or-three unit-sum representations in arbitrary nonzero quotients $\mathcal{O}_K/I$ in terms of prime ideals of absolute norm~$2$, together with norm-$2$ parity obstructions for binary/ternary prime sums and Waring powers; (2)~a global cyclotomic theorem showing that for every conductor $n$ not a power of~$2$, every residue class modulo every nonzero ideal $I \subseteq \mathcal{O}_{\mathbb{Q}(\zeta_n)}$ is a sum of two units; (3)~a full formalization of the Lemos--Ara\'ujo polynomial Goldbach theorem showing that every monic polynomial of degree $\ge 2$ over $\mathcal{O}_{\mathbb{Q}(\sqrt{1-4m})}$ ($4m-1$ squarefree) splits as a sum of two monic irreducibles, alongside the complementary degree-$1$ obstruction; and (4)~an explicit prime-element parity theory in the non-UFD ring $\mathbb{Z}[\sqrt{-5}]$ and the ramified ring $\mathbb{Z}[\sqrt{-2}]$.
+\end{abstract}
+
+\section{Introduction}
+
+While the classical binary Goldbach conjecture over $\mathbb{Z}$ remains open, algebraic analogues in Dedekind domains, quotient rings $\mathcal{O}_K/I$, and polynomial rings $R[X]$ admit sharp, structural answers governed by residue-field cardinality, ideal norms, ramification at~$2$, and irreducibility criteria~\cite{hayes1965,cohen1972,pollack2011,lemos2018}. Formalizing these algebraic theorems in Lean~4~\cite{moura2021lean4} and Mathlib~\cite{mathlib2020} exercises a rich cross-section of algebraic number theory infrastructure: \texttt{NumberField.RingOfIntegers}, \texttt{Ideal.absNorm}, \texttt{CyclotomicField}, \texttt{QuadraticAlgebra}, \texttt{Zsqrtd}, Chinese Remainder Theorem decompositions in Dedekind domains, and Eisenstein-type irreducibility criteria in polynomial rings.
+
+This paper documents a cohesive suite of \textbf{28 machine-checked Lean~4.36.0 theorems} totaling \textbf{1,793 lines}, all developed within our open-source \texttt{AI4Math} library~\cite{yang2026multiagent}. A distinguishing feature of this algebraic suite is its \textbf{100\% standalone reproducibility}: all 28 modules import only targeted Mathlib submodules (zero upstream Goldbach community dependencies) and compile directly via \texttt{lake env lean -DwarningAsError=true} in seconds.
+
+\paragraph{Organization.}
+Section~\ref{sec:unit-sum} covers our local-to-global unit-sum characterizations and norm-$2$ obstructions in $\mathcal{O}_K$ and $\mathcal{O}_K/I$. Section~\ref{sec:cyclo} treats cyclotomic integer rings $\mathcal{O}_{\mathbb{Q}(\zeta_n)}$. Section~\ref{sec:poly} presents the Lemos--Ara\'ujo monic polynomial Goldbach theorem over imaginary quadratic rings. Section~\ref{sec:quad} details our formalizations in $\mathbb{Z}[\sqrt{-5}]$, $\mathbb{Z}[\sqrt{-2}]$, and parametric quadratic rings. Section~\ref{sec:verification} summarizes verification standards, and Appendix~\ref{app:table} catalogues all 28 modules.
+
+\section{Unit-Sum Goldbach Theorems and Norm-$2$ Obstructions in $\mathcal{O}_K$}
+\label{sec:unit-sum}
+
+Let $K$ be a number field with ring of integers $\mathcal{O}_K$ (\texttt{NumberField.RingOfIntegers K}), and let $I \subseteq \mathcal{O}_K$ be a nonzero ideal. We say that a commutative ring $R$ has the \emph{binary} (resp.\ \emph{ternary}) \emph{unit-sum property} if every $a \in R$ can be written as $a = u + v$ (resp.\ $a = u + v + w$) with $u, v, w \in R^\times$.
+
+\subsection{Local-to-Global Unit-Sum Hierarchy}
+
+Our formalization builds the global characterization in three clean stages: residue fields $\mathcal{O}_K/P$, prime-power quotients $\mathcal{O}_K/P^k$, and arbitrary nonzero ideals $\mathcal{O}_K/I$.
+
+\begin{theorem}[Residue field and prime-power unit-sum criteria]
+Let $P \subseteq \mathcal{O}_K$ be a nonzero prime ideal and $k \ge 1$.
+\begin{enumerate}
+  \item (\texttt{AntOkResidueUnitSumIffNormNeTwo}, 51 lines) Every $a \in \mathcal{O}_K/P$ is a sum of two units if and only if $\mathrm{N}(P) \ne 2$.
+  \item (\texttt{AntOkPrimePowerUnitSumIff}, 87 lines) Every $a \in \mathcal{O}_K/P^k$ is a sum of two units if and only if $\mathrm{N}(P) \ne 2$.
+\end{enumerate}
+\end{theorem}
+
+\noindent\textit{Formalization notes.}
+Over the finite field $\mathbb{F}_q \cong \mathcal{O}_K/P$ with $q = \mathrm{N}(P)$, if $q = 2$ then $1 \in \mathbb{F}_2$ cannot be written as $1 + 1 = 0$. If $q \ge 3$, then for $a = 0$ we take $1 + (-1)$, and for $a \ne 0$ there exists $u \in \mathbb{F}_q \setminus \{0, a\}$, making both $u$ and $a - u$ units. Lifting from $\mathcal{O}_K/P$ to $\mathcal{O}_K/P^k$ exploits the local-ring characterization of units: an element $x \in \mathcal{O}_K/P^k$ is a unit if and only if its image in $\mathcal{O}_K/P$ is nonzero.
+
+Passing from prime powers to arbitrary nonzero ideals $I = \prod_i P_i^{e_i}$ via the Chinese Remainder Theorem in the Dedekind domain $\mathcal{O}_K$ yields three sharp global characterizations:
+
+\begin{theorem}[Global binary, ternary, and two-or-three unit-sum theorems]
+Let $I \subseteq \mathcal{O}_K$ be a nonzero ideal.
+\begin{enumerate}
+  \item (\texttt{AntOkCohenGlobalBinaryUnitSumIff}, 95 lines) Every $a \in \mathcal{O}_K/I$ is a sum of two units if and only if $\mathrm{N}(P) \ne 2$ for every prime ideal $P \supseteq I$.
+  \item (\texttt{AntOkCohenGlobalTernaryUnitSumIff}, 97 lines) Every $a \in \mathcal{O}_K/I$ is a sum of three units if and only if $\mathrm{N}(P) \ne 2$ for every prime ideal $P \supseteq I$.
+  \item (\texttt{AntOkTwoOrThreeUnitsAtMostOneNormTwo}, 127 lines) Every $a \in \mathcal{O}_K/I$ is a sum of \emph{either} two \emph{or} three units if and only if there is at most one prime ideal $P \supseteq I$ with $\mathrm{N}(P) = 2$.
+\end{enumerate}
+\end{theorem}
+
+The third characterization cleanly isolates the parity mechanism: a single norm-$2$ factor $\mathcal{O}_K/P^e$ forces binary sums to map to $0 \pmod P$ and ternary sums to map to $1 \pmod P$, so every residue class is covered by one of the two parities; as soon as two distinct norm-$2$ primes $P \ne Q$ contain $I$, the mixed residue class $(0 \bmod P,\; 1 \bmod Q)$ cannot be represented as a sum of two units or three units simultaneously.
+
+\subsection{Norm-$2$ Prime-Sum and Waring Obstructions}
+
+We pair the quotient unit-sum theorems with direct structural obstructions in $\mathcal{O}_K$ itself whenever a prime ideal $P$ of absolute norm~$2$ exists:
+\begin{itemize}
+  \item \texttt{AntOkNormTwoQuotientZmodTwo} (20 lines): $\mathcal{O}_K/P \simeq \mathbb{Z}/2\mathbb{Z}$ whenever $\mathrm{N}(P) = 2$.
+  \item \texttt{AntOkNormTwoBinaryPrimeObstruction} (29 lines) and \texttt{AntOkNormTwoTernaryParityClass} (30 lines): any two (resp.\ three) prime elements outside $P$ satisfy $p + q \in P$ (resp.\ $p + q + r \notin P$), blocking binary representations of elements outside $P$ and ternary representations inside $P$.
+  \item \texttt{AntWaringOkNormTwoIdealSquareSumParity} (30 lines): for any exponent $m \ge 1$ and primes $p, q \notin P$, one has $p^m + q^m \in P$.
+  \item \texttt{AntOkUnitScalingBinaryPrimeSum} (23 lines), \texttt{AntOkPidIffIrreduciblePrime} (17 lines), and \texttt{AntOkAbsnormOneIffTop} (9 lines): unit-invariance of binary prime sums and Dedekind-domain foundations.
+\end{itemize}
+
+\section{Cyclotomic Integer Rings $\mathcal{O}_{\mathbb{Q}(\zeta_n)}$}
+\label{sec:cyclo}
+
+A natural question arising from Section~\ref{sec:unit-sum} is which cyclotomic fields $K = \mathbb{Q}(\zeta_n)$ admit a prime ideal of norm~$2$. When $n$ is not a power of~$2$, $n$ has an odd prime factor $\ell \mid n$, forcing the residue degree of $2$ in $\mathbb{Q}(\zeta_\ell)$ to be $\mathrm{ord}_\ell(2) \ge 2$, and hence every prime ideal of $\mathcal{O}_{\mathbb{Q}(\zeta_n)}$ above $2$ has norm $2^f \ge 4 > 2$. Combining this with our global unit-sum theorem yields:
+
+\begin{theorem}[Cyclotomic quotient unit-sum completeness; \texttt{AntCycloCohenQuotientCompleteNonTwoPower}, 123 lines]
+Let $n \ge 1$ be an integer that is not a power of~$2$. Then for every nonzero ideal $I \subseteq \mathcal{O}_{\mathbb{Q}(\zeta_n)}$, every element $a \in \mathcal{O}_{\mathbb{Q}(\zeta_n)}/I$ is a sum of two units.
+\end{theorem}
+
+We complement this global result with concrete cyclotomic foundations:
+\begin{itemize}
+  \item \texttt{AntCycloFiveTwoInertNormSixteen} (50 lines): in $\mathbb{Q}(\zeta_5)$, the rational prime $2$ is inert and $(2)$ has absolute norm~$16$.
+  \item \texttt{AntCycloPolyEvalOneCompositeNonpower} (15 lines): $\Phi_n(1) = 1$ whenever $n$ has at least two distinct prime factors.
+  \item \texttt{AntCycloFieldFinrankTotient} (12 lines): $[\mathbb{Q}(\zeta_n) : \mathbb{Q}] = \varphi(n)$.
+\end{itemize}
+
+\section{Polynomial Goldbach over Imaginary Quadratic Integer Rings}
+\label{sec:poly}
+
+Following Hayes~\cite{hayes1965} and Pollack~\cite{pollack2011}, Lemos and Ara\'ujo~\cite{lemos2018} established a monic polynomial Goldbach theorem over rings of integers of imaginary quadratic fields. We formalize the half-integer ring family $\mathcal{O}_{\mathbb{Q}(\sqrt{1-4m})} = \mathbb{Z}[\frac{1+\sqrt{1-4m}}{2}]$, represented in Mathlib as \texttt{QuadraticAlgebra $\mathbb{Z}$ (-m) 1}:
+
+\begin{theorem}[Lemos--Ara\'ujo half-integer monic Goldbach; \texttt{AntOkpolyLemosAraujoHalfIntegerMonic}, 298 lines, merged \texttt{f10348a45}]
+Let $m \ge 1$ be an integer such that $4m - 1$ is squarefree, and let $R = \mathbb{Z}[\omega]$ with $\omega^2 - \omega + m = 0$. Then every monic polynomial $f \in R[X]$ of degree $\deg f \ge 2$ can be written as $f = g + h$ where $g, h \in R[X]$ are both monic and irreducible.
+\end{theorem}
+
+\noindent\textit{Formalization strategy.}
+Writing $f(X) = X^d + c_{d-1} X^{d-1} + \dots + c_0$ with $d \ge 2$, the proof constructs two distinct prime ideals $P_1, P_2 \subseteq R$ (splitting or inert rational primes chosen outside the finite support of coefficients) and applies a simultaneous Eisenstein criterion to select $g$ monic of degree $d$ (with $g$ Eisenstein at $P_1$) and $h = f - g$ monic of degree $d-1$ (or degree $d$, Eisenstein at $P_2$), reducing global irreducibility in $R[X]$ to Gauss's lemma and prime-ideal Eisenstein criteria in Mathlib.
+
+We also formalize the sharp degree boundary showing why $\deg f \ge 2$ is necessary:
+
+\begin{proposition}[Linear monic obstruction]
+In \texttt{AntOkpolyMonicLinearNoBinaryMonicIrreducibles} (31 lines, merged \texttt{cf68e8557}), over any integral domain $R$ with $2 \ne 0$, a monic linear polynomial $X + c \in R[X]$ cannot be written as $g + h$ with $g, h \in R[X]$ both monic and irreducible.
+\end{proposition}
+
+\section{Non-UFD and Ramified Quadratic Rings: $\mathbb{Z}[\sqrt{-5}]$ and $\mathbb{Z}[\sqrt{-2}]$}
+\label{sec:quad}
+
+In non-UFD rings of integers, the distinction between \emph{irreducible} elements and \emph{prime} elements creates dramatic Goldbach obstructions. We formalize a complete case study of $\mathbb{Z}[\sqrt{-5}]$ (class number~$2$) alongside the Euclidean ramified ring $\mathbb{Z}[\sqrt{-2}]$ and parametric norm criteria.
+
+\begin{theorem}[{Prime-element parity obstruction in $\mathbb{Z}[\sqrt{-5}]$}]
+In the quadratic ring $\mathbb{Z}[\sqrt{-5}]$ (\texttt{Zsqrtd (-5)}):
+\begin{enumerate}
+  \item (\texttt{AntZneg5TwoThreeIrreducibleNotPrime}, 166 lines) Both $2$ and $3$ are irreducible yet not prime (witnessed by $2 \cdot 3 = (1 + \sqrt{-5})(1 - \sqrt{-5})$).
+  \item (\texttt{AntZneg5EveryPrimeElementOddNorm}, 130 lines) Every prime element $\pi \in \mathbb{Z}[\sqrt{-5}]$ has odd norm $N(\pi) \equiv 1 \pmod 2$ and satisfies $\mathrm{Re}(\pi) + \mathrm{Im}(\pi) \equiv 1 \pmod 2$.
+  \item (\texttt{AntZneg5OddClassZeroBinaryPrimeSums}, 122 lines, merged \texttt{0c179c152}) No element $z \in \mathbb{Z}[\sqrt{-5}]$ with $\mathrm{Re}(z) + \mathrm{Im}(z) \equiv 1 \pmod 2$ can be written as $z = p + q$ with $p, q \in \mathbb{Z}[\sqrt{-5}]$ prime.
+  \item (\texttt{AntZneg5NoNormTwoOrThreeAndUnits}, 49 lines) No element has norm $2$ or $3$, and $\mathbb{Z}[\sqrt{-5}]^\times = \{\pm 1\}$.
+\end{enumerate}
+\end{theorem}
+
+By contrast, in $\mathbb{Z}[\sqrt{-2}]$ the prime $2$ ramifies as $2 = -(\sqrt{-2})^2$:
+\begin{itemize}
+  \item \texttt{AntZneg2RamifiedTwoUniqueNormTwo} (82 lines) and \texttt{AntZneg2UnitsAndNormNonneg} (32 lines): $\sqrt{-2}$ is prime, and $z \in \mathbb{Z}[\sqrt{-2}]$ has norm $2$ if and only if $z = \pm \sqrt{-2}$.
+  \item Parametric quadratic foundations (\texttt{AntParamZsqrtdPrimeNormIrreducible}, \texttt{AntParamQuadalgPrimeNormIrreducible}, \texttt{AntParamZsqrtdEvenDParityLaw}, \texttt{AntParamQuadalgNormAddAndParallelogram}, 68 lines total): prime-norm elements are irreducible, even-$d$ parity laws, and norm parallelogram identities.
+\end{itemize}
+
+\section{Verification, Reproducibility, and AI-Assistance Disclosure}
+\label{sec:verification}
+
+Every theorem in this paper is machine-checked in \textbf{Lean~4.36.0} with \texttt{-DwarningAsError=true} and audited via \texttt{\#print axioms} to depend solely on \texttt{[propext, Classical.choice, Quot.sound]}. Because all 28 modules have zero community dependencies, anyone with Lean~4.36.0 and Mathlib can verify any file directly from \url{https://github.com/qubyyang/AI4Math}:
+\begin{verbatim}
+  lake env lean -DwarningAsError=true lean/Conjectures/Goldbach/<Module>.lean
+\end{verbatim}
+All proofs were developed under human supervision and architectural design by Yihao Yang using a coordinated multi-agent workflow (Antigravity + Codex CLI)~\cite{yang2026multiagent}. Formalized theorem statements are attributed to the Apache-2.0 Goldbach formalization project and Mathlib.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\appendix
+\section{Catalogue of All 28 Standalone Lean 4.36.0 Modules}
+\label{app:table}
+
+\footnotesize
+\begin{longtable}{r l r l}
+\caption{All 28 standalone Mathlib-only algebraic number theory proofs (1,793 lines total, 0 community dependencies). Status \textbf{M} denotes merged upstream onto \texttt{origin/main} under \texttt{qubyyang}; \textbf{I} denotes independently verified standalone.} \\
+\toprule
+\textbf{\#} & \textbf{Lean Module (\texttt{Conjectures.Goldbach.*})} & \textbf{Lines} & \textbf{Status} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{\#} & \textbf{Lean Module (\texttt{Conjectures.Goldbach.*})} & \textbf{Lines} & \textbf{Status} \\
+\midrule
+\endhead
+ 1 & \texttt{AntOkpolyLemosAraujoHalfIntegerMonic} & 298 & M (\texttt{f10348a45}) \\
+ 2 & \texttt{AntZneg5TwoThreeIrreducibleNotPrime} & 166 & I (standalone) \\
+ 3 & \texttt{AntZneg5EveryPrimeElementOddNorm} & 130 & I (standalone) \\
+ 4 & \texttt{AntOkTwoOrThreeUnitsAtMostOneNormTwo} & 127 & I (standalone) \\
+ 5 & \texttt{AntCycloCohenQuotientCompleteNonTwoPower} & 123 & I (standalone) \\
+ 6 & \texttt{AntZneg5OddClassZeroBinaryPrimeSums} & 122 & M (\texttt{0c179c152}) \\
+ 7 & \texttt{AntOkCohenGlobalTernaryUnitSumIff} & 97 & I (standalone) \\
+ 8 & \texttt{AntOkCohenGlobalBinaryUnitSumIff} & 95 & I (standalone) \\
+ 9 & \texttt{AntOkPrimePowerUnitSumIff} & 87 & I (standalone) \\
+10 & \texttt{AntZneg2RamifiedTwoUniqueNormTwo} & 82 & I (standalone) \\
+11 & \texttt{AntOkResidueUnitSumIffNormNeTwo} & 51 & I (standalone) \\
+12 & \texttt{AntCycloFiveTwoInertNormSixteen} & 50 & I (standalone) \\
+13 & \texttt{AntZneg5NoNormTwoOrThreeAndUnits} & 49 & I (standalone) \\
+14 & \texttt{AntZneg2UnitsAndNormNonneg} & 32 & I (standalone) \\
+15 & \texttt{AntOkpolyMonicLinearNoBinaryMonicIrreducibles} & 31 & M (\texttt{cf68e8557}) \\
+16 & \texttt{AntOkNormTwoTernaryParityClass} & 30 & I (standalone) \\
+17 & \texttt{AntWaringOkNormTwoIdealSquareSumParity} & 30 & I (standalone) \\
+18 & \texttt{AntOkNormTwoBinaryPrimeObstruction} & 29 & I (standalone) \\
+19 & \texttt{AntOkUnitScalingBinaryPrimeSum} & 23 & I (standalone) \\
+20 & \texttt{AntOkNormTwoQuotientZmodTwo} & 20 & I (standalone) \\
+21 & \texttt{AntParamZsqrtdPrimeNormIrreducible} & 19 & I (standalone) \\
+22 & \texttt{AntParamQuadalgPrimeNormIrreducible} & 18 & I (standalone) \\
+23 & \texttt{AntOkPidIffIrreduciblePrime} & 17 & I (standalone) \\
+24 & \texttt{AntParamZsqrtdEvenDParityLaw} & 16 & I (standalone) \\
+25 & \texttt{AntCycloPolyEvalOneCompositeNonpower} & 15 & I (standalone) \\
+26 & \texttt{AntParamQuadalgNormAddAndParallelogram} & 15 & I (standalone) \\
+27 & \texttt{AntCycloFieldFinrankTotient} & 12 & I (standalone) \\
+28 & \texttt{AntOkAbsnormOneIffTop} & 9 & I (standalone) \\
+\midrule
+ & \textbf{Total (28 Standalone Mathlib-Only Modules)} & \textbf{1,793} & \textbf{0 Comm.\ Deps} \\
+\bottomrule
+\end{longtable}
+
+\end{document}
