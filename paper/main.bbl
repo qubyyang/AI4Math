@@ -1,0 +1,49 @@
+\begin{thebibliography}{1}
+
+\bibitem{chen1973}
+Jingrun Chen.
+\newblock On the representation of a larger even integer as the sum of a prime
+  and the product of at most two primes.
+\newblock {\em Scientia Sinica}, 16:157--176, 1973.
+
+\bibitem{moura2021lean4}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The {Lean 4} theorem prover and programming language.
+\newblock In {\em Automated Deduction -- {CADE} 28}, volume 12699 of {\em
+  Lecture Notes in Computer Science}, pages 625--635. Springer, 2021.
+
+\bibitem{hooley1957}
+Christopher Hooley.
+\newblock An asymptotic formula in the theory of numbers.
+\newblock {\em Proceedings of the London Mathematical Society},
+  s3-7(1):396--413, 1957.
+
+\bibitem{lichtman2023}
+Jared~Duker Lichtman.
+\newblock Primes in arithmetic progressions to large moduli, and shifted primes
+  without large prime factors, 2023.
+
+\bibitem{littlewood1924}
+J.~E. Littlewood.
+\newblock On the zeros of the {Riemann} zeta-function.
+\newblock {\em Proceedings of the Cambridge Philosophical Society},
+  22:295--318, 1924.
+
+\bibitem{pascadi2025}
+Alexandru Pascadi.
+\newblock Large sieve inequalities for exceptional {Maass} forms and primes in
+  arithmetic progressions to large moduli, 2025.
+
+\bibitem{perellipintz1993}
+Alberto Perelli and J{\'a}nos Pintz.
+\newblock On the exceptional set for {Goldbach}'s problem in short intervals.
+\newblock {\em Journal of the London Mathematical Society}, s2-47(1):41--49,
+  1993.
+
+\bibitem{mathlib2020}
+{The mathlib Community}.
+\newblock The {Lean} mathematical library.
+\newblock In {\em Proceedings of the 9th {ACM SIGPLAN} International Conference
+  on Certified Programs and Proofs ({CPP} 2020)}, pages 367--381. ACM, 2020.
+
+\end{thebibliography}

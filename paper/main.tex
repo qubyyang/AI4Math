@@ -32,22 +32,23 @@
 \title{\textbf{Multi-Agent Formalization of Analytic Number Theory Lemmas\\for the Goldbach Programme in Lean 4}}
 
 \author{
-  qubyyang\thanks{Corresponding author. Repository and machine-checked Lean 4.36.0 artifacts: \url{https://github.com/qubyyang/AI4Math}. Before arXiv submission, replace alias with full author name and affiliation if desired.}
+  Albert Yang\thanks{Email: \href{mailto:albert-yyh@163.com}{\texttt{albert-yyh@163.com}}. Repository and machine-checked Lean 4.36.0 artifacts: \url{https://github.com/qubyyang/AI4Math}.}
 }
 
 \date{December 2026}
 
+\sloppy
 \begin{document}
 
 \maketitle
 
 \begin{abstract}
-Formalizing contemporary analytic number theory in interactive theorem provers remains challenging due to the interplay of deep asymptotic estimates, intricate sieve parameterizations, and strict kernel-level type discipline. We present a human-guided, hub-and-spoke multi-agent proof-engineering system combining a scheduling coordinator with heterogeneous pools of Antigravity subagents and Codex CLI workers targeting Lean~4.36.0 and Mathlib. Applied to the collaborative Goldbach conjecture formalization programme, our workflow produced \textbf{25 machine-checked theorems and lemmas} totaling \textbf{14,697 lines of Lean~4 code} with zero \texttt{sorry}, zero warnings under \texttt{-DwarningAsError=true}, and axiom usage strictly restricted to the standard Lean foundations \texttt{[propext, Classical.choice, Quot.sound]}. Eighteen of these proofs were merged upstream into the community repository, while seven additional proofs were independently verified locally and submitted with zero verification strikes. Beyond the formalized library itself—spanning sieve theory (Chen, Selberg--Hooley, Lichtman--Pascadi), Alpoge--Wang Mellin contour bounds, short-interval circle-method major arcs, Littlewood's integrated zero-counting remainder, and dyadic/Linnik additive combinatorics—we document concrete engineering and mathematical lessons learned, including a minimal-import fast-track that reduces single-lemma verification from $\sim$35--220\,s to 4--6\,s, and recurring formalization pitfalls such as \texttt{ContDiff $\mathbb{R}$ $\top$} compact-support vacuousness in locked Mathlib, $\theta = 1/2$ sieve normalization walls, and \texttt{Nat.card} zero-multiplicity traps.
+Formalizing contemporary analytic number theory in interactive theorem provers remains challenging due to the interplay of deep asymptotic estimates, intricate sieve parameterizations, and strict kernel-level type discipline. We present a human-guided, hub-and-spoke multi-agent proof-engineering system combining a scheduling coordinator with heterogeneous pools of Antigravity subagents and Codex CLI workers targeting Lean~4.36.0 and Mathlib. Applied to the collaborative Goldbach conjecture formalization programme, our workflow produced \textbf{25 machine-checked theorems and lemmas} totaling \textbf{14,697 lines of Lean~4 code} with zero \texttt{sorry}, zero warnings under \texttt{-DwarningAsError=true}, and axiom usage strictly restricted to the standard Lean foundations \texttt{[propext, Classical.choice, Quot.sound]}. Eighteen of these proofs were merged upstream into the community repository, while seven additional proofs were independently verified locally and submitted with zero verification strikes. Beyond the formalized library itself---spanning sieve theory (Chen, Selberg--Hooley, Lichtman--Pascadi), Alpoge--Wang Mellin contour bounds, short-interval circle-method major arcs, Littlewood's integrated zero-counting remainder, and dyadic/Linnik additive combinatorics---we document concrete engineering and mathematical lessons learned, including a minimal-import fast-track that reduces single-lemma verification from $\sim$35--220\,s to 4--6\,s, and recurring formalization pitfalls such as \texttt{ContDiff $\mathbb{R}$ $\top$} compact-support vacuousness in locked Mathlib, $\theta = 1/2$ sieve normalization walls, and \texttt{Nat.card} zero-multiplicity traps.
 \end{abstract}
 
 \section{Introduction}
 
-The formalization of research-level analytic number theory has accelerated rapidly with Lean~4~\cite{moura2021lean4} and Mathlib~\cite{mathlib2020}, yet bridging the gap between textbook foundations and active research programmes—such as the collaborative Goldbach formalization desk—requires sustained engineering across hundreds of interdependent lemmas. Each candidate lemma must satisfy exact frozen theorem statements, strict transitive dependency caps, clean compilation without warnings, and full axiom audits.
+The formalization of research-level analytic number theory has accelerated rapidly with Lean~4~\cite{moura2021lean4} and Mathlib~\cite{mathlib2020}, yet bridging the gap between textbook foundations and active research programmes---such as the collaborative Goldbach formalization desk---requires sustained engineering across hundreds of interdependent lemmas. Each candidate lemma must satisfy exact frozen theorem statements, strict transitive dependency caps, clean compilation without warnings, and full axiom audits.
 
 In practice, single-agent formalization struggles along two orthogonal axes:
 \begin{enumerate}
@@ -57,7 +58,7 @@ In practice, single-agent formalization struggles along two orthogonal axes:
 
 \paragraph{Contributions.} We make three contributions, all backed by open-source artifacts at \url{https://github.com/qubyyang/AI4Math} (Apache-2.0):
 \begin{itemize}
-  \item \textbf{A 25-theorem Lean~4.36.0 analytic number theory corpus (14,697 LOC)}: Covering five core themes of the Goldbach programme—18 proofs merged upstream under \texttt{qubyyang} (9,940 lines) and 7 independently verified proofs (4,757 lines)—all passing \texttt{lean -DwarningAsError=true} with only standard axioms.
+  \item \textbf{A 25-theorem Lean~4.36.0 analytic number theory corpus (14,697 LOC)}: Covering five core themes of the Goldbach programme---18 proofs merged upstream under \texttt{qubyyang} (9,940 lines) and 7 independently verified proofs (4,757 lines)---all passing \texttt{lean -DwarningAsError=true} with only standard axioms.
   \item \textbf{A heterogeneous multi-agent proof-engineering architecture}: Coordinating a 5-minute patrol hub, 5 Antigravity subagents (split across read-only triage and minimal-import fast-track proving), and 5 Codex CLI workers (\texttt{gpt-6.2-sol}, medium reasoning) operating in isolated worktrees with zero verification strikes.
   \item \textbf{Empirical formalization pitfall catalog}: Actionable diagnostics for real-world Lean~4 analytic number theory, notably the \texttt{ContDiff $\mathbb{R}$ $\top$} real-analyticity vs.\ compact-support vacuousness trap, $\theta=1/2$ singular-series normalization walls, and \texttt{Nat.card} vs.\ \texttt{analyticOrderNatAt} zero-multiplicity pitfalls.
 \end{itemize}
@@ -181,7 +182,7 @@ A central finding of our campaign is that \emph{fast, honest \texttt{NO-GO} tria
 \section{Complete Catalogue of Verified Lean 4.36.0 Modules}
 \label{app:catalogue}
 
-\small
+\footnotesize
 \begin{longtable}{r l r r l}
 \caption{All 25 verified Lean~4.36.0 proofs in \texttt{qubyyang/AI4Math} (14,697 lines total). Status \textbf{M} denotes merged upstream under \texttt{qubyyang} (with short commit SHA); \textbf{I} denotes independently verified locally under \texttt{-DwarningAsError=true} with standard axioms.} \\
 \toprule

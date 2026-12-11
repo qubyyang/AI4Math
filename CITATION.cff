@@ -3,7 +3,10 @@ message: "If you use these Lean 4 formalizations or methodology, please cite thi
 title: "AI4Math: Formalized Analytic Number Theory Lemmas in Lean 4 via Multi-Agent Proof Engineering"
 type: software
 authors:
-  - alias: qubyyang
+  - given-names: Albert
+    family-names: Yang
+    email: albert-yyh@163.com
+    alias: qubyyang
 repository-code: "https://github.com/qubyyang/AI4Math"
 license: Apache-2.0
 date-released: "2026-12-11"
