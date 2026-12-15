@@ -9,11 +9,11 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "total_proofs": 225,
-  "merged_upstream_count": 105,
+  "total_proofs": 253,
+  "merged_upstream_count": 133,
   "independent_verified_count": 120,
-  "standalone_mathlib_count": 205,
-  "total_lines": 77587,
+  "standalone_mathlib_count": 229,
+  "total_lines": 94384,
   "proofs": [
     {
       "gap_id": "L-goldbach-alpoge-liu-chen-buthe-weighted-theta-discrepancy",
@@ -2572,6 +2572,353 @@
       "standalone_mathlib": true,
       "upstream_commit": "9451ed7bd",
       "upstream_commit_full": "9451ed7bd473aab57f593e4617c2a5f7b9b586c3"
+    },
+    {
+      "gap_id": "L-five-flow-oddness-six-frontier-endpoint",
+      "module": "Conjectures.FiveFlow.OddnessSixFrontierEndpoint",
+      "file": "lean/Conjectures/FiveFlow/OddnessSixFrontierEndpoint.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 1950,
+      "community_imports": [
+        "Conjectures.FiveFlow.KocholFiveCutReduction",
+        "Conjectures.FiveFlow.MazzuoccoloSteffenOddnessFour"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "a3406d825",
+      "upstream_commit_full": "a3406d825a025a72210057b34b0c13ac979d5580"
+    },
+    {
+      "gap_id": "L-five-flow-cyclic-seven-conditional-eliminator",
+      "module": "Conjectures.FiveFlow.CyclicSevenConditionalEliminator",
+      "file": "lean/Conjectures/FiveFlow/CyclicSevenConditionalEliminator.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 1153,
+      "community_imports": [
+        "Conjectures.FiveFlow.KocholFiveCutReduction"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "b8812c3f1",
+      "upstream_commit_full": "b8812c3f1e87977b2e064292a47cdc430db640bb"
+    },
+    {
+      "gap_id": "L-five-flow-three-and-four-cut-reduction",
+      "module": "Conjectures.FiveFlow.ThreeAndFourCutReduction",
+      "file": "lean/Conjectures/FiveFlow/ThreeAndFourCutReduction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 1699,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "5be5dfaa5",
+      "upstream_commit_full": "5be5dfaa5dc259b87055631ff6726eff2f3dfa9f"
+    },
+    {
+      "gap_id": "L-five-flow-jaeger-oddness-two-elimination",
+      "module": "Conjectures.FiveFlow.JaegerOddnessTwoElimination",
+      "file": "lean/Conjectures/FiveFlow/JaegerOddnessTwoElimination.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 878,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "01fc8d1c5",
+      "upstream_commit_full": "01fc8d1c5e22c243660644683ff6c7a76966e794"
+    },
+    {
+      "gap_id": "L-five-flow-oddness-four-bad-six-cut",
+      "module": "Conjectures.FiveFlow.OddnessFourBadSixCut",
+      "file": "lean/Conjectures/FiveFlow/OddnessFourBadSixCut.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 536,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "5d9c70bcd",
+      "upstream_commit_full": "5d9c70bcd28c0388f135b0ea57cd4356b21b0193"
+    },
+    {
+      "gap_id": "L-five-flow-cubic-splitting-reduction",
+      "module": "Conjectures.FiveFlow.CubicSplittingReduction",
+      "file": "lean/Conjectures/FiveFlow/CubicSplittingReduction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 263,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "47e62a295",
+      "upstream_commit_full": "47e62a295a3f421a6787461e0f41c688ed94bd3e"
+    },
+    {
+      "gap_id": "L-mols-ten-uu-branch-eliminator",
+      "module": "Conjectures.MolsTen.UuBranchEliminator",
+      "file": "lean/Conjectures/MolsTen/UuBranchEliminator.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 112,
+      "community_imports": [
+        "Conjectures.MolsTen.S4FifteenRegimeClassification",
+        "Conjectures.MolsTen.UuCyclicOrbitReduction",
+        "Conjectures.MolsTen.UuKleinOrbitReduction"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "65e15fd86",
+      "upstream_commit_full": "65e15fd86938a9f9ec15e60f6e284d83179e6d0d"
+    },
+    {
+      "gap_id": "L-mols-ten-uu-klein-orbit-reduction",
+      "module": "Conjectures.MolsTen.UuKleinOrbitReduction",
+      "file": "lean/Conjectures/MolsTen/UuKleinOrbitReduction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 1425,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "089c7be87",
+      "upstream_commit_full": "089c7be8728704a4c255030270a67c3e0da21001"
+    },
+    {
+      "gap_id": "L-mols-ten-uu-cyclic-orbit-reduction",
+      "module": "Conjectures.MolsTen.UuCyclicOrbitReduction",
+      "file": "lean/Conjectures/MolsTen/UuCyclicOrbitReduction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 1096,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "8089231b8",
+      "upstream_commit_full": "8089231b8d0dbc5650427e5dad16cfa4533cb074"
+    },
+    {
+      "gap_id": "L-mols-ten-s3-extremal-branch-eliminator",
+      "module": "Conjectures.MolsTen.S3ExtremalBranchEliminator",
+      "file": "lean/Conjectures/MolsTen/S3ExtremalBranchEliminator.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 1445,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "e7a027b89",
+      "upstream_commit_full": "e7a027b898d205d88ed6e5c569b0071576417e3e"
+    },
+    {
+      "gap_id": "L-mols-ten-s3-far-trace-and-gale-ryser",
+      "module": "Conjectures.MolsTen.S3FarTraceAndGaleRyser",
+      "file": "lean/Conjectures/MolsTen/S3FarTraceAndGaleRyser.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 383,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "9cf02de13",
+      "upstream_commit_full": "9cf02de13b3a8cea9a708deef1842c7028dad627"
+    },
+    {
+      "gap_id": "L-mols-ten-s3-z3-transversal-confinement",
+      "module": "Conjectures.MolsTen.S3Z3TransversalConfinement",
+      "file": "lean/Conjectures/MolsTen/S3Z3TransversalConfinement.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 685,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "5a7a3d57e",
+      "upstream_commit_full": "5a7a3d57ed2948597a0250a9921e37adb3dc26e9"
+    },
+    {
+      "gap_id": "L-mols-ten-s3-twentyone-regime-classification",
+      "module": "Conjectures.MolsTen.S3TwentyoneRegimeClassification",
+      "file": "lean/Conjectures/MolsTen/S3TwentyoneRegimeClassification.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 942,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "6f001c3d3",
+      "upstream_commit_full": "6f001c3d3ecaca318ae7e02b34bbf7c3f3a84515"
+    },
+    {
+      "gap_id": "L-mols-ten-s3-extremal-orbit-reduction",
+      "module": "Conjectures.MolsTen.S3ExtremalOrbitReduction",
+      "file": "lean/Conjectures/MolsTen/S3ExtremalOrbitReduction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 486,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "11786bb2f",
+      "upstream_commit_full": "11786bb2fd71405110f03340f0ccba4bd04c8e4c"
+    },
+    {
+      "gap_id": "L-log-rank-sz-protocol",
+      "module": "Conjectures.LogRank.SzProtocol",
+      "file": "lean/Conjectures/LogRank/SzProtocol.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 822,
+      "community_imports": [
+        "Conjectures.LogRank.SzProduct"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "2b175b8bd",
+      "upstream_commit_full": "2b175b8bd8aa5e671b573642c90aa1c21a8ed077"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-uu-unmarked-matching-law",
+      "module": "Conjectures.MolsTen.S4UuUnmarkedMatchingLaw",
+      "file": "lean/Conjectures/MolsTen/S4UuUnmarkedMatchingLaw.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 555,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "dfb9f0220",
+      "upstream_commit_full": "dfb9f02204b6dcf41f75122076b8bf7ade0447ad"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-sx-explicit-far-graph",
+      "module": "Conjectures.MolsTen.S4SxExplicitFarGraph",
+      "file": "lean/Conjectures/MolsTen/S4SxExplicitFarGraph.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 344,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "f818ef974",
+      "upstream_commit_full": "f818ef9742a5c1cd94e3c65b93563282bb486c1e"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-uu-forced-far-structure",
+      "module": "Conjectures.MolsTen.S4UuForcedFarStructure",
+      "file": "lean/Conjectures/MolsTen/S4UuForcedFarStructure.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 302,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "4c0bd57d1",
+      "upstream_commit_full": "4c0bd57d1a28d025f587ce01cbb341595e3bf3c0"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-cyclic-two-blocker-exclusion",
+      "module": "Conjectures.MolsTen.S4CyclicTwoBlockerExclusion",
+      "file": "lean/Conjectures/MolsTen/S4CyclicTwoBlockerExclusion.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 186,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "824ed810d",
+      "upstream_commit_full": "824ed810d486630726875f9e5456c721b2ad3a4b"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-cyclic-vx-exclusion",
+      "module": "Conjectures.MolsTen.S4CyclicVxExclusion",
+      "file": "lean/Conjectures/MolsTen/S4CyclicVxExclusion.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 107,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "227e382aa",
+      "upstream_commit_full": "227e382aaf4827a841f76a88184dff544d6b9bf5"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-singleton-deficit-bound",
+      "module": "Conjectures.MolsTen.S4SingletonDeficitBound",
+      "file": "lean/Conjectures/MolsTen/S4SingletonDeficitBound.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 185,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b39a85c40",
+      "upstream_commit_full": "b39a85c40373d4112797dfcd2f4e67515fa8da01"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-bc-reindexing-bridge",
+      "module": "Conjectures.MolsTen.S4BcReindexingBridge",
+      "file": "lean/Conjectures/MolsTen/S4BcReindexingBridge.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 116,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "399b7e44e",
+      "upstream_commit_full": "399b7e44e38918de33924981384c77819de9dd05"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-array-isotopy-invariance",
+      "module": "Conjectures.MolsTen.S4ArrayIsotopyInvariance",
+      "file": "lean/Conjectures/MolsTen/S4ArrayIsotopyInvariance.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 121,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "a45c8c6be",
+      "upstream_commit_full": "a45c8c6be80d2ea65abf9af746dfba7afb3922cd"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-even-cyclic-no-transversal",
+      "module": "Conjectures.MolsTen.S4EvenCyclicNoTransversal",
+      "file": "lean/Conjectures/MolsTen/S4EvenCyclicNoTransversal.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 36,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "2689b8ddf",
+      "upstream_commit_full": "2689b8ddf9bf796410ee7533a6bdec39528222fd"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-indexed-far-trace-law",
+      "module": "Conjectures.MolsTen.S4IndexedFarTraceLaw",
+      "file": "lean/Conjectures/MolsTen/S4IndexedFarTraceLaw.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 97,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "ee4efb967",
+      "upstream_commit_full": "ee4efb9677c298dda22701028f998a0b951588f7"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-unmarked-level-two-far",
+      "module": "Conjectures.MolsTen.S4UnmarkedLevelTwoFar",
+      "file": "lean/Conjectures/MolsTen/S4UnmarkedLevelTwoFar.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 107,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "4e7604514",
+      "upstream_commit_full": "4e76045149c70830c50fb7be4a22a5d89c6c0d76"
+    },
+    {
+      "gap_id": "L-mols-ten-s4-order4-latin-dichotomy",
+      "module": "Conjectures.MolsTen.S4Order4LatinDichotomy",
+      "file": "lean/Conjectures/MolsTen/S4Order4LatinDichotomy.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 115,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "bca427a00",
+      "upstream_commit_full": "bca427a00e7903e404e57cdceb46c7dd399342db"
+    },
+    {
+      "gap_id": "L-log-rank-mu-simulate",
+      "module": "Conjectures.LogRank.MuSimulate",
+      "file": "lean/Conjectures/LogRank/MuSimulate.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-15",
+      "lines": 651,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "09b664214",
+      "upstream_commit_full": "09b664214c7b38598fcb7f22130163957637b49e"
     }
   ],
   "desks_merged_upstream": {
@@ -2579,13 +2926,25 @@
       "count": 24,
       "lines": 18145
     },
+    "FiveFlow": {
+      "count": 6,
+      "lines": 6479
+    },
     "Goldbach": {
       "count": 67,
       "lines": 22745
     },
+    "LogRank": {
+      "count": 2,
+      "lines": 1473
+    },
     "LonelyRunner": {
       "count": 7,
       "lines": 18573
+    },
+    "MolsTen": {
+      "count": 20,
+      "lines": 8845
     },
     "Vizing": {
       "count": 7,
