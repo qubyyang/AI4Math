@@ -9,11 +9,11 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "total_proofs": 253,
-  "merged_upstream_count": 133,
+  "total_proofs": 270,
+  "merged_upstream_count": 150,
   "independent_verified_count": 120,
-  "standalone_mathlib_count": 229,
-  "total_lines": 94384,
+  "standalone_mathlib_count": 246,
+  "total_lines": 100709,
   "proofs": [
     {
       "gap_id": "L-goldbach-alpoge-liu-chen-buthe-weighted-theta-discrepancy",
@@ -2919,6 +2919,210 @@
       "standalone_mathlib": true,
       "upstream_commit": "09b664214",
       "upstream_commit_full": "09b664214c7b38598fcb7f22130163957637b49e"
+    },
+    {
+      "gap_id": "L-goldbach-hpz78s-count",
+      "module": "Conjectures.Goldbach.Hpz78sCount",
+      "file": "lean/Conjectures/Goldbach/Hpz78sCount.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 261,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "9cc013bde",
+      "upstream_commit_full": "9cc013bdecafe82fb390d2f4c6cc4fcfc8996226"
+    },
+    {
+      "gap_id": "L-goldbach-hpz79v-prices",
+      "module": "Conjectures.Goldbach.Hpz79vPrices",
+      "file": "lean/Conjectures/Goldbach/Hpz79vPrices.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 642,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "fdf36b475",
+      "upstream_commit_full": "fdf36b475833b3bb7e47de0857b86286fe4b97f3"
+    },
+    {
+      "gap_id": "L-goldbach-hpz79a-tariff",
+      "module": "Conjectures.Goldbach.Hpz79aTariff",
+      "file": "lean/Conjectures/Goldbach/Hpz79aTariff.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 570,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "dee14fd1c",
+      "upstream_commit_full": "dee14fd1ce015c4f38b369cd46e80b230d791fd6"
+    },
+    {
+      "gap_id": "L-goldbach-hpz79a-pin",
+      "module": "Conjectures.Goldbach.Hpz79aPin",
+      "file": "lean/Conjectures/Goldbach/Hpz79aPin.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 340,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "92bb84b40",
+      "upstream_commit_full": "92bb84b402a6267937ce2a6a1ef0fb5cad37936d"
+    },
+    {
+      "gap_id": "L-goldbach-hpz79a-dual",
+      "module": "Conjectures.Goldbach.Hpz79aDual",
+      "file": "lean/Conjectures/Goldbach/Hpz79aDual.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 544,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "7bbf703df",
+      "upstream_commit_full": "7bbf703df6f7ac297dbc28010686f8caa95c6068"
+    },
+    {
+      "gap_id": "L-goldbach-hpz80s-leaves",
+      "module": "Conjectures.Goldbach.Hpz80sLeaves",
+      "file": "lean/Conjectures/Goldbach/Hpz80sLeaves.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 647,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "99d1c5a7e",
+      "upstream_commit_full": "99d1c5a7ee74e6bd70abcace486ac5bd7220e497"
+    },
+    {
+      "gap_id": "L-goldbach-hpz80s-gap",
+      "module": "Conjectures.Goldbach.Hpz80sGap",
+      "file": "lean/Conjectures/Goldbach/Hpz80sGap.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 534,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "2a46aa0aa",
+      "upstream_commit_full": "2a46aa0aa037f3d3e8bcfe696fcf5aa53261a32e"
+    },
+    {
+      "gap_id": "L-goldbach-hpz80a-paired",
+      "module": "Conjectures.Goldbach.Hpz80aPaired",
+      "file": "lean/Conjectures/Goldbach/Hpz80aPaired.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 236,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "f4270db2e",
+      "upstream_commit_full": "f4270db2e6a515e5037f059e8c43f074532b7759"
+    },
+    {
+      "gap_id": "L-goldbach-hpz80a-grid",
+      "module": "Conjectures.Goldbach.Hpz80aGrid",
+      "file": "lean/Conjectures/Goldbach/Hpz80aGrid.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 215,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "62d12b440",
+      "upstream_commit_full": "62d12b440036189dda15e1b87fcaf5a1f4959848"
+    },
+    {
+      "gap_id": "L-goldbach-hpz81a-jump",
+      "module": "Conjectures.Goldbach.Hpz81aJump",
+      "file": "lean/Conjectures/Goldbach/Hpz81aJump.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 482,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "ec917bc85",
+      "upstream_commit_full": "ec917bc850ae3dd9ac8add53b5832427e539ffb6"
+    },
+    {
+      "gap_id": "L-goldbach-hpz81a-slack",
+      "module": "Conjectures.Goldbach.Hpz81aSlack",
+      "file": "lean/Conjectures/Goldbach/Hpz81aSlack.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 287,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "06067ab87",
+      "upstream_commit_full": "06067ab87ccec7253b30a0aeae86622d2d06a3b3"
+    },
+    {
+      "gap_id": "L-goldbach-hpz81a-blocks",
+      "module": "Conjectures.Goldbach.Hpz81aBlocks",
+      "file": "lean/Conjectures/Goldbach/Hpz81aBlocks.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 322,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "735b2c881",
+      "upstream_commit_full": "735b2c8817b596251435494b3588005019a8b3f7"
+    },
+    {
+      "gap_id": "L-goldbach-hpz77s-split",
+      "module": "Conjectures.Goldbach.Hpz77sSplit",
+      "file": "lean/Conjectures/Goldbach/Hpz77sSplit.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 312,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "8dbd1fb32",
+      "upstream_commit_full": "8dbd1fb32c559c51bccf83bfcb23d88dbaee6d7d"
+    },
+    {
+      "gap_id": "L-goldbach-hpz77s-cut",
+      "module": "Conjectures.Goldbach.Hpz77sCut",
+      "file": "lean/Conjectures/Goldbach/Hpz77sCut.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 482,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "53bbc401b",
+      "upstream_commit_full": "53bbc401bdbb8b59354b88c7b7e987e15c737dca"
+    },
+    {
+      "gap_id": "L-goldbach-hpz75m-history",
+      "module": "Conjectures.Goldbach.Hpz75mHistory",
+      "file": "lean/Conjectures/Goldbach/Hpz75mHistory.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 171,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "d138eaa60",
+      "upstream_commit_full": "d138eaa609be6c7d8de7556c61777b9f3ce47d80"
+    },
+    {
+      "gap_id": "L-goldbach-hpz75a-split",
+      "module": "Conjectures.Goldbach.Hpz75aSplit",
+      "file": "lean/Conjectures/Goldbach/Hpz75aSplit.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 122,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "8555db995",
+      "upstream_commit_full": "8555db995d1fb4f447fb2507301b007fc4d2927b"
+    },
+    {
+      "gap_id": "L-goldbach-hpz49s-ratio",
+      "module": "Conjectures.Goldbach.Hpz49sRatio",
+      "file": "lean/Conjectures/Goldbach/Hpz49sRatio.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-19",
+      "lines": 158,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "a4da996e3",
+      "upstream_commit_full": "a4da996e3901b6db6151cd41f99e628a95800efa"
     }
   ],
   "desks_merged_upstream": {
@@ -2931,8 +3135,8 @@
       "lines": 6479
     },
     "Goldbach": {
-      "count": 67,
-      "lines": 22745
+      "count": 84,
+      "lines": 29070
     },
     "LogRank": {
       "count": 2,
