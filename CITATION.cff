@@ -9,7 +9,7 @@ authors:
     alias: qubyyang
 repository-code: "https://github.com/qubyyang/AI4Math"
 license: Apache-2.0
-date-released: "2026-12-19"
+date-released: "2026-12-23"
 keywords:
   - lean4
   - mathlib
