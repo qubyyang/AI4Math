@@ -9,11 +9,11 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "total_proofs": 503,
-  "merged_upstream_count": 383,
+  "total_proofs": 605,
+  "merged_upstream_count": 485,
   "independent_verified_count": 120,
-  "standalone_mathlib_count": 366,
-  "total_lines": 142244,
+  "standalone_mathlib_count": 420,
+  "total_lines": 154223,
   "proofs": [
     {
       "gap_id": "L-goldbach-alpoge-liu-chen-buthe-weighted-theta-discrepancy",
@@ -6215,20 +6215,1395 @@
       "standalone_mathlib": true,
       "upstream_commit": "4169dec47",
       "upstream_commit_full": "4169dec47c69a7f7c40c7f670937f4eaf990d5a6"
+    },
+    {
+      "gap_id": "L-bsd-waveb-mix-restoration-core-reduction-v2",
+      "module": "Conjectures.Bsd.WavebMixRestorationCoreReductionV2",
+      "file": "lean/Conjectures/Bsd/WavebMixRestorationCoreReductionV2.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 22,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerWaveBV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "f50581cb2",
+      "upstream_commit_full": "f50581cb23d9dad42ecdd30dfe761f68ed4dc686"
+    },
+    {
+      "gap_id": "L-goldbach-rough-central-discrepancy-trace-and-toeplitz-sharpness",
+      "module": "Conjectures.Goldbach.RoughCentralDiscrepancyTraceAndToeplitzSharpness",
+      "file": "lean/Conjectures/Goldbach/RoughCentralDiscrepancyTraceAndToeplitzSharpness.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 730,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "0ae385a04",
+      "upstream_commit_full": "0ae385a0426ca59c9ab093366a61570117d6933a"
+    },
+    {
+      "gap_id": "L-goldbach-li-liu-ramp-transfer",
+      "module": "Conjectures.Goldbach.LiLiuRampTransfer",
+      "file": "lean/Conjectures/Goldbach/LiLiuRampTransfer.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 52,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "0954aba83",
+      "upstream_commit_full": "0954aba83f262268a6df2320d1b3bbd97424a25b"
+    },
+    {
+      "gap_id": "L-goldbach-li-liu-lifted-odd-split",
+      "module": "Conjectures.Goldbach.LiLiuLiftedOddSplit",
+      "file": "lean/Conjectures/Goldbach/LiLiuLiftedOddSplit.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 146,
+      "community_imports": [
+        "Conjectures.Goldbach.LiLiuOddCharacterProjection"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "2adf136fa",
+      "upstream_commit_full": "2adf136fa0a07ca8c4eb36c1b76fdc4edfb2cb92"
+    },
+    {
+      "gap_id": "L-bsd-wavee-p347-transfer-pipeline-reduction",
+      "module": "Conjectures.Bsd.WaveeP347TransferPipelineReduction",
+      "file": "lean/Conjectures/Bsd/WaveeP347TransferPipelineReduction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 19,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureExportRadcomC06Ext6",
+        "Conjectures.Bsd.ClosureExportRadcomC06StageSig",
+        "Conjectures.Bsd.ClosureExportRadcomMegaC04C06",
+        "Conjectures.Bsd.ClosureLowerWaveEV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "4e529f80e",
+      "upstream_commit_full": "4e529f80ec7d81835fb884e119e5ba76d2e707ea"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-approx-tmul",
+      "module": "Conjectures.Bsd.ShaAvStarApproxTmul",
+      "file": "lean/Conjectures/Bsd/ShaAvStarApproxTmul.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 57,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarMixtureRankAlgebra",
+        "Conjectures.Bsd.ShaAvStarComparisonRefl",
+        "Conjectures.Bsd.ShaAvStarSmallError"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "a2aeea886",
+      "upstream_commit_full": "a2aeea8868a2aa4dbc6298d073da311021055e29"
+    },
+    {
+      "gap_id": "L-paper-problems-markel-distinct-inverting-square",
+      "module": "Conjectures.PaperProblems.MarkelDistinctInvertingSquare",
+      "file": "lean/Conjectures/PaperProblems/MarkelDistinctInvertingSquare.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 31,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "a6c76518a",
+      "upstream_commit_full": "a6c76518adb6089a21beac794424cdce95b2fed9"
+    },
+    {
+      "gap_id": "L-mols-ten-orthogonal-mate-transversal-iff",
+      "module": "Conjectures.MolsTen.OrthogonalMateTransversalIff",
+      "file": "lean/Conjectures/MolsTen/OrthogonalMateTransversalIff.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 40,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "010d14b95",
+      "upstream_commit_full": "010d14b9580d7847d1b87aef24b0a632df2690cc"
+    },
+    {
+      "gap_id": "L-bsd-wavef-c09-sky-basic-monotone",
+      "module": "Conjectures.Bsd.WavefC09SkyBasicMonotone",
+      "file": "lean/Conjectures/Bsd/WavefC09SkyBasicMonotone.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 35,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerWaveFV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "1d90061fe",
+      "upstream_commit_full": "1d90061feefa38d816d639d9deff9131a8783a3a"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-comparison-tmul",
+      "module": "Conjectures.Bsd.ShaAvStarComparisonTmul",
+      "file": "lean/Conjectures/Bsd/ShaAvStarComparisonTmul.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 51,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarApproxTmul"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "a69febdf9",
+      "upstream_commit_full": "a69febdf911f2c4d956fd61670f1a652c1d674d0"
+    },
+    {
+      "gap_id": "L-mols-ten-odd-order-complete-mapping",
+      "module": "Conjectures.MolsTen.OddOrderCompleteMapping",
+      "file": "lean/Conjectures/MolsTen/OddOrderCompleteMapping.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 13,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "0d9d84b42",
+      "upstream_commit_full": "0d9d84b4223e77ea6c73e9c9271533742cf14f03"
+    },
+    {
+      "gap_id": "L-legendre-li-liu-ramp-floor",
+      "module": "Conjectures.Legendre.LiLiuRampFloor",
+      "file": "lean/Conjectures/Legendre/LiLiuRampFloor.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 355,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "3cde11498",
+      "upstream_commit_full": "3cde1149837f25eaafb68bffc76c00a272fe63a0"
+    },
+    {
+      "gap_id": "L-goldbach-parity-zmod-involution-polarization",
+      "module": "Conjectures.Goldbach.ParityZmodInvolutionPolarization",
+      "file": "lean/Conjectures/Goldbach/ParityZmodInvolutionPolarization.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 38,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b87354914",
+      "upstream_commit_full": "b87354914e6c90ea048fd681805258b268f77a43"
+    },
+    {
+      "gap_id": "L-goldbach-parity-dyadic-window-congruence-and-primepow",
+      "module": "Conjectures.Goldbach.ParityDyadicWindowCongruenceAndPrimepow",
+      "file": "lean/Conjectures/Goldbach/ParityDyadicWindowCongruenceAndPrimepow.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 51,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b19a70be7",
+      "upstream_commit_full": "b19a70be758093fef824b547376b094e1c6b2c6d"
+    },
+    {
+      "gap_id": "L-bsd-wavee-p347-transfer-stepdata-normalization",
+      "module": "Conjectures.Bsd.WaveeP347TransferStepdataNormalization",
+      "file": "lean/Conjectures/Bsd/WaveeP347TransferStepdataNormalization.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 26,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureExportRadcomC06Ext6",
+        "Conjectures.Bsd.ClosureExportRadcomC06StageSig",
+        "Conjectures.Bsd.ClosureExportRadcomMegaC04C06",
+        "Conjectures.Bsd.ClosureLowerWaveEV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "b6d328b22",
+      "upstream_commit_full": "b6d328b22e6df6d9fa058c11e03224df05dc27ff"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-mixture-entry",
+      "module": "Conjectures.Bsd.ShaAvStarMixtureEntry",
+      "file": "lean/Conjectures/Bsd/ShaAvStarMixtureEntry.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 61,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "e4cadd719",
+      "upstream_commit_full": "e4cadd7191eab94287b4cdea04c9692221c98cbb"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-val-comap-tpow",
+      "module": "Conjectures.Bsd.ShaAvStarValComapTpow",
+      "file": "lean/Conjectures/Bsd/ShaAvStarValComapTpow.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 77,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarPureVal",
+        "Conjectures.Bsd.ShaAvStarValDirect"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "bb49c7207",
+      "upstream_commit_full": "bb49c720796b675010a9599df151e7f80482836e"
+    },
+    {
+      "gap_id": "L-mols-ten-odd-order-group-orthogonal-mate",
+      "module": "Conjectures.MolsTen.OddOrderGroupOrthogonalMate",
+      "file": "lean/Conjectures/MolsTen/OddOrderGroupOrthogonalMate.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 19,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "425e073eb",
+      "upstream_commit_full": "425e073ebb2cf5ca5fe29795bd12e12fa61acb22"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-approx-perturb",
+      "module": "Conjectures.Bsd.ShaAvStarApproxPerturb",
+      "file": "lean/Conjectures/Bsd/ShaAvStarApproxPerturb.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 46,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarMixtureEntry",
+        "Conjectures.Bsd.ShaAvStarErrorSum",
+        "Conjectures.Bsd.ShaAvStarSmallError"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "ef1946bf5",
+      "upstream_commit_full": "ef1946bf52800947b1153ff4398d8f332356aa97"
+    },
+    {
+      "gap_id": "L-paper-problems-markel-distinct-two-dvd-exponent",
+      "module": "Conjectures.PaperProblems.MarkelDistinctTwoDvdExponent",
+      "file": "lean/Conjectures/PaperProblems/MarkelDistinctTwoDvdExponent.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 33,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "08c5eb57e",
+      "upstream_commit_full": "08c5eb57ede891f9c4f974c98a3c4711570c4673"
+    },
+    {
+      "gap_id": "L-paper-problems-markel-distinct-class-count-ge-three",
+      "module": "Conjectures.PaperProblems.MarkelDistinctClassCountGeThree",
+      "file": "lean/Conjectures/PaperProblems/MarkelDistinctClassCountGeThree.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 31,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "924ebe387",
+      "upstream_commit_full": "924ebe3874a3bf960ea774ae69418fef140d9657"
+    },
+    {
+      "gap_id": "L-paper-problems-markel-distinct-order-ge-six",
+      "module": "Conjectures.PaperProblems.MarkelDistinctOrderGeSix",
+      "file": "lean/Conjectures/PaperProblems/MarkelDistinctOrderGeSix.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 38,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "31a8f9693",
+      "upstream_commit_full": "31a8f9693e3a425cec585b1bb7947ccc58dc7746"
+    },
+    {
+      "gap_id": "L-mols-ten-latin-symbol-exists-unique",
+      "module": "Conjectures.MolsTen.LatinSymbolExistsUnique",
+      "file": "lean/Conjectures/MolsTen/LatinSymbolExistsUnique.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 13,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "be765fd66",
+      "upstream_commit_full": "be765fd664d65ae5c147f517186dd285f12de107"
+    },
+    {
+      "gap_id": "L-collatz-basin-affine-step",
+      "module": "Conjectures.Collatz.BasinAffineStep",
+      "file": "lean/Conjectures/Collatz/BasinAffineStep.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 34,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "9388c6fb6",
+      "upstream_commit_full": "9388c6fb6147b139f1ebf25a30d28f4afb62c619"
+    },
+    {
+      "gap_id": "L-collatz-escape-entropy-root",
+      "module": "Conjectures.Collatz.EscapeEntropyRoot",
+      "file": "lean/Conjectures/Collatz/EscapeEntropyRoot.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-25",
+      "lines": 40,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "eab9dacef",
+      "upstream_commit_full": "eab9dacef9eeb67ddb491e796bccd08d2fc4e48a"
+    },
+    {
+      "gap_id": "L-bsd-closure-vmark-seed-reduction",
+      "module": "Conjectures.Bsd.ClosureVmarkSeedReduction",
+      "file": "lean/Conjectures/Bsd/ClosureVmarkSeedReduction.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 134,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerSweetSpotV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "bb5196e59",
+      "upstream_commit_full": "bb5196e5941664ffea457bf820be7e2ffc6a1bf2"
+    },
+    {
+      "gap_id": "L-bsd-wavef-c09-sky-vol-calculus",
+      "module": "Conjectures.Bsd.WavefC09SkyVolCalculus",
+      "file": "lean/Conjectures/Bsd/WavefC09SkyVolCalculus.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 19,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerWaveFV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "5138640dd",
+      "upstream_commit_full": "5138640dd947bdb7d115b9100a154eb450e12723"
+    },
+    {
+      "gap_id": "L-bsd-wavee-p347-transfer-step-telescoping",
+      "module": "Conjectures.Bsd.WaveeP347TransferStepTelescoping",
+      "file": "lean/Conjectures/Bsd/WaveeP347TransferStepTelescoping.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 26,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureExportRadcomC06Ext6",
+        "Conjectures.Bsd.ClosureExportRadcomC06StageSig",
+        "Conjectures.Bsd.ClosureExportRadcomMegaC04C06",
+        "Conjectures.Bsd.ClosureLowerWaveEV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "d7ab5e853",
+      "upstream_commit_full": "d7ab5e85387d27cb57544f82a5fc47725e741e57"
+    },
+    {
+      "gap_id": "L-bsd-waveb-mix-reaches-empty-detection",
+      "module": "Conjectures.Bsd.WavebMixReachesEmptyDetection",
+      "file": "lean/Conjectures/Bsd/WavebMixReachesEmptyDetection.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 31,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerWaveBV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "403acf72b",
+      "upstream_commit_full": "403acf72ba65720e8a126d6f1afd11664e0ccd09"
+    },
+    {
+      "gap_id": "L-mols-ten-odd-order-group-complete-mapping-explicit",
+      "module": "Conjectures.MolsTen.OddOrderGroupCompleteMappingExplicit",
+      "file": "lean/Conjectures/MolsTen/OddOrderGroupCompleteMappingExplicit.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 14,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b871126dd",
+      "upstream_commit_full": "b871126dd1faf9816d434acd41cbc33d99f19438"
+    },
+    {
+      "gap_id": "L-bsd-lower-p277-c07-operation-theory-v2",
+      "module": "Conjectures.Bsd.LowerP277C07OperationTheoryV2",
+      "file": "lean/Conjectures/Bsd/LowerP277C07OperationTheoryV2.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 19,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerAccelV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "4fbe5524b",
+      "upstream_commit_full": "4fbe5524bf9d56146ce8a6ae5361427ffda70289"
+    },
+    {
+      "gap_id": "L-bsd-lower-p317-book-compact-theory-v2",
+      "module": "Conjectures.Bsd.LowerP317BookCompactTheoryV2",
+      "file": "lean/Conjectures/Bsd/LowerP317BookCompactTheoryV2.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 20,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerAccelV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "cdc6e2249",
+      "upstream_commit_full": "cdc6e2249d105d54e4b8ec689c89096e58c0d4dc"
+    },
+    {
+      "gap_id": "L-bsd-upper-air-subs-p373-velo-tilt-push",
+      "module": "Conjectures.Bsd.UpperAirSubsP373VeloTiltPush",
+      "file": "lean/Conjectures/Bsd/UpperAirSubsP373VeloTiltPush.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 661,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureUpperAirSubsV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "412213b6c",
+      "upstream_commit_full": "412213b6c350dd08fa223801fda735a549d706c2"
+    },
+    {
+      "gap_id": "L-mols-ten-half-subsquares-intersection-bound",
+      "module": "Conjectures.MolsTen.HalfSubsquaresIntersectionBound",
+      "file": "lean/Conjectures/MolsTen/HalfSubsquaresIntersectionBound.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 30,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "d86647191",
+      "upstream_commit_full": "d86647191152ad331a99bdfc2f0cc5b1cb87352e"
+    },
+    {
+      "gap_id": "L-mols-ten-latin-partial-transversal-half",
+      "module": "Conjectures.MolsTen.LatinPartialTransversalHalf",
+      "file": "lean/Conjectures/MolsTen/LatinPartialTransversalHalf.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 56,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "c92846ddb",
+      "upstream_commit_full": "c92846ddbb38fb31781d9b661499b7cdf41d6b09"
+    },
+    {
+      "gap_id": "L-bsd-closure-hw-step-aggregation-cauchy",
+      "module": "Conjectures.Bsd.ClosureHwStepAggregationCauchy",
+      "file": "lean/Conjectures/Bsd/ClosureHwStepAggregationCauchy.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 119,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureHwLegalSpanKernelSupport"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "0045d9be7",
+      "upstream_commit_full": "0045d9be7e601825d68c15f13bd9fd9050e6ccb5"
+    },
+    {
+      "gap_id": "L-bsd-upper-air-subs-p373-echo-sampling-fmeasure",
+      "module": "Conjectures.Bsd.UpperAirSubsP373EchoSamplingFmeasure",
+      "file": "lean/Conjectures/Bsd/UpperAirSubsP373EchoSamplingFmeasure.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 400,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureUpperAirSubsV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "57e105742",
+      "upstream_commit_full": "57e105742b8ad8999a62e3d7bae073a4d3cc3b67"
+    },
+    {
+      "gap_id": "L-goldbach-rough-szpiro-padic-and-mersenne-unitary",
+      "module": "Conjectures.Goldbach.RoughSzpiroPadicAndMersenneUnitary",
+      "file": "lean/Conjectures/Goldbach/RoughSzpiroPadicAndMersenneUnitary.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 308,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "4b80b666b",
+      "upstream_commit_full": "4b80b666b7221f73f69b3c9f26021ae5a5be9687"
+    },
+    {
+      "gap_id": "L-paper-problems-markel-distinct-exists-proper-nontrivial-subgroup",
+      "module": "Conjectures.PaperProblems.MarkelDistinctExistsProperNontrivialSubgroup",
+      "file": "lean/Conjectures/PaperProblems/MarkelDistinctExistsProperNontrivialSubgroup.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 40,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "d9b7f38c7",
+      "upstream_commit_full": "d9b7f38c768682f405c1a10fd9e8bdc7241acf94"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-comparison-trans",
+      "module": "Conjectures.Bsd.ShaAvStarComparisonTrans",
+      "file": "lean/Conjectures/Bsd/ShaAvStarComparisonTrans.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 219,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarMixtureEntry",
+        "Conjectures.Bsd.ShaAvStarErrorSum",
+        "Conjectures.Bsd.ShaAvStarSmallError",
+        "Conjectures.Bsd.ShaAvStarParamMono"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "b1800d88a",
+      "upstream_commit_full": "b1800d88aa9205c0868c5286890ade148ac4d86f"
+    },
+    {
+      "gap_id": "L-paper-problems-markel-distinct-exists-odd-prime-dvd",
+      "module": "Conjectures.PaperProblems.MarkelDistinctExistsOddPrimeDvd",
+      "file": "lean/Conjectures/PaperProblems/MarkelDistinctExistsOddPrimeDvd.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 24,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "6c0966826",
+      "upstream_commit_full": "6c096682677054b6f723881ee1d58259fb9213e7"
+    },
+    {
+      "gap_id": "L-bsd-wavee-p347-transfer-step-interval",
+      "module": "Conjectures.Bsd.WaveeP347TransferStepInterval",
+      "file": "lean/Conjectures/Bsd/WaveeP347TransferStepInterval.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 29,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureExportRadcomC06Ext6",
+        "Conjectures.Bsd.ClosureExportRadcomC06StageSig",
+        "Conjectures.Bsd.ClosureExportRadcomMegaC04C06",
+        "Conjectures.Bsd.ClosureLowerWaveEV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "7db35bc84",
+      "upstream_commit_full": "7db35bc84584e57c3101eb79d55b3ab8e815b382"
+    },
+    {
+      "gap_id": "L-collatz-arc-assembly",
+      "module": "Conjectures.Collatz.ArcAssembly",
+      "file": "lean/Conjectures/Collatz/ArcAssembly.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 105,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "438f348b0",
+      "upstream_commit_full": "438f348b0ffff3a4bd76ddbabc9ba762c02c69e4"
+    },
+    {
+      "gap_id": "L-paper-problems-markel-distinct-commutator-ne-bot",
+      "module": "Conjectures.PaperProblems.MarkelDistinctCommutatorNeBot",
+      "file": "lean/Conjectures/PaperProblems/MarkelDistinctCommutatorNeBot.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 20,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "1a85a1aad",
+      "upstream_commit_full": "1a85a1aad6ee4108a28f55336a25e0f417362391"
+    },
+    {
+      "gap_id": "L-bsd-lower-c15-stage-at-glue-v2",
+      "module": "Conjectures.Bsd.LowerC15StageAtGlueV2",
+      "file": "lean/Conjectures/Bsd/LowerC15StageAtGlueV2.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 47,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerHorizEndFixV1",
+        "Conjectures.Bsd.ClosureMegaC15Stage"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "af2ec2bdb",
+      "upstream_commit_full": "af2ec2bdb98313a125b4853647b698c2c66e2517"
+    },
+    {
+      "gap_id": "L-collatz-arc-square-frequency",
+      "module": "Conjectures.Collatz.ArcSquareFrequency",
+      "file": "lean/Conjectures/Collatz/ArcSquareFrequency.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 114,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "0da34c6b3",
+      "upstream_commit_full": "0da34c6b3aebc6d7756aef992d877b48bcfff38a"
+    },
+    {
+      "gap_id": "L-mols-ten-latin-rectangle-hall-condition",
+      "module": "Conjectures.MolsTen.LatinRectangleHallCondition",
+      "file": "lean/Conjectures/MolsTen/LatinRectangleHallCondition.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 40,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "a13e4ad5a",
+      "upstream_commit_full": "a13e4ad5a0c356ad9dc4487aab54bbe42c8b19a9"
+    },
+    {
+      "gap_id": "L-bsd-lower-waveb-mix-support-align-v2",
+      "module": "Conjectures.Bsd.LowerWavebMixSupportAlignV2",
+      "file": "lean/Conjectures/Bsd/LowerWavebMixSupportAlignV2.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 93,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerWavebMixLeavesV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "d7beb04f4",
+      "upstream_commit_full": "d7beb04f4ec3544e1eb715fac0ee7a31328e011d"
+    },
+    {
+      "gap_id": "L-bsd-lower-waveb-mix-compare-beam-v2",
+      "module": "Conjectures.Bsd.LowerWavebMixCompareBeamV2",
+      "file": "lean/Conjectures/Bsd/LowerWavebMixCompareBeamV2.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 124,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerWavebMixLeavesV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "0248ebb32",
+      "upstream_commit_full": "0248ebb3228a7cbbe7c8a13c4363c024b986e28d"
+    },
+    {
+      "gap_id": "L-bsd-lower-final-short-curve-adapter",
+      "module": "Conjectures.Bsd.LowerFinalShortCurveAdapter",
+      "file": "lean/Conjectures/Bsd/LowerFinalShortCurveAdapter.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 15,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerFinalInputsV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "d6d7c9df9",
+      "upstream_commit_full": "d6d7c9df9f2aca5db890e9d198cbdccd2f12bfd9"
+    },
+    {
+      "gap_id": "L-bsd-upper-echo-twins-equiv",
+      "module": "Conjectures.Bsd.UpperEchoTwinsEquiv",
+      "file": "lean/Conjectures/Bsd/UpperEchoTwinsEquiv.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 39,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureUpperPorEchoV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "6911e9bca",
+      "upstream_commit_full": "6911e9bca3a6ef93a0c50c42bb276eadab66dc79"
+    },
+    {
+      "gap_id": "L-bsd-upper-asm-core-airport-v1",
+      "module": "Conjectures.Bsd.UpperAsmCoreAirportV1",
+      "file": "lean/Conjectures/Bsd/UpperAsmCoreAirportV1.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 9,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureUpperAssemblyCoreV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "bd7ef222b",
+      "upstream_commit_full": "bd7ef222b97698ea83bb32831a336fc8257012a2"
+    },
+    {
+      "gap_id": "L-bsd-closure-hw-band-split-reward-gap",
+      "module": "Conjectures.Bsd.ClosureHwBandSplitRewardGap",
+      "file": "lean/Conjectures/Bsd/ClosureHwBandSplitRewardGap.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 428,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureHwGaussianRewardBlemishBound",
+        "Conjectures.Bsd.ClosureHwLegalSpanKernelSupport",
+        "Conjectures.Bsd.ClosureHwStepAggregationCauchy"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "361fad5ab",
+      "upstream_commit_full": "361fad5abe4662ecda7ed36b6cc779e261ed4886"
+    },
+    {
+      "gap_id": "L-bsd-upper-echo-lax-order",
+      "module": "Conjectures.Bsd.UpperEchoLaxOrder",
+      "file": "lean/Conjectures/Bsd/UpperEchoLaxOrder.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 56,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureUpperPorEchoV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "02fcc90f0",
+      "upstream_commit_full": "02fcc90f0622be67b086accdd57105887da64896"
+    },
+    {
+      "gap_id": "L-bsd-upper-por-brake-fuel",
+      "module": "Conjectures.Bsd.UpperPorBrakeFuel",
+      "file": "lean/Conjectures/Bsd/UpperPorBrakeFuel.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 34,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureUpperPorEchoV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "407274c30",
+      "upstream_commit_full": "407274c309d6da7dce2f55d0e39e60a0781e6b09"
+    },
+    {
+      "gap_id": "L-bsd-lower-final-horiz-realize-contract",
+      "module": "Conjectures.Bsd.LowerFinalHorizRealizeContract",
+      "file": "lean/Conjectures/Bsd/LowerFinalHorizRealizeContract.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 17,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerFinalInputsV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "6c5542608",
+      "upstream_commit_full": "6c554260836dfb2484205fb0bc1e3dd9f6988cb8"
+    },
+    {
+      "gap_id": "L-bsd-upper-echo-flash-resonance",
+      "module": "Conjectures.Bsd.UpperEchoFlashResonance",
+      "file": "lean/Conjectures/Bsd/UpperEchoFlashResonance.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 8,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureUpperAssemblyBalletV5"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "33550e3ad",
+      "upstream_commit_full": "33550e3ad27ad93bed3e940acdee90119f401a21"
+    },
+    {
+      "gap_id": "L-bsd-upper-asm-core-fairway-v1",
+      "module": "Conjectures.Bsd.UpperAsmCoreFairwayV1",
+      "file": "lean/Conjectures/Bsd/UpperAsmCoreFairwayV1.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 8,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureUpperAssemblyCoreV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "1ff852c12",
+      "upstream_commit_full": "1ff852c12aba42be355728d3b65734d3f55ce0b6"
+    },
+    {
+      "gap_id": "L-goldbach-rough-effective-siegel-barrier-and-char-moment",
+      "module": "Conjectures.Goldbach.RoughEffectiveSiegelBarrierAndCharMoment",
+      "file": "lean/Conjectures/Goldbach/RoughEffectiveSiegelBarrierAndCharMoment.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 338,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "4f7a12345",
+      "upstream_commit_full": "4f7a123453480e5452c88081921cf2b9d41fb1dd"
+    },
+    {
+      "gap_id": "L-goldbach-rough-logarithmic-weight-linear-sieve-master-law",
+      "module": "Conjectures.Goldbach.RoughLogarithmicWeightLinearSieveMasterLaw",
+      "file": "lean/Conjectures/Goldbach/RoughLogarithmicWeightLinearSieveMasterLaw.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 277,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "477228cbe",
+      "upstream_commit_full": "477228cbe029e7c72e3884283cff4f172e342fd3"
+    },
+    {
+      "gap_id": "L-bsd-closure-hw-gear-gain-bracket-upper",
+      "module": "Conjectures.Bsd.ClosureHwGearGainBracketUpper",
+      "file": "lean/Conjectures/Bsd/ClosureHwGearGainBracketUpper.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 118,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureDotPort02.AssemblyGain",
+        "Conjectures.Bsd.ClosureHwClutchScalarKmono"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "4d897c57f",
+      "upstream_commit_full": "4d897c57f837fc9f328ffe6f4e0dd6019de7450b"
+    },
+    {
+      "gap_id": "L-lonely-runner-nine-runner-bounded-ratio-case",
+      "module": "Conjectures.LonelyRunner.NineRunnerBoundedRatioCase",
+      "file": "lean/Conjectures/LonelyRunner/NineRunnerBoundedRatioCase.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 43,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b29c3c93f",
+      "upstream_commit_full": "b29c3c93f0fbbf58a009ab6009fc4a77cedc1006"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-arena-edge-variance",
+      "module": "Conjectures.Bsd.ShaAvArenaEdgeVariance",
+      "file": "lean/Conjectures/Bsd/ShaAvArenaEdgeVariance.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 143,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ShaAvArenaEdgeSum",
+        "Conjectures.Bsd.ShaAvArenaTagShift"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "887475a1c",
+      "upstream_commit_full": "887475a1cadb0ef721c8cbaf2611443d0f2d4f83"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-euclidean-bessel",
+      "module": "Conjectures.Bsd.ShaAvStarEuclideanBessel",
+      "file": "lean/Conjectures/Bsd/ShaAvStarEuclideanBessel.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 120,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarEuclideanWire"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "76de2957e",
+      "upstream_commit_full": "76de2957e6e591a2c5a23aefae635b6785951ff4"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-euclidean-thales",
+      "module": "Conjectures.Bsd.ShaAvStarEuclideanThales",
+      "file": "lean/Conjectures/Bsd/ShaAvStarEuclideanThales.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 154,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarEuclideanWire"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "390010602",
+      "upstream_commit_full": "390010602bda6b4ea8ea6ec14ed66b11f197c1a1"
+    },
+    {
+      "gap_id": "L-bsd-wavef-c09-sky-vol-block-swap-bound",
+      "module": "Conjectures.Bsd.WavefC09SkyVolBlockSwapBound",
+      "file": "lean/Conjectures/Bsd/WavefC09SkyVolBlockSwapBound.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 24,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureLowerWaveFV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "4b6350bec",
+      "upstream_commit_full": "4b6350becee7fec29072f7401100620dd4b3d056"
+    },
+    {
+      "gap_id": "L-goldbach-red-mixed-miss-rigidity",
+      "module": "Conjectures.Goldbach.RedMixedMissRigidity",
+      "file": "lean/Conjectures/Goldbach/RedMixedMissRigidity.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 72,
+      "community_imports": [
+        "Conjectures.Goldbach.AtgQuarterMixedSaving"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "28aeaf929",
+      "upstream_commit_full": "28aeaf929a1745749cd9df9f881d225908d065ab"
+    },
+    {
+      "gap_id": "L-goldbach-red-fifth-defect-spectrum",
+      "module": "Conjectures.Goldbach.RedFifthDefectSpectrum",
+      "file": "lean/Conjectures/Goldbach/RedFifthDefectSpectrum.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 32,
+      "community_imports": [
+        "Conjectures.Goldbach.RoughFifthBridge"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "691a0f0cb",
+      "upstream_commit_full": "691a0f0cb4126cde11ab87eef4cdbe541432b6e0"
+    },
+    {
+      "gap_id": "L-collatz-syracuse-thirty-seven-class-split",
+      "module": "Conjectures.Collatz.SyracuseThirtySevenClassSplit",
+      "file": "lean/Conjectures/Collatz/SyracuseThirtySevenClassSplit.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 44,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "fc2037551",
+      "upstream_commit_full": "fc20375517173ce90f624fa3df672fff5d8f8ab1"
+    },
+    {
+      "gap_id": "L-mols-ten-whist-partner-round-count",
+      "module": "Conjectures.MolsTen.WhistPartnerRoundCount",
+      "file": "lean/Conjectures/MolsTen/WhistPartnerRoundCount.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 54,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "abe1a469a",
+      "upstream_commit_full": "abe1a469a3b42f0f3ccb2a063826b2c238ed4d7d"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-arena-edge-sign-decomposition",
+      "module": "Conjectures.Bsd.ShaAvArenaEdgeSignDecomposition",
+      "file": "lean/Conjectures/Bsd/ShaAvArenaEdgeSignDecomposition.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 41,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ShaAvArenaEdgeSum",
+        "Conjectures.Bsd.ShaAvArenaTagShift"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "b8a9cf225",
+      "upstream_commit_full": "b8a9cf225e23ca2e005eae964823ec2f2f123bdd"
+    },
+    {
+      "gap_id": "L-collatz-arc-ceiling-count",
+      "module": "Conjectures.Collatz.ArcCeilingCount",
+      "file": "lean/Conjectures/Collatz/ArcCeilingCount.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 112,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "e4676f226",
+      "upstream_commit_full": "e4676f2260cc81ec4aafec0a71c7399449e994c6"
+    },
+    {
+      "gap_id": "L-collatz-arc-lift-budget",
+      "module": "Conjectures.Collatz.ArcLiftBudget",
+      "file": "lean/Conjectures/Collatz/ArcLiftBudget.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 192,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "5cb1497cb",
+      "upstream_commit_full": "5cb1497cb3da45b02340590839e0ece04e5210d2"
+    },
+    {
+      "gap_id": "L-collatz-arc-prefix-capacity",
+      "module": "Conjectures.Collatz.ArcPrefixCapacity",
+      "file": "lean/Conjectures/Collatz/ArcPrefixCapacity.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 135,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "fa800ad3d",
+      "upstream_commit_full": "fa800ad3d207ff1c05b9374143bc87800c76242b"
+    },
+    {
+      "gap_id": "L-collatz-arc-linked-edits",
+      "module": "Conjectures.Collatz.ArcLinkedEdits",
+      "file": "lean/Conjectures/Collatz/ArcLinkedEdits.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 244,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "d137a0a3e",
+      "upstream_commit_full": "d137a0a3e5fcd098f59403fbe34dbfd1da368e7e"
+    },
+    {
+      "gap_id": "L-collatz-arc-repeated-run",
+      "module": "Conjectures.Collatz.ArcRepeatedRun",
+      "file": "lean/Conjectures/Collatz/ArcRepeatedRun.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 349,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "979e1a429",
+      "upstream_commit_full": "979e1a429aa797ad991be43c6d2c23dbf505b1dc"
+    },
+    {
+      "gap_id": "L-collatz-arc-lift-finiteness",
+      "module": "Conjectures.Collatz.ArcLiftFiniteness",
+      "file": "lean/Conjectures/Collatz/ArcLiftFiniteness.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 389,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "61496b8ab",
+      "upstream_commit_full": "61496b8ab0ecbff7551a8406d88aff84a3d90051"
+    },
+    {
+      "gap_id": "L-collatz-arc-shift-clock",
+      "module": "Conjectures.Collatz.ArcShiftClock",
+      "file": "lean/Conjectures/Collatz/ArcShiftClock.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 334,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "e811b9e4d",
+      "upstream_commit_full": "e811b9e4d553336fd9aeae799c54fa566d0df7cc"
+    },
+    {
+      "gap_id": "L-collatz-basin-cycle-quantile",
+      "module": "Conjectures.Collatz.BasinCycleQuantile",
+      "file": "lean/Conjectures/Collatz/BasinCycleQuantile.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 201,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "22ffbc2b2",
+      "upstream_commit_full": "22ffbc2b28d82c82688bdaa8fbb3ae0115326b0f"
+    },
+    {
+      "gap_id": "L-collatz-image-first-hit-phase",
+      "module": "Conjectures.Collatz.ImageFirstHitPhase",
+      "file": "lean/Conjectures/Collatz/ImageFirstHitPhase.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 99,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "99b2689c9",
+      "upstream_commit_full": "99b2689c98250562f9099c164431d8375b8dcd21"
+    },
+    {
+      "gap_id": "L-collatz-integer-displacement",
+      "module": "Conjectures.Collatz.IntegerDisplacement",
+      "file": "lean/Conjectures/Collatz/IntegerDisplacement.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 206,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "372f67965",
+      "upstream_commit_full": "372f679659a8386f5304c963e15013f7befb1513"
+    },
+    {
+      "gap_id": "L-collatz-image-long-runs",
+      "module": "Conjectures.Collatz.ImageLongRuns",
+      "file": "lean/Conjectures/Collatz/ImageLongRuns.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 179,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "192f3d051",
+      "upstream_commit_full": "192f3d05155dfcc25b764941260af0d3b4111079"
+    },
+    {
+      "gap_id": "L-collatz-bridge-arc-family",
+      "module": "Conjectures.Collatz.BridgeArcFamily",
+      "file": "lean/Conjectures/Collatz/BridgeArcFamily.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 247,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "86fc9fde8",
+      "upstream_commit_full": "86fc9fde838b557768ce66a861d90c442e44f48a"
+    },
+    {
+      "gap_id": "L-collatz-drift-locking",
+      "module": "Conjectures.Collatz.DriftLocking",
+      "file": "lean/Conjectures/Collatz/DriftLocking.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 305,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "3684a8fc4",
+      "upstream_commit_full": "3684a8fc45e9e8e27dd3a18e7043e3846484a12b"
+    },
+    {
+      "gap_id": "L-collatz-drift-grid",
+      "module": "Conjectures.Collatz.DriftGrid",
+      "file": "lean/Conjectures/Collatz/DriftGrid.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 579,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "00b1165d3",
+      "upstream_commit_full": "00b1165d342704153d58e975e7b4e284d4ffe5be"
+    },
+    {
+      "gap_id": "L-collatz-fourth-finite-label-cost",
+      "module": "Conjectures.Collatz.FourthFiniteLabelCost",
+      "file": "lean/Conjectures/Collatz/FourthFiniteLabelCost.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 319,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "1ae9ff203",
+      "upstream_commit_full": "1ae9ff203c964f3ec2843b79848659a78b39b094"
+    },
+    {
+      "gap_id": "L-collatz-drift-rounded-lap",
+      "module": "Conjectures.Collatz.DriftRoundedLap",
+      "file": "lean/Conjectures/Collatz/DriftRoundedLap.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 503,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "895e26c69",
+      "upstream_commit_full": "895e26c690128021bdaf4eaa396d4db31414f798"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-arena-edge-hadamard",
+      "module": "Conjectures.Bsd.ShaAvArenaEdgeHadamard",
+      "file": "lean/Conjectures/Bsd/ShaAvArenaEdgeHadamard.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 41,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ShaAvArenaEdgeSum",
+        "Conjectures.Bsd.ShaAvArenaTagShift"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "91c6c67ff",
+      "upstream_commit_full": "91c6c67ffecb262854b5e958c19a3b0162a6f2ef"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-arena-edge-complement",
+      "module": "Conjectures.Bsd.ShaAvArenaEdgeComplement",
+      "file": "lean/Conjectures/Bsd/ShaAvArenaEdgeComplement.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 35,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ShaAvArenaEdgeSum",
+        "Conjectures.Bsd.ShaAvArenaTagShift"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "7c604d5bc",
+      "upstream_commit_full": "7c604d5bc42de138225045fe272ac4306f4eb9ca"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-arena-edge-sign-counts",
+      "module": "Conjectures.Bsd.ShaAvArenaEdgeSignCounts",
+      "file": "lean/Conjectures/Bsd/ShaAvArenaEdgeSignCounts.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 57,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ShaAvArenaEdgeSum",
+        "Conjectures.Bsd.ShaAvArenaTagShift"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "774b665dd",
+      "upstream_commit_full": "774b665dd2061ca2542550e8c2bb70ee86148093"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-euclidean-varignon",
+      "module": "Conjectures.Bsd.ShaAvStarEuclideanVarignon",
+      "file": "lean/Conjectures/Bsd/ShaAvStarEuclideanVarignon.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 52,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarEuclideanWire"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "325f6ef59",
+      "upstream_commit_full": "325f6ef5960f4d227b1748d562d4b576c2125174"
+    },
+    {
+      "gap_id": "L-bsd-sha-av-star-euclidean-stewart-segment",
+      "module": "Conjectures.Bsd.ShaAvStarEuclideanStewartSegment",
+      "file": "lean/Conjectures/Bsd/ShaAvStarEuclideanStewartSegment.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 40,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaAvArenaV2",
+        "Conjectures.Bsd.ClosureShaAvInitialBaseV1",
+        "Conjectures.Bsd.ShaAvStarEuclideanWire"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "5702c31c0",
+      "upstream_commit_full": "5702c31c0315e54a25949316f18c044369b4b656"
+    },
+    {
+      "gap_id": "L-goldbach-rough-s0-half-energy-zero-convolution-adversary-core",
+      "module": "Conjectures.Goldbach.RoughS0HalfEnergyZeroConvolutionAdversaryCore",
+      "file": "lean/Conjectures/Goldbach/RoughS0HalfEnergyZeroConvolutionAdversaryCore.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 95,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "517894d4a",
+      "upstream_commit_full": "517894d4a59e09059ebe169d5a244e66cee03422"
+    },
+    {
+      "gap_id": "L-mols-ten-eventown-bound",
+      "module": "Conjectures.MolsTen.EventownBound",
+      "file": "lean/Conjectures/MolsTen/EventownBound.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 76,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "fc3030ba9",
+      "upstream_commit_full": "fc3030ba969014e8966881c2766066a441336331"
+    },
+    {
+      "gap_id": "L-mols-ten-chebyshev-sum-inequality",
+      "module": "Conjectures.MolsTen.ChebyshevSumInequality",
+      "file": "lean/Conjectures/MolsTen/ChebyshevSumInequality.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 9,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "509f57e18",
+      "upstream_commit_full": "509f57e1804f6514ef94c5ffb7eeb718fdac0020"
+    },
+    {
+      "gap_id": "L-bsd-closure-label-coupling-tv-api",
+      "module": "Conjectures.Bsd.ClosureLabelCouplingTvApi",
+      "file": "lean/Conjectures/Bsd/ClosureLabelCouplingTvApi.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 255,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureExportRadcomMegaC04C06",
+        "Conjectures.Bsd.ClosureExportRadcomMegaC07C08",
+        "Conjectures.Bsd.ClosureLowerSweetSpotV1"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "c7a82057d",
+      "upstream_commit_full": "c7a82057db1851795fe7d7070afa3cb33e7eb24f"
+    },
+    {
+      "gap_id": "L-bsd-sha-v2-wear-theory",
+      "module": "Conjectures.Bsd.ShaV2WearTheory",
+      "file": "lean/Conjectures/Bsd/ShaV2WearTheory.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 33,
+      "community_imports": [
+        "Conjectures.Bsd.ClosureShaInitialV2"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "5f7a35a0a",
+      "upstream_commit_full": "5f7a35a0a3cdabe928450257b7c029b8f65bd1fc"
+    },
+    {
+      "gap_id": "L-mols-ten-elbo-identity",
+      "module": "Conjectures.MolsTen.ElboIdentity",
+      "file": "lean/Conjectures/MolsTen/ElboIdentity.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 32,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b5d5db1f9",
+      "upstream_commit_full": "b5d5db1f92f675f1dc8f0fc61877ebdc542e51e5"
+    },
+    {
+      "gap_id": "L-mols-ten-price-equation",
+      "module": "Conjectures.MolsTen.PriceEquation",
+      "file": "lean/Conjectures/MolsTen/PriceEquation.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 13,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "7d7b265e8",
+      "upstream_commit_full": "7d7b265e89c84edf50056fe98af1b6af15ef31f3"
+    },
+    {
+      "gap_id": "L-mols-ten-gradient-descent-lemma",
+      "module": "Conjectures.MolsTen.GradientDescentLemma",
+      "file": "lean/Conjectures/MolsTen/GradientDescentLemma.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 12,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "0a216ca8a",
+      "upstream_commit_full": "0a216ca8a638de49d18b3ca4c8d4d865934f1ecd"
+    },
+    {
+      "gap_id": "L-mols-ten-lawvere-fixed-point-theorem",
+      "module": "Conjectures.MolsTen.LawvereFixedPointTheorem",
+      "file": "lean/Conjectures/MolsTen/LawvereFixedPointTheorem.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 6,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "50dbb31b3",
+      "upstream_commit_full": "50dbb31b36a9a3a98c2416825529187790ebb012"
+    },
+    {
+      "gap_id": "L-prime-certificates-nonresidue-cert-139104940714063",
+      "module": "Conjectures.PrimeCertificates.NonresidueCert139104940714063",
+      "file": "lean/Conjectures/PrimeCertificates/NonresidueCert139104940714063.lean",
+      "status": "merged_upstream",
+      "date": "2026-12-26",
+      "lines": 6,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "c2a4ef1c6",
+      "upstream_commit_full": "c2a4ef1c675616fa67c3da5b33ddd46060bc7394"
     }
   ],
   "desks_merged_upstream": {
     "Bsd": {
-      "count": 102,
-      "lines": 19536
+      "count": 147,
+      "lines": 23598
     },
     "CenterManuscripts": {
       "count": 16,
       "lines": 1434
     },
     "Collatz": {
-      "count": 1,
-      "lines": 15
+      "count": 22,
+      "lines": 4745
     },
     "Erdos": {
       "count": 44,
@@ -6239,28 +7614,36 @@
       "lines": 6479
     },
     "Goldbach": {
-      "count": 159,
-      "lines": 42992
+      "count": 170,
+      "lines": 45131
+    },
+    "Legendre": {
+      "count": 1,
+      "lines": 355
     },
     "LogRank": {
       "count": 2,
       "lines": 1473
     },
     "LonelyRunner": {
-      "count": 7,
-      "lines": 18573
+      "count": 8,
+      "lines": 18616
     },
     "MolsTen": {
-      "count": 30,
-      "lines": 11755
+      "count": 45,
+      "lines": 12182
     },
     "PaperProblems": {
-      "count": 7,
-      "lines": 126
+      "count": 14,
+      "lines": 343
     },
     "PerfectFactorsSixtyFour": {
       "count": 1,
       "lines": 129
+    },
+    "PrimeCertificates": {
+      "count": 1,
+      "lines": 6
     },
     "TwinPrimes": {
       "count": 1,
