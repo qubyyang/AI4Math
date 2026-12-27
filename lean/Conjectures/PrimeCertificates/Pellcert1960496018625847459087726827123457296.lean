@@ -1,0 +1,4 @@
+import Mathlib.Tactic.NormNum
+
+theorem Conjectures.PrimeCertificates.Pellcert1960496018625847459087726827123457296 : (∃ x y : ℕ, x ^ 2 = 1960496018625847459087726827123457296 * y ^ 2 + 1 ∧ 1000000000000000000000000 < x) := by
+  refine ⟨3140552533747080848450600105, 2242968013, ?_, ?_⟩ <;> norm_num
