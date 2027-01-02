@@ -6,16 +6,16 @@
 
 <p align="center">
   <img alt="Lean 4.36.0" src="https://img.shields.io/badge/Lean-4.36.0-blue.svg" />
-  <img alt="Proofs" src="https://img.shields.io/badge/已验证证明-1203%20条%20(193,595%20行)-brightgreen.svg" />
-  <img alt="Upstream" src="https://img.shields.io/badge/上游合入-1083%20条-informational.svg" />
+  <img alt="Proofs" src="https://img.shields.io/badge/已验证证明-1212%20条%20(194,727%20行)-brightgreen.svg" />
+  <img alt="Upstream" src="https://img.shields.io/badge/上游合入-1092%20条-informational.svg" />
   <img alt="Axioms" src="https://img.shields.io/badge/公理审计-仅标准公理%20(0%20sorry)-success.svg" />
   <img alt="License" src="https://img.shields.io/badge/License-Apache--2.0-orange.svg" />
 </p>
 
-**AI4Math** 收录了 **1203 条在 Lean 4.36.0 下严格机器验证通过的定理与引理**（总计 **193,595 行**，零 `sorry`，公理审计严格限定为 Lean 标准公理 `[propext, Classical.choice, Quot.sound]`），覆盖**解析与代数数论、极值组合、图论、拉丁方、通信复杂度与丢番图逼近**等研究专题，由 **Yihao Yang**（`qubyyang`）基于人工引导的多智能体形式化证明流水线（**Antigravity 调度枢纽** + **Codex CLI 工人池**）协同构建。
+**AI4Math** 收录了 **1212 条在 Lean 4.36.0 下严格机器验证通过的定理与引理**（总计 **194,727 行**，零 `sorry`，公理审计严格限定为 Lean 标准公理 `[propext, Classical.choice, Quot.sound]`），覆盖**解析与代数数论、极值组合、图论、拉丁方、通信复杂度与丢番图逼近**等研究专题，由 **Yihao Yang**（`qubyyang`）基于人工引导的多智能体形式化证明流水线（**Antigravity 调度枢纽** + **Codex CLI 工人池**）协同构建。
 
-- **1083 条已并入上游主干** `origin/main`（GitHub 作者 `qubyyang`，合计 `181,888` 行，全程 **0 违例**，覆盖 **31 个研究盘面**）：
-  - **哥德巴赫计划（`Conjectures.Goldbach.*`）**：**268** 篇（`47,383` 行）
+- **1092 条已并入上游主干** `origin/main`（GitHub 作者 `qubyyang`，合计 `183,020` 行，全程 **0 违例**，覆盖 **32 个研究盘面**）：
+  - **哥德巴赫计划（`Conjectures.Goldbach.*`）**：**272** 篇（`47,890` 行）
   - **Erdős 专题（`Conjectures.Erdos.*`）**：**44** 篇（`21,216` 行）
   - **10 阶正交拉丁方 MOLS(10)（`Conjectures.MolsTen.*`）**：**104** 篇（`13,884` 行）
   - **孤独跑者猜想（`Conjectures.LonelyRunner.*`）**：**8** 篇（`18,616` 行）
@@ -42,18 +42,19 @@
   - **哥德巴赫的另一猜想（`Conjectures.GoldbachOther.*`）**：**1** 篇（`11` 行）
   - **Kourovka 群论问题集（`Conjectures.Kourovka.*`）**：**4** 篇（`78` 行）
   - **EDGE-Public 项目群（`Conjectures.EdgePublic.*`）**：**24** 篇（`5,653` 行）
-  - **函数域整体朗兰兹互反律与函子性（`Conjectures.LanglandsBridges.*`）**：**169** 篇（`15,616` 行）
+  - **函数域整体朗兰兹互反律与函子性（`Conjectures.LanglandsBridges.*`）**：**170** 篇（`15,756` 行）
   - **刘济豪 liuxiv 论文形式化（`Conjectures.Liuxiv.*`）**：**4** 篇（`485` 行）
   - **Caccetta–Häggkvist 猜想（`Conjectures.CaccettaHaggkvist.*`）**：**2** 篇（`145` 行）
   - **正方形有理距离点问题（`Conjectures.RationalDistanceSquare.*`）**：**29** 篇（`1,987` 行）
+  - **Elliott–Halberstam 矩方法前沿（`Conjectures.EhMomentFrontier.*`）**：**4** 篇（`485` 行）
 - **120 条独立完证并通过严格核验**（Lean 4.36.0 `-DwarningAsError=true` 零报错零警告、标准公理审计通过、全程 **0 违例**，合计 `11,707` 行）。
-- **964 条独立 Mathlib 模块**（`社区依赖 = 0`）+ **239 条引用社区前置模块**。
+- **972 条独立 Mathlib 模块**（`社区依赖 = 0`）+ **240 条引用社区前置模块**。
 
 ---
 
 ## 覆盖的研究盘面与数学专题
 
-1. **哥德巴赫计划 — 解析数论、筛法与代数数论（上游合入 268 篇 + 独立完证 120 篇）**
+1. **哥德巴赫计划 — 解析数论、筛法与代数数论（上游合入 272 篇 + 独立完证 120 篇）**
    - **固定偶数筛法与解析估计**：多区间上筛（`FixedEvenGoldbachMultipleIntervalUpperSieve`，2,011 行）、算术级数绝对 Ramanujan 尾部（`FixedEvenProgressionAbsoluteRamanujanTail`，1,122 行）、双根筛中心区间误差、逆相位可分离代价、右半平面分离采样唯一性与小三次单纯形迹界。
    - **Alpoge–Wang、Mellin 围道与 RH 显式公式**：RH 条件加权 Chebyshev $\theta$-偏差界（941 行）、Laplace 主弧逼近、Mellin 内外积分界、对数导数锚点预算与集中零点核导数。
    - **筛法、陈氏定理与代数数论**：Pascadi $5/8$ 陈氏 $1+2$ 常数提升（1,723 行）、Selberg–Hooley 除数逐点界（1,927 行）、二进 $2^k$ 能量、Linnik 衰减以及 28 篇纯 Mathlib 整数环/分圆域单位和证明。
@@ -117,7 +118,7 @@
    - 面向有限群共轭类数对数下界的基础引理，涵盖直积群、阿贝尔群及元素阶与共轭类大小乘积整除群阶（`UniformLogClassBound*`）。
 27. **EDGE-Public 项目群（上游合入 24 篇，5,653 行）**
    - 围绕 EDGE-Public 公开预印稿的 Harish-Chandra 调和分析与李理论下降引理（幂零 Fourier 稳定化、紧致方向、环域界、短轨道与赋值根下降）以及有限置换暴露界（`Hc*`、`Toth*`）。
-28. **函数域整体朗兰兹互反律与函子性（上游合入 169 篇，15,616 行）**
+28. **函数域整体朗兰兹互反律与函子性（上游合入 170 篇，15,756 行）**
    - 面向刘济豪《函数域上的整体朗兰兹互反律与函子性》的形式化引理，涵盖子式特化、特征 2 平方判定、Frobenius 连通分量、例外接触旗、E₇/E₈ 超平面提升与 Hecke 投影滤层（`CommonMinorSpecialization`、`SquareDetectionInSixthPowerFrames`、`AllFurtherContactFlagsHeckeProjectionFiltration` 等）。
 29. **刘济豪 liuxiv 论文形式化（上游合入 4 篇，485 行）**
    - 证明特征 p 下可交换 Jordan 分解的对角部分可由 Frobenius 幂次唯一线性表出（`Oai158RestrictedJordan`）。
@@ -125,6 +126,8 @@
    - 两条有向图引理分别由最短回程路径导出简单有向圈的长度界，并给出集合外顶点与该集合相接的二分结论（`ForcedReturnDichotomy`、`DeletionContactDichotomy`）。
 31. **正方形有理距离点问题（上游合入 29 篇，1,987 行）**
    - 围绕到单位正方形四个顶点的有理距离，给出本原整数形式和同余条件，并排除竖直中线上的点（`PrimitiveModel`、`NormalizeResidues`、`Midline`）。
+32. **Elliott–Halberstam 矩方法前沿（上游合入 4 篇，485 行）**
+   - 相关引理给出对数 Möbius 权的调和余项恒等式，按导子分解字符正交和，并证明反演核严格凸。大筛组装引理由局部化 Plancherel 与窄窗射影比较推出无对数损失的上界（`YounglogfreeMainAssembly`）。
 
 ---
 
@@ -136,11 +139,11 @@
 
 ---
 
-## 1203 条已验证证明清单（总计 193,595 行）
+## 1212 条已验证证明清单（总计 194,727 行）
 
-全部 1203 条证明的完整机器可读清单（含 gap ID、代码行数、辅助模块、社区依赖与上游 commit SHA）见 [`manifest.json`](manifest.json)。
+全部 1212 条证明的完整机器可读清单（含 gap ID、代码行数、辅助模块、社区依赖与上游 commit SHA）见 [`manifest.json`](manifest.json)。
 
-### A. 已并入上游主干 `origin/main`（`qubyyang`，1083 篇，181,888 行）
+### A. 已并入上游主干 `origin/main`（`qubyyang`，1092 篇，183,020 行）
 
 | # | 专题盘面 | Lean 模块 | 行数 | 社区依赖 | 上游 Commit |
 |---:|---|---|---:|---:|---|
@@ -372,861 +375,870 @@
 | 226 | 函数域整体朗兰兹互反律与函子性 | [`AllFurtherContactFlagsHeckeProjectionFiltration`](lean/Conjectures/LanglandsBridges/AllFurtherContactFlagsHeckeProjectionFiltration.lean) | 189 | 0 | `06e8435ee` |
 | 227 | 哥德巴赫 | [`ExploreRamanujanSingularSeriesL2SecondMoment`](lean/Conjectures/Goldbach/ExploreRamanujanSingularSeriesL2SecondMoment.lean) | 188 | 0 | `ac9ab1830` |
 | 228 | 函数域整体朗兰兹互反律与函子性 | [`CompactTestsUniversalModule`](lean/Conjectures/LanglandsBridges/CompactTestsUniversalModule.lean) | 187 | 0 | `3f0356a89` |
-| 229 | MOLS(10) | [`S4CyclicTwoBlockerExclusion`](lean/Conjectures/MolsTen/S4CyclicTwoBlockerExclusion.lean) | 186 | 0 | `824ed810d` |
-| 230 | MOLS(10) | [`S4SingletonDeficitBound`](lean/Conjectures/MolsTen/S4SingletonDeficitBound.lean) | 185 | 0 | `b39a85c40` |
-| 231 | 哥德巴赫 | [`Cond2CollisionSecond`](lean/Conjectures/Goldbach/Cond2CollisionSecond.lean) | 185 | 0 | `13d3776c4` |
-| 232 | 样本压缩猜想 | [`FiniteCoverMenu`](lean/Conjectures/SampleCompression/FiniteCoverMenu.lean) | 185 | 0 | `f9be17a9d` |
-| 233 | 哥德巴赫 | [`ZpMomentInversion`](lean/Conjectures/Goldbach/ZpMomentInversion.lean) | 183 | 0 | `51d03b687` |
-| 234 | BSD 猜想 | [`ClosureHwGGaussianUpgrade`](lean/Conjectures/Bsd/ClosureHwGGaussianUpgrade.lean) | 183 | 1 | `d0e4b5a65` |
-| 235 | BSD 猜想 | [`UpperSsBalletPerfV4`](lean/Conjectures/Bsd/UpperSsBalletPerfV4.lean) | 183 | 1 | `ab0bb6301` |
-| 236 | 函数域整体朗兰兹互反律与函子性 | [`SliceSocleGrowthRate`](lean/Conjectures/LanglandsBridges/SliceSocleGrowthRate.lean) | 180 | 0 | `c786b2fb8` |
-| 237 | 哥德巴赫 | [`Red2RoughMobiusLeastFactorStrict`](lean/Conjectures/Goldbach/Red2RoughMobiusLeastFactorStrict.lean) | 179 | 0 | `6ccaccbf7` |
-| 238 | 3n+1（考拉兹）猜想 | [`ImageLongRuns`](lean/Conjectures/Collatz/ImageLongRuns.lean) | 179 | 0 | `192f3d051` |
-| 239 | EDGE-Public 项目群 | [`HcInseparableSliceAndInvariantPullback`](lean/Conjectures/EdgePublic/HcInseparableSliceAndInvariantPullback.lean) | 179 | 0 | `1f174005d` |
-| 240 | Erdős 问题 | [`Hgt2CrossUnionPolynomial`](lean/Conjectures/Erdos/Hgt2CrossUnionPolynomial.lean) | 178 | 0 | `75235f4fd` |
-| 241 | 哥德巴赫 | [`AtgRampStability`](lean/Conjectures/Goldbach/AtgRampStability.lean) | 178 | 0 | `c37033b08` |
-| 242 | 函数域整体朗兰兹互反律与函子性 | [`WildTrialityImmersionObstruction`](lean/Conjectures/LanglandsBridges/WildTrialityImmersionObstruction.lean) | 177 | 0 | `c33b20eea` |
-| 243 | BSD 猜想（反驳） | [`Refute5d824f05e83f12b28fab79ff`](lean/Conjectures/Cuts/Refute5d824f05e83f12b28fab79ff.lean) | 176 | 1 | `0fe62ed8c` |
-| 244 | 函数域整体朗兰兹互反律与函子性 | [`OrthogonalSpectrumCriterion`](lean/Conjectures/LanglandsBridges/OrthogonalSpectrumCriterion.lean) | 176 | 0 | `5696dd2d3` |
-| 245 | 中心手稿 | [`HqqContactLift`](lean/Conjectures/CenterManuscripts/HqqContactLift.lean) | 175 | 0 | `7e2b027f7` |
-| 246 | 哥德巴赫 | [`AiDivisorInformation`](lean/Conjectures/Goldbach/AiDivisorInformation.lean) | 173 | 0 | `1c0ebc1b2` |
-| 247 | 函数域整体朗兰兹互反律与函子性 | [`CentralGraphLosslessProjection`](lean/Conjectures/LanglandsBridges/CentralGraphLosslessProjection.lean) | 173 | 0 | `b2586f41f` |
-| 248 | 哥德巴赫 | [`Hpz75mHistory`](lean/Conjectures/Goldbach/Hpz75mHistory.lean) | 171 | 0 | `d138eaa60` |
-| 249 | BSD 猜想 | [`ClosureC15Stage`](lean/Conjectures/Bsd/ClosureC15Stage.lean) | 166 | 1 | `7aba13c8e` |
-| 250 | Erdős 问题 | [`Hgt2PartPriceOrder`](lean/Conjectures/Erdos/Hgt2PartPriceOrder.lean) | 166 | 0 | `a4ce20de3` |
-| 251 | Erdős 问题 | [`Hgt2HalfVertexMix`](lean/Conjectures/Erdos/Hgt2HalfVertexMix.lean) | 164 | 0 | `6034b5424` |
-| 252 | 函数域整体朗兰兹互反律与函子性 | [`V3UnitarySimultaneousWildTwist`](lean/Conjectures/LanglandsBridges/V3UnitarySimultaneousWildTwist.lean) | 164 | 0 | `e9bcdffc2` |
-| 253 | 哥德巴赫 | [`BsdClosureRadcomVarSpansLipAt`](lean/Conjectures/Goldbach/BsdClosureRadcomVarSpansLipAt.lean) | 162 | 0 | `255ed8b48` |
-| 254 | 函数域整体朗兰兹互反律与函子性 | [`ProjectiveTrialityTraceIntersection`](lean/Conjectures/LanglandsBridges/ProjectiveTrialityTraceIntersection.lean) | 159 | 0 | `3c3c1b944` |
-| 255 | 哥德巴赫 | [`Hpz49sRatio`](lean/Conjectures/Goldbach/Hpz49sRatio.lean) | 158 | 0 | `a4da996e3` |
-| 256 | 函数域整体朗兰兹互反律与函子性 | [`PinnedReturnRegularClosure`](lean/Conjectures/LanglandsBridges/PinnedReturnRegularClosure.lean) | 158 | 0 | `90c447cf2` |
-| 257 | 哥德巴赫 | [`ExplorepFSquarePoleResidue`](lean/Conjectures/Goldbach/ExplorepFSquarePoleResidue.lean) | 157 | 0 | `5ad661736` |
-| 258 | Erdős 问题 | [`Hgt2TwoClassPacking`](lean/Conjectures/Erdos/Hgt2TwoClassPacking.lean) | 156 | 0 | `6ccfe8254` |
-| 259 | EDGE-Public 项目群 | [`HcNilpotentFourierTransposeStabilization`](lean/Conjectures/EdgePublic/HcNilpotentFourierTransposeStabilization.lean) | 155 | 0 | `532b181bf` |
-| 260 | 正方形有理距离点问题 | [`PrimitiveModel`](lean/Conjectures/RationalDistanceSquare/PrimitiveModel.lean) | 155 | 0 | `af176f00f` |
-| 261 | BSD 猜想 | [`ShaAvStarEuclideanThales`](lean/Conjectures/Bsd/ShaAvStarEuclideanThales.lean) | 154 | 3 | `390010602` |
-| 262 | 刘济豪 liuxiv 论文形式化 | [`ExceptionalWeylPrimitiveOrders`](lean/Conjectures/Liuxiv/ExceptionalWeylPrimitiveOrders.lean) | 154 | 0 | `01879dc80` |
-| 263 | Erdős 问题 | [`Hgt2PartialClassMatching`](lean/Conjectures/Erdos/Hgt2PartialClassMatching.lean) | 153 | 0 | `4f95279a0` |
-| 264 | 样本压缩猜想 | [`LabeledDiscountDuality`](lean/Conjectures/SampleCompression/LabeledDiscountDuality.lean) | 152 | 0 | `1826ce7da` |
-| 265 | 正方形有理距离点问题 | [`QuarticFactorSplit`](lean/Conjectures/RationalDistanceSquare/QuarticFactorSplit.lean) | 151 | 0 | `336fd3e27` |
-| 266 | Erdős 问题 | [`SmoothTriplesShortLagWindow`](lean/Conjectures/Erdos/SmoothTriplesShortLagWindow.lean) | 150 | 0 | `ca154c3eb` |
-| 267 | 哥德巴赫 | [`AlpogeWangDeterminantFiberBudget`](lean/Conjectures/Goldbach/AlpogeWangDeterminantFiberBudget.lean) | 149 | 0 | `1f37aa858` |
-| 268 | 函数域整体朗兰兹互反律与函子性 | [`SquareDetectionInSixthPowerFrames`](lean/Conjectures/LanglandsBridges/SquareDetectionInSixthPowerFrames.lean) | 149 | 0 | `a07497391` |
-| 269 | Erdős 问题 | [`Hgt2FixedTableAvoidance`](lean/Conjectures/Erdos/Hgt2FixedTableAvoidance.lean) | 147 | 0 | `949b3eb60` |
-| 270 | Erdős 问题 | [`Hgt2WalshSliceMass`](lean/Conjectures/Erdos/Hgt2WalshSliceMass.lean) | 147 | 0 | `306ca267b` |
-| 271 | EDGE-Public 项目群 | [`HcCompactDirectionsNecessaryCriterion`](lean/Conjectures/EdgePublic/HcCompactDirectionsNecessaryCriterion.lean) | 147 | 0 | `06f52f8db` |
-| 272 | BSD 猜想 | [`ClosureShaArchTheory`](lean/Conjectures/Bsd/ClosureShaArchTheory.lean) | 146 | 1 | `3d2e881b1` |
-| 273 | 哥德巴赫 | [`LiLiuLiftedOddSplit`](lean/Conjectures/Goldbach/LiLiuLiftedOddSplit.lean) | 146 | 1 | `2adf136fa` |
-| 274 | 函数域整体朗兰兹互反律与函子性 | [`PrincipalSectorAtLevel`](lean/Conjectures/LanglandsBridges/PrincipalSectorAtLevel.lean) | 145 | 0 | `3c1da8030` |
-| 275 | 函数域整体朗兰兹互反律与函子性 | [`RelativeCriticalFunctionObstruction`](lean/Conjectures/LanglandsBridges/RelativeCriticalFunctionObstruction.lean) | 144 | 0 | `86de9a250` |
-| 276 | BSD 猜想 | [`ShaAvArenaEdgeVariance`](lean/Conjectures/Bsd/ShaAvArenaEdgeVariance.lean) | 143 | 3 | `887475a1c` |
-| 277 | 哥德巴赫 | [`SynthB47PrimeGapEnergyToPositiveDensityGoldbach`](lean/Conjectures/Goldbach/SynthB47PrimeGapEnergyToPositiveDensityGoldbach.lean) | 141 | 0 | `2acd16ac8` |
-| 278 | 哥德巴赫 | [`SynthFkmPolyaVinogradovPrimeTracePowerSaving`](lean/Conjectures/Goldbach/SynthFkmPolyaVinogradovPrimeTracePowerSaving.lean) | 141 | 0 | `4f181d51e` |
-| 279 | 广义拉马努金猜想 | [`NilpotentDoubleTrace`](lean/Conjectures/GeneralizedRamanujan/NilpotentDoubleTrace.lean) | 139 | 0 | `92294263d` |
-| 280 | 函数域整体朗兰兹互反律与函子性 | [`NormalizedAbelOriginModel`](lean/Conjectures/LanglandsBridges/NormalizedAbelOriginModel.lean) | 139 | 0 | `2509d6fa6` |
-| 281 | 哥德巴赫 | [`ExploreDyadic2kLevelsetMinorArcL2Energy`](lean/Conjectures/Goldbach/ExploreDyadic2kLevelsetMinorArcL2Energy.lean) | 137 | 0 | `b464d5d85` |
-| 282 | 哥德巴赫 | [`Cond2BinomialWindow`](lean/Conjectures/Goldbach/Cond2BinomialWindow.lean) | 137 | 0 | `f6052a73c` |
-| 283 | 哥德巴赫 | [`Cond2NewtonLayers`](lean/Conjectures/Goldbach/Cond2NewtonLayers.lean) | 137 | 0 | `fb83dbdfe` |
-| 284 | 函数域整体朗兰兹互反律与函子性 | [`CommonMinorSpecialization`](lean/Conjectures/LanglandsBridges/CommonMinorSpecialization.lean) | 137 | 0 | `f9405935e` |
-| 285 | 函数域整体朗兰兹互反律与函子性 | [`VerticalFourAxisTraceCriterion`](lean/Conjectures/LanglandsBridges/VerticalFourAxisTraceCriterion.lean) | 137 | 0 | `8d47897f6` |
-| 286 | BSD 猜想 | [`ClosureErDownFinishHwTests`](lean/Conjectures/Bsd/ClosureErDownFinishHwTests.lean) | 136 | 1 | `fabea3aaa` |
-| 287 | BSD 猜想 | [`ClosureHwEnSysIntegral`](lean/Conjectures/Bsd/ClosureHwEnSysIntegral.lean) | 136 | 1 | `978846604` |
-| 288 | BSD 猜想 | [`ClosureShaAssemblyImpossible`](lean/Conjectures/Bsd/ClosureShaAssemblyImpossible.lean) | 135 | 1 | `5ae328483` |
-| 289 | 3n+1（考拉兹）猜想 | [`ArcPrefixCapacity`](lean/Conjectures/Collatz/ArcPrefixCapacity.lean) | 135 | 0 | `fa800ad3d` |
-| 290 | 刘济豪 liuxiv 论文形式化 | [`CurveScatteringSimpleResidue`](lean/Conjectures/Liuxiv/CurveScatteringSimpleResidue.lean) | 135 | 0 | `68d503df8` |
-| 291 | Erdős 问题 | [`Hgt2ThirdCluster`](lean/Conjectures/Erdos/Hgt2ThirdCluster.lean) | 134 | 0 | `a622e30af` |
-| 292 | BSD 猜想 | [`ClosureVmarkSeedReduction`](lean/Conjectures/Bsd/ClosureVmarkSeedReduction.lean) | 134 | 1 | `bb5196e59` |
-| 293 | 函数域整体朗兰兹互反律与函子性 | [`InertUnitDescent`](lean/Conjectures/LanglandsBridges/InertUnitDescent.lean) | 134 | 0 | `6289de032` |
-| 294 | BSD 猜想（反驳） | [`Refute12f19224c73147ad541fba2b`](lean/Conjectures/Cuts/Refute12f19224c73147ad541fba2b.lean) | 132 | 1 | `f7d4c98ca` |
-| 295 | Erdős 问题 | [`Hgt2SwitchCorrelation`](lean/Conjectures/Erdos/Hgt2SwitchCorrelation.lean) | 131 | 0 | `086e218e7` |
-| 296 | Erdős 问题 | [`Hgt2SharedCoordinates`](lean/Conjectures/Erdos/Hgt2SharedCoordinates.lean) | 130 | 0 | `a9c0938f9` |
-| 297 | 哥德巴赫 | [`SynthB47AnnulusVsSquarefreeParityJointSurvival`](lean/Conjectures/Goldbach/SynthB47AnnulusVsSquarefreeParityJointSurvival.lean) | 129 | 0 | `174371050` |
-| 298 | K₆₄ 的完美 1-因子分解 | [`K28PerfectOneFactorization`](lean/Conjectures/PerfectFactorsSixtyFour/K28PerfectOneFactorization.lean) | 129 | 0 | `d28313333` |
-| 299 | Erdős 问题 | [`E1191QuadraticResiduePacking`](lean/Conjectures/Erdos/E1191QuadraticResiduePacking.lean) | 128 | 0 | `6caf5a38d` |
-| 300 | 哥德巴赫 | [`SynthDirichletHyperbolaExactFiniteIdentity`](lean/Conjectures/Goldbach/SynthDirichletHyperbolaExactFiniteIdentity.lean) | 127 | 0 | `63cc32c8c` |
-| 301 | BSD 猜想 | [`ClosureHwClutchAllocationScores`](lean/Conjectures/Bsd/ClosureHwClutchAllocationScores.lean) | 127 | 2 | `c1b6801de` |
-| 302 | 函数域整体朗兰兹互反律与函子性 | [`V3LeviSplitCentralPeriodBound`](lean/Conjectures/LanglandsBridges/V3LeviSplitCentralPeriodBound.lean) | 127 | 0 | `7c413c4ae` |
-| 303 | BSD 猜想 | [`LowerWavebMixCompareBeamV2`](lean/Conjectures/Bsd/LowerWavebMixCompareBeamV2.lean) | 124 | 1 | `0248ebb32` |
-| 304 | Erdős 问题 | [`SidonExactExtensionStateForAFullWindow`](lean/Conjectures/Erdos/SidonExactExtensionStateForAFullWindow.lean) | 123 | 0 | `0f73f0e86` |
-| 305 | 哥德巴赫（反驳） | [`Refuteea5b8db6a9abddd7f52a862a`](lean/Conjectures/Cuts/Refuteea5b8db6a9abddd7f52a862a.lean) | 123 | 0 | `8a723a94c` |
-| 306 | Erdős 问题 | [`Hgt2TripleLaw`](lean/Conjectures/Erdos/Hgt2TripleLaw.lean) | 123 | 0 | `0e5c94ed1` |
-| 307 | 正方形有理距离点问题 | [`SparseSplit`](lean/Conjectures/RationalDistanceSquare/SparseSplit.lean) | 123 | 0 | `3fbaa1643` |
-| 308 | 哥德巴赫 | [`AntZneg5OddClassZeroBinaryPrimeSums`](lean/Conjectures/Goldbach/AntZneg5OddClassZeroBinaryPrimeSums.lean) | 122 | 0 | `0c179c152` |
-| 309 | 哥德巴赫 | [`Hpz75aSplit`](lean/Conjectures/Goldbach/Hpz75aSplit.lean) | 122 | 0 | `8555db995` |
-| 310 | BSD 猜想 | [`ClosureErCouponsAndChoreo`](lean/Conjectures/Bsd/ClosureErCouponsAndChoreo.lean) | 122 | 1 | `223ae3cec` |
-| 311 | MOLS(10) | [`S4ArrayIsotopyInvariance`](lean/Conjectures/MolsTen/S4ArrayIsotopyInvariance.lean) | 121 | 0 | `a45c8c6be` |
-| 312 | Erdős 问题 | [`Hgt2CrossEnergy`](lean/Conjectures/Erdos/Hgt2CrossEnergy.lean) | 121 | 0 | `061d92e91` |
-| 313 | BSD 猜想 | [`WavefC09EnergyTransfer`](lean/Conjectures/Bsd/WavefC09EnergyTransfer.lean) | 121 | 1 | `6ef729feb` |
-| 314 | 函数域整体朗兰兹互反律与函子性 | [`V213Part4CoherentProjectiveProjection`](lean/Conjectures/LanglandsBridges/V213Part4CoherentProjectiveProjection.lean) | 121 | 0 | `530d48a98` |
-| 315 | BSD 猜想 | [`ShaAvStarEuclideanBessel`](lean/Conjectures/Bsd/ShaAvStarEuclideanBessel.lean) | 120 | 3 | `76de2957e` |
-| 316 | BSD 猜想 | [`ClosureHwStepAggregationCauchy`](lean/Conjectures/Bsd/ClosureHwStepAggregationCauchy.lean) | 119 | 1 | `0045d9be7` |
-| 317 | EDGE-Public 项目群 | [`TothKilledPropagation`](lean/Conjectures/EdgePublic/TothKilledPropagation.lean) | 119 | 0 | `507f500c3` |
-| 318 | BSD 猜想 | [`ClosureHwGearGainBracketUpper`](lean/Conjectures/Bsd/ClosureHwGearGainBracketUpper.lean) | 118 | 2 | `4d897c57f` |
-| 319 | 中心手稿 | [`HqqIntervalProjection`](lean/Conjectures/CenterManuscripts/HqqIntervalProjection.lean) | 118 | 0 | `4bc8815e7` |
-| 320 | 广义拉马努金猜想 | [`GenericLocalAssembly`](lean/Conjectures/GeneralizedRamanujan/GenericLocalAssembly.lean) | 118 | 0 | `d325cd1c3` |
-| 321 | 斯坦纳系 S(4,5,21) | [`TricosadMarigoldResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/TricosadMarigoldResidualCertificate.lean) | 118 | 0 | `3ddb78b91` |
-| 322 | 函数域整体朗兰兹互反律与函子性 | [`UniformCyclicCharacterTest`](lean/Conjectures/LanglandsBridges/UniformCyclicCharacterTest.lean) | 118 | 0 | `92c8e3d17` |
-| 323 | BSD 猜想 | [`ClosureErVfProducerRun`](lean/Conjectures/Bsd/ClosureErVfProducerRun.lean) | 117 | 1 | `430497f67` |
-| 324 | BSD 猜想 | [`BridgeUpperRankUpperRational`](lean/Conjectures/Bsd/BridgeUpperRankUpperRational.lean) | 117 | 6 | `3d2372385` |
-| 325 | 哥德巴赫 | [`SynthB48BalasubramanianHoheiselUnifiedWindowGate`](lean/Conjectures/Goldbach/SynthB48BalasubramanianHoheiselUnifiedWindowGate.lean) | 116 | 0 | `43cd6b3a2` |
-| 326 | MOLS(10) | [`S4BcReindexingBridge`](lean/Conjectures/MolsTen/S4BcReindexingBridge.lean) | 116 | 0 | `399b7e44e` |
-| 327 | 中心手稿 | [`CuspSquareCoefficients`](lean/Conjectures/CenterManuscripts/CuspSquareCoefficients.lean) | 116 | 0 | `d02ddb810` |
-| 328 | 函数域整体朗兰兹互反律与函子性 | [`HorizontalNilpotentComponentExclusion`](lean/Conjectures/LanglandsBridges/HorizontalNilpotentComponentExclusion.lean) | 116 | 0 | `7ce7a5dae` |
-| 329 | MOLS(10) | [`S4Order4LatinDichotomy`](lean/Conjectures/MolsTen/S4Order4LatinDichotomy.lean) | 115 | 0 | `bca427a00` |
-| 330 | 3n+1（考拉兹）猜想 | [`ArcSquareFrequency`](lean/Conjectures/Collatz/ArcSquareFrequency.lean) | 114 | 0 | `0da34c6b3` |
-| 331 | 哥德巴赫 | [`AsymptoticSieveRoughDivisorFactorProfile`](lean/Conjectures/Goldbach/AsymptoticSieveRoughDivisorFactorProfile.lean) | 113 | 0 | `e436988e3` |
-| 332 | MOLS(10) | [`UuBranchEliminator`](lean/Conjectures/MolsTen/UuBranchEliminator.lean) | 112 | 3 | `65e15fd86` |
-| 333 | 3n+1（考拉兹）猜想 | [`ArcCeilingCount`](lean/Conjectures/Collatz/ArcCeilingCount.lean) | 112 | 0 | `e4676f226` |
-| 334 | 函数域整体朗兰兹互反律与函子性 | [`IteratedPureStepGradedRetract`](lean/Conjectures/LanglandsBridges/IteratedPureStepGradedRetract.lean) | 111 | 0 | `229fdb006` |
-| 335 | BSD 猜想 | [`ClosureLabelDoobPredictableQvApi`](lean/Conjectures/Bsd/ClosureLabelDoobPredictableQvApi.lean) | 109 | 3 | `d5cea7adc` |
-| 336 | BSD 猜想 | [`ClosureHwLegalStepPlanckOscillatorMalusDiagonalCharge`](lean/Conjectures/Bsd/ClosureHwLegalStepPlanckOscillatorMalusDiagonalCharge.lean) | 109 | 0 | `c409a6e8f` |
-| 337 | 哥德巴赫 | [`ExploreB47SumVsDifferenceEnergyExactIdentity`](lean/Conjectures/Goldbach/ExploreB47SumVsDifferenceEnergyExactIdentity.lean) | 108 | 0 | `d11082087` |
-| 338 | 斯坦纳系 S(4,5,21) | [`HeptadecadMapleResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/HeptadecadMapleResidualCertificate.lean) | 108 | 0 | `7d6f01134` |
-| 339 | 广义拉马努金猜想 | [`UniformCuspSupport`](lean/Conjectures/GeneralizedRamanujan/UniformCuspSupport.lean) | 108 | 1 | `eddb28da8` |
-| 340 | 函数域整体朗兰兹互反律与函子性 | [`DanusClockShiftCentralizer`](lean/Conjectures/LanglandsBridges/DanusClockShiftCentralizer.lean) | 108 | 0 | `738e7ba89` |
-| 341 | MOLS(10) | [`S4CyclicVxExclusion`](lean/Conjectures/MolsTen/S4CyclicVxExclusion.lean) | 107 | 0 | `227e382aa` |
-| 342 | MOLS(10) | [`S4UnmarkedLevelTwoFar`](lean/Conjectures/MolsTen/S4UnmarkedLevelTwoFar.lean) | 107 | 0 | `4e7604514` |
-| 343 | BSD 猜想 | [`ClosureBook2PageTransportTheory`](lean/Conjectures/Bsd/ClosureBook2PageTransportTheory.lean) | 107 | 1 | `2441023bd` |
-| 344 | 函数域整体朗兰兹互反律与函子性 | [`ValuationSeparation`](lean/Conjectures/LanglandsBridges/ValuationSeparation.lean) | 107 | 0 | `77166249b` |
-| 345 | 3n+1（考拉兹）猜想 | [`ArcAssembly`](lean/Conjectures/Collatz/ArcAssembly.lean) | 105 | 0 | `438f348b0` |
-| 346 | 函数域整体朗兰兹互反律与函子性 | [`GysinOriginScalarCoaction`](lean/Conjectures/LanglandsBridges/GysinOriginScalarCoaction.lean) | 105 | 0 | `f4b7b3ec1` |
-| 347 | 函数域整体朗兰兹互反律与函子性 | [`E7DisjointPairSimultaneousReturns`](lean/Conjectures/LanglandsBridges/E7DisjointPairSimultaneousReturns.lean) | 105 | 0 | `5a22f646f` |
-| 348 | BSD 猜想 | [`ClosureLabelEmVariationalApi`](lean/Conjectures/Bsd/ClosureLabelEmVariationalApi.lean) | 104 | 3 | `4f3f96b56` |
-| 349 | 函数域整体朗兰兹互反律与函子性 | [`FrobeniusJoinComponents`](lean/Conjectures/LanglandsBridges/FrobeniusJoinComponents.lean) | 104 | 0 | `417a993d7` |
-| 350 | Erdős 问题 | [`Hgt2ParallelLabels`](lean/Conjectures/Erdos/Hgt2ParallelLabels.lean) | 103 | 0 | `57ad94911` |
-| 351 | 哥德巴赫 | [`Cond2SubsetVariance`](lean/Conjectures/Goldbach/Cond2SubsetVariance.lean) | 103 | 0 | `df71226fe` |
-| 352 | 哥德巴赫 | [`BlueHeckeFiberLongCertificate`](lean/Conjectures/Goldbach/BlueHeckeFiberLongCertificate.lean) | 103 | 0 | `5d901f5da` |
-| 353 | 函数域整体朗兰兹互反律与函子性 | [`TypeAProjectiveCommutant`](lean/Conjectures/LanglandsBridges/TypeAProjectiveCommutant.lean) | 103 | 0 | `84fb205ac` |
-| 354 | 函数域整体朗兰兹互反律与函子性 | [`DeterminantTensorRetract`](lean/Conjectures/LanglandsBridges/DeterminantTensorRetract.lean) | 102 | 0 | `beb754b16` |
-| 355 | 函数域整体朗兰兹互反律与函子性 | [`DanusOrthogonalCuspSection`](lean/Conjectures/LanglandsBridges/DanusOrthogonalCuspSection.lean) | 102 | 0 | `4f306da66` |
-| 356 | 函数域整体朗兰兹互反律与函子性 | [`DanusMiddleFlagBranchCount`](lean/Conjectures/LanglandsBridges/DanusMiddleFlagBranchCount.lean) | 102 | 0 | `21aea8efa` |
-| 357 | 哥德巴赫 | [`RoughFifthComplementMinfacBand`](lean/Conjectures/Goldbach/RoughFifthComplementMinfacBand.lean) | 102 | 0 | `fb99b9743` |
-| 358 | 斯坦纳系 S(4,5,21) | [`HenicosadAmberResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/HenicosadAmberResidualCertificate.lean) | 101 | 0 | `c1775f6e4` |
-| 359 | 刘济豪 liuxiv 论文形式化 | [`Oai158RestrictedJordan`](lean/Conjectures/Liuxiv/Oai158RestrictedJordan.lean) | 100 | 0 | `14894954e` |
-| 360 | 斯坦纳系 S(4,5,21) | [`HexadPairedExclusionCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/HexadPairedExclusionCertificate.lean) | 100 | 0 | `71d365057` |
-| 361 | 函数域整体朗兰兹互反律与函子性 | [`LatticeTestSpan`](lean/Conjectures/LanglandsBridges/LatticeTestSpan.lean) | 100 | 0 | `0994f4aee` |
-| 362 | BSD 猜想 | [`LowerP277C06StageGlue`](lean/Conjectures/Bsd/LowerP277C06StageGlue.lean) | 99 | 3 | `3ccbca8d1` |
-| 363 | 3n+1（考拉兹）猜想 | [`ImageFirstHitPhase`](lean/Conjectures/Collatz/ImageFirstHitPhase.lean) | 99 | 0 | `99b2689c9` |
-| 364 | 函数域整体朗兰兹互反律与函子性 | [`InertMiddleUnipotentFibres`](lean/Conjectures/LanglandsBridges/InertMiddleUnipotentFibres.lean) | 99 | 0 | `8fca26706` |
-| 365 | BSD 猜想 | [`PortLeadingExistenceOfLfunctionOrderNumberField`](lean/Conjectures/Bsd/PortLeadingExistenceOfLfunctionOrderNumberField.lean) | 98 | 0 | `0a16483cc` |
-| 366 | 哥德巴赫 | [`AlpogeWangLowFareyScaledPoisson`](lean/Conjectures/Goldbach/AlpogeWangLowFareyScaledPoisson.lean) | 97 | 0 | `1a7f237d2` |
-| 367 | 哥德巴赫 | [`SynthFreiman3k4VsAdditiveEnergyDichotomy`](lean/Conjectures/Goldbach/SynthFreiman3k4VsAdditiveEnergyDichotomy.lean) | 97 | 0 | `815eb2ec2` |
-| 368 | Erdős 问题 | [`E66IntervalExceptionBudget`](lean/Conjectures/Erdos/E66IntervalExceptionBudget.lean) | 97 | 0 | `c2b71de37` |
-| 369 | MOLS(10) | [`S4IndexedFarTraceLaw`](lean/Conjectures/MolsTen/S4IndexedFarTraceLaw.lean) | 97 | 0 | `ee4efb967` |
-| 370 | BSD 猜想 | [`ClosureLabelBranchingProcessApi`](lean/Conjectures/Bsd/ClosureLabelBranchingProcessApi.lean) | 97 | 3 | `1e03865a8` |
-| 371 | 函数域整体朗兰兹互反律与函子性 | [`SquareCriticalHyperplaneUniformVanishing`](lean/Conjectures/LanglandsBridges/SquareCriticalHyperplaneUniformVanishing.lean) | 97 | 0 | `69d1933da` |
-| 372 | 函数域整体朗兰兹互反律与函子性 | [`DanusContactOpenCoordinate`](lean/Conjectures/LanglandsBridges/DanusContactOpenCoordinate.lean) | 97 | 0 | `e85349632` |
-| 373 | 哥德巴赫 | [`SieveParityU4BeurlingComplementExclusion`](lean/Conjectures/Goldbach/SieveParityU4BeurlingComplementExclusion.lean) | 97 | 0 | `3767509e2` |
-| 374 | 哥德巴赫 | [`ExploreDyadic2kCubicGowers8vertexDifferenceLaw`](lean/Conjectures/Goldbach/ExploreDyadic2kCubicGowers8vertexDifferenceLaw.lean) | 96 | 0 | `76a8afdb2` |
-| 375 | 刘济豪 liuxiv 论文形式化 | [`SignedWeylScatteringCocycle`](lean/Conjectures/Liuxiv/SignedWeylScatteringCocycle.lean) | 96 | 0 | `8b29a463d` |
-| 376 | 正方形有理距离点问题 | [`FiveSecondStep`](lean/Conjectures/RationalDistanceSquare/FiveSecondStep.lean) | 96 | 0 | `62e137b75` |
-| 377 | 哥德巴赫 | [`SynthSingularSeriesUpperBoundViaPrimorialLoglog`](lean/Conjectures/Goldbach/SynthSingularSeriesUpperBoundViaPrimorialLoglog.lean) | 95 | 0 | `0cc7226e3` |
-| 378 | 哥德巴赫 | [`Cond2MarkedTail`](lean/Conjectures/Goldbach/Cond2MarkedTail.lean) | 95 | 0 | `db2bc01ba` |
-| 379 | 哥德巴赫 | [`RoughS0HalfEnergyZeroConvolutionAdversaryCore`](lean/Conjectures/Goldbach/RoughS0HalfEnergyZeroConvolutionAdversaryCore.lean) | 95 | 0 | `517894d4a` |
-| 380 | 经典论文开放问题 | [`MarkelDistinctProductOnePairCountEvenGeSix`](lean/Conjectures/PaperProblems/MarkelDistinctProductOnePairCountEvenGeSix.lean) | 95 | 0 | `abb21a0d8` |
-| 381 | 斯坦纳系 S(4,5,21) | [`QuadStepModeComplementResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/QuadStepModeComplementResidualCertificate.lean) | 95 | 0 | `3c1ad9ad8` |
-| 382 | 函数域整体朗兰兹互反律与函子性 | [`DanusF4FlagChartOverlap`](lean/Conjectures/LanglandsBridges/DanusF4FlagChartOverlap.lean) | 95 | 0 | `41f35d291` |
-| 383 | 哥德巴赫 | [`PortWangSquarefreeOccupationFactorialCount`](lean/Conjectures/Goldbach/PortWangSquarefreeOccupationFactorialCount.lean) | 94 | 0 | `4b7de3ff8` |
-| 384 | Erdős 问题 | [`Hgt2LayerKraft`](lean/Conjectures/Erdos/Hgt2LayerKraft.lean) | 94 | 0 | `08646babc` |
-| 385 | BSD 猜想 | [`ClosureVmarkCopairApi`](lean/Conjectures/Bsd/ClosureVmarkCopairApi.lean) | 94 | 1 | `100c43021` |
-| 386 | 函数域整体朗兰兹互反律与函子性 | [`DanusAdjointE7DominantInterval`](lean/Conjectures/LanglandsBridges/DanusAdjointE7DominantInterval.lean) | 94 | 0 | `78041410c` |
-| 387 | BSD 猜想 | [`LowerWavebMixSupportAlignV2`](lean/Conjectures/Bsd/LowerWavebMixSupportAlignV2.lean) | 93 | 1 | `d7beb04f4` |
-| 388 | 斯坦纳系 S(4,5,21) | [`NamedQuintupleCrossAnchorCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/NamedQuintupleCrossAnchorCertificate.lean) | 93 | 0 | `0b6323143` |
-| 389 | BSD 猜想 | [`WaveeP347ChartFoldReflDelta`](lean/Conjectures/Bsd/WaveeP347ChartFoldReflDelta.lean) | 92 | 4 | `b34df49e5` |
-| 390 | 函数域整体朗兰兹互反律与函子性 | [`DanusMinusculeHeightPlane`](lean/Conjectures/LanglandsBridges/DanusMinusculeHeightPlane.lean) | 92 | 0 | `e6b0036d4` |
-| 391 | EDGE-Public 项目群 | [`HcCompoundMinorUltrametricBound`](lean/Conjectures/EdgePublic/HcCompoundMinorUltrametricBound.lean) | 92 | 0 | `e8af30276` |
-| 392 | BSD 猜想 | [`PortWeakLeadingShaNumberField`](lean/Conjectures/Bsd/PortWeakLeadingShaNumberField.lean) | 91 | 0 | `5ba3e368d` |
-| 393 | 哥德巴赫 | [`SynthShiftedPrimeRichertKuhnGoldbachP2Density`](lean/Conjectures/Goldbach/SynthShiftedPrimeRichertKuhnGoldbachP2Density.lean) | 90 | 0 | `e8b5b5e70` |
-| 394 | BSD 猜想 | [`ClosureRcSqSweepEuler`](lean/Conjectures/Bsd/ClosureRcSqSweepEuler.lean) | 90 | 1 | `fbbc16f62` |
-| 395 | MOLS(10) | [`ThirdTwentyThirdSixtyFirstMomentSixPairRigidityCertificate`](lean/Conjectures/MolsTen/ThirdTwentyThirdSixtyFirstMomentSixPairRigidityCertificate.lean) | 90 | 0 | `595981e2f` |
-| 396 | 斯坦纳系 S(4,5,21) | [`FiveAvoidanceEvenResidualSqueezeCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/FiveAvoidanceEvenResidualSqueezeCertificate.lean) | 89 | 0 | `78af79518` |
-| 397 | 广义拉马努金猜想 | [`ProfiniteDegreeNormalization`](lean/Conjectures/GeneralizedRamanujan/ProfiniteDegreeNormalization.lean) | 89 | 0 | `0957e6c59` |
-| 398 | 函数域整体朗兰兹互反律与函子性 | [`DanusPeriodicBlockPrefix`](lean/Conjectures/LanglandsBridges/DanusPeriodicBlockPrefix.lean) | 89 | 0 | `8d54e6eec` |
-| 399 | 函数域整体朗兰兹互反律与函子性 | [`DanusRibbonLeadingWeight`](lean/Conjectures/LanglandsBridges/DanusRibbonLeadingWeight.lean) | 89 | 0 | `354c81e0a` |
-| 400 | 哥德巴赫 | [`CenteredTriangleVonmangoldtExpansion`](lean/Conjectures/Goldbach/CenteredTriangleVonmangoldtExpansion.lean) | 89 | 0 | `1bafad896` |
-| 401 | 正方形有理距离点问题 | [`EdgeIntegralQuartic`](lean/Conjectures/RationalDistanceSquare/EdgeIntegralQuartic.lean) | 89 | 0 | `4d9f80be0` |
-| 402 | 正方形有理距离点问题 | [`EdgeSquareClass`](lean/Conjectures/RationalDistanceSquare/EdgeSquareClass.lean) | 89 | 0 | `8d75b177b` |
-| 403 | Erdős 问题 | [`Hgt2MarkedDerivative`](lean/Conjectures/Erdos/Hgt2MarkedDerivative.lean) | 88 | 0 | `f842fa5a8` |
-| 404 | BSD 猜想 | [`ClosureErBalletPerformanceOfRun`](lean/Conjectures/Bsd/ClosureErBalletPerformanceOfRun.lean) | 88 | 1 | `be13c3972` |
-| 405 | 经典论文开放问题 | [`MarkelDistinctNonInvolutionCountOddGeThree`](lean/Conjectures/PaperProblems/MarkelDistinctNonInvolutionCountOddGeThree.lean) | 88 | 0 | `3b35541f4` |
-| 406 | 函数域整体朗兰兹互反律与函子性 | [`DanusOrbitGluingSupport`](lean/Conjectures/LanglandsBridges/DanusOrbitGluingSupport.lean) | 88 | 0 | `22a325364` |
-| 407 | 函数域整体朗兰兹互反律与函子性 | [`DanusPermutationAugmentationSimple`](lean/Conjectures/LanglandsBridges/DanusPermutationAugmentationSimple.lean) | 88 | 0 | `8d4db59ad` |
-| 408 | 函数域整体朗兰兹互反律与函子性 | [`DanusPoleJetAnnihilator`](lean/Conjectures/LanglandsBridges/DanusPoleJetAnnihilator.lean) | 87 | 0 | `510cebed7` |
-| 409 | 哥德巴赫 | [`PortRestoreSmallPrimeChains`](lean/Conjectures/Goldbach/PortRestoreSmallPrimeChains.lean) | 86 | 0 | `00253619b` |
-| 410 | 哥德巴赫 | [`JointshiftRoughFactorCount`](lean/Conjectures/Goldbach/JointshiftRoughFactorCount.lean) | 86 | 0 | `27923c637` |
-| 411 | 函数域整体朗兰兹互反律与函子性 | [`DanusE6IntermediateCoroots`](lean/Conjectures/LanglandsBridges/DanusE6IntermediateCoroots.lean) | 86 | 0 | `3792008ef` |
-| 412 | BSD 猜想 | [`ClosureShaActivationTheory`](lean/Conjectures/Bsd/ClosureShaActivationTheory.lean) | 85 | 1 | `f5fe3f60d` |
-| 413 | 哥德巴赫 | [`AtgBoundedVaughanTransfer`](lean/Conjectures/Goldbach/AtgBoundedVaughanTransfer.lean) | 85 | 1 | `3d8790e98` |
-| 414 | 经典论文开放问题 | [`MarkelDistinctNonidentityCountOddGeFive`](lean/Conjectures/PaperProblems/MarkelDistinctNonidentityCountOddGeFive.lean) | 85 | 0 | `536750398` |
-| 415 | 斯坦纳系 S(4,5,21) | [`QuadModeMixedResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/QuadModeMixedResidualCertificate.lean) | 85 | 0 | `1e93e0a25` |
-| 416 | 广义拉马努金猜想 | [`AdmissibleCommutant`](lean/Conjectures/GeneralizedRamanujan/AdmissibleCommutant.lean) | 85 | 1 | `9116a9d74` |
-| 417 | 哥德巴赫 | [`ExploreType2SemiprimeStripUpperToGoldbachLower`](lean/Conjectures/Goldbach/ExploreType2SemiprimeStripUpperToGoldbachLower.lean) | 84 | 0 | `d794085a9` |
-| 418 | 哥德巴赫 | [`SynthErdosRenyiVsGoldbachDensitySieveFloor`](lean/Conjectures/Goldbach/SynthErdosRenyiVsGoldbachDensitySieveFloor.lean) | 84 | 0 | `845e0ce4c` |
-| 419 | BSD 猜想 | [`ClosureMegaEndpointSlope`](lean/Conjectures/Bsd/ClosureMegaEndpointSlope.lean) | 84 | 1 | `593742a1f` |
-| 420 | BSD 猜想 | [`ClosureHwGaussianStripRewardClipcov`](lean/Conjectures/Bsd/ClosureHwGaussianStripRewardClipcov.lean) | 84 | 2 | `47a1c91c7` |
-| 421 | 广义拉马努金猜想 | [`CentralWeilIntertwiner`](lean/Conjectures/GeneralizedRamanujan/CentralWeilIntertwiner.lean) | 84 | 2 | `3e9201749` |
-| 422 | Caccetta–Häggkvist 猜想 | [`ForcedReturnDichotomy`](lean/Conjectures/CaccettaHaggkvist/ForcedReturnDichotomy.lean) | 84 | 0 | `35dfdb000` |
-| 423 | 函数域整体朗兰兹互反律与函子性 | [`DanusExcursionWeightedTranspose`](lean/Conjectures/LanglandsBridges/DanusExcursionWeightedTranspose.lean) | 84 | 0 | `01452d324` |
-| 424 | 哥德巴赫 | [`SynthRamanujanSumEulerProductSingularSeries`](lean/Conjectures/Goldbach/SynthRamanujanSumEulerProductSingularSeries.lean) | 83 | 0 | `4fc7cf224` |
-| 425 | BSD 猜想 | [`PortLeadingShaNumberFieldReal`](lean/Conjectures/Bsd/PortLeadingShaNumberFieldReal.lean) | 83 | 0 | `20ed858af` |
-| 426 | 函数域整体朗兰兹互反律与函子性 | [`MixedPositionClosedRecovery`](lean/Conjectures/LanglandsBridges/MixedPositionClosedRecovery.lean) | 83 | 0 | `4ea1b0bc2` |
-| 427 | 函数域整体朗兰兹互反律与函子性 | [`DanusPositiveGysinDefect`](lean/Conjectures/LanglandsBridges/DanusPositiveGysinDefect.lean) | 83 | 0 | `1eaad72f1` |
-| 428 | 5-流猜想 | [`PortOddnessSixCyclicEightOfSix`](lean/Conjectures/FiveFlow/PortOddnessSixCyclicEightOfSix.lean) | 82 | 0 | `eb2ea6caa` |
-| 429 | 哥德巴赫 | [`Cond2RowPaths`](lean/Conjectures/Goldbach/Cond2RowPaths.lean) | 81 | 0 | `18d393985` |
-| 430 | 广义拉马努金猜想 | [`AffineValuationClassification`](lean/Conjectures/GeneralizedRamanujan/AffineValuationClassification.lean) | 81 | 0 | `aef8cf9fc` |
-| 431 | 函数域整体朗兰兹互反律与函子性 | [`GoldmanVerticalRank`](lean/Conjectures/LanglandsBridges/GoldmanVerticalRank.lean) | 81 | 0 | `c8651d2e3` |
-| 432 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicPrincipalParts`](lean/Conjectures/LanglandsBridges/DanusCubicPrincipalParts.lean) | 81 | 0 | `707a27ad5` |
-| 433 | 函数域整体朗兰兹互反律与函子性 | [`DanusFiniteWeilExtension`](lean/Conjectures/LanglandsBridges/DanusFiniteWeilExtension.lean) | 80 | 0 | `b03c4aad3` |
-| 434 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicCentroidCommutation`](lean/Conjectures/LanglandsBridges/DanusCubicCentroidCommutation.lean) | 80 | 0 | `27786c487` |
-| 435 | 经典论文开放问题 | [`MarkelDistinctOrderNeTwoCountOddGeThree`](lean/Conjectures/PaperProblems/MarkelDistinctOrderNeTwoCountOddGeThree.lean) | 79 | 0 | `75b9fd141` |
-| 436 | EDGE-Public 项目群 | [`TothReturnEnergyAbsorption`](lean/Conjectures/EdgePublic/TothReturnEnergyAbsorption.lean) | 79 | 0 | `ec4c6dcb6` |
-| 437 | 斯坦纳系 S(4,5,21) | [`BlockProfile`](lean/Conjectures/SteinerFourFiveTwentyOne/BlockProfile.lean) | 79 | 0 | `50f836467` |
-| 438 | 函数域整体朗兰兹互反律与函子性 | [`DanusLogarithmicGaugeElimination`](lean/Conjectures/LanglandsBridges/DanusLogarithmicGaugeElimination.lean) | 79 | 0 | `d485fb3b7` |
-| 439 | 函数域整体朗兰兹互反律与函子性 | [`DanusOrderedMonicExpansion`](lean/Conjectures/LanglandsBridges/DanusOrderedMonicExpansion.lean) | 79 | 0 | `92796e858` |
-| 440 | BSD 猜想 | [`ClosureC13Stage`](lean/Conjectures/Bsd/ClosureC13Stage.lean) | 78 | 1 | `1efb20be8` |
-| 441 | 中心手稿 | [`SexticNormObstruction`](lean/Conjectures/CenterManuscripts/SexticNormObstruction.lean) | 78 | 0 | `7a3ce8769` |
-| 442 | 哥德巴赫 | [`AtgGramCorrection`](lean/Conjectures/Goldbach/AtgGramCorrection.lean) | 78 | 0 | `3b3c89a50` |
-| 443 | BSD 猜想 | [`WaveeP347OrientationAlign`](lean/Conjectures/Bsd/WaveeP347OrientationAlign.lean) | 78 | 4 | `03ab7ccda` |
-| 444 | 中心手稿 | [`HqqContactDivisibility`](lean/Conjectures/CenterManuscripts/HqqContactDivisibility.lean) | 78 | 0 | `7ba3299af` |
-| 445 | 斯坦纳系 S(4,5,21) | [`TripleResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/TripleResidualCertificate.lean) | 78 | 0 | `2352429fe` |
-| 446 | 函数域整体朗兰兹互反律与函子性 | [`E7MovingCartanLineOccurrence`](lean/Conjectures/LanglandsBridges/E7MovingCartanLineOccurrence.lean) | 78 | 0 | `0e60f0bb2` |
-| 447 | 函数域整体朗兰兹互反律与函子性 | [`DanusBalancedCubicMonomials`](lean/Conjectures/LanglandsBridges/DanusBalancedCubicMonomials.lean) | 78 | 0 | `63070db82` |
-| 448 | 函数域整体朗兰兹互反律与函子性 | [`DanusDihedralHyperspecialTwist`](lean/Conjectures/LanglandsBridges/DanusDihedralHyperspecialTwist.lean) | 78 | 0 | `7d78cc817` |
-| 449 | 函数域整体朗兰兹互反律与函子性 | [`DanusComplementaryAxisWords`](lean/Conjectures/LanglandsBridges/DanusComplementaryAxisWords.lean) | 78 | 0 | `0a7dc8b09` |
-| 450 | 正方形有理距离点问题 | [`BalancedPowers`](lean/Conjectures/RationalDistanceSquare/BalancedPowers.lean) | 78 | 0 | `80e2ada82` |
-| 451 | 中心手稿 | [`IntegralChartPoleWitness`](lean/Conjectures/CenterManuscripts/IntegralChartPoleWitness.lean) | 77 | 0 | `a6c294c99` |
-| 452 | 哥德巴赫 | [`AtgSpikeDirection`](lean/Conjectures/Goldbach/AtgSpikeDirection.lean) | 77 | 0 | `b19e629d8` |
-| 453 | BSD 猜想 | [`ShaAvStarValComapTpow`](lean/Conjectures/Bsd/ShaAvStarValComapTpow.lean) | 77 | 4 | `bb49c7207` |
-| 454 | 哥德巴赫 | [`ExploreGoldbachRepresentationSupportFromL2Energy`](lean/Conjectures/Goldbach/ExploreGoldbachRepresentationSupportFromL2Energy.lean) | 76 | 0 | `68f83b1e9` |
-| 455 | 中心手稿 | [`PrimeProductFactors`](lean/Conjectures/CenterManuscripts/PrimeProductFactors.lean) | 76 | 0 | `da20242e2` |
-| 456 | MOLS(10) | [`EventownBound`](lean/Conjectures/MolsTen/EventownBound.lean) | 76 | 0 | `fc3030ba9` |
-| 457 | BSD 猜想 | [`ClosureLabelMm1BirthDeathApi`](lean/Conjectures/Bsd/ClosureLabelMm1BirthDeathApi.lean) | 76 | 3 | `f4d630877` |
-| 458 | BSD 猜想 | [`ClosureLabelEntropyRateMarkovApi`](lean/Conjectures/Bsd/ClosureLabelEntropyRateMarkovApi.lean) | 76 | 3 | `9312e7de3` |
-| 459 | 哥德巴赫 | [`RoughShiftSidonOverlapBound`](lean/Conjectures/Goldbach/RoughShiftSidonOverlapBound.lean) | 76 | 0 | `fe93fb84b` |
-| 460 | MOLS(10) | [`CobaltWillowCertificate`](lean/Conjectures/MolsTen/CobaltWillowCertificate.lean) | 76 | 0 | `51e9f2865` |
-| 461 | BSD 猜想（反驳） | [`Refute07b41162db335725683e28cb`](lean/Conjectures/Cuts/Refute07b41162db335725683e28cb.lean) | 75 | 1 | `7cffbc64a` |
-| 462 | 哥德巴赫 | [`AtgRoughPrimePowers`](lean/Conjectures/Goldbach/AtgRoughPrimePowers.lean) | 75 | 0 | `5d2b8e4c7` |
-| 463 | MOLS(10) | [`IndigoPavilionCertificate`](lean/Conjectures/MolsTen/IndigoPavilionCertificate.lean) | 75 | 0 | `4b4886b5c` |
-| 464 | 函数域整体朗兰兹互反律与函子性 | [`DanusConnectedFramingOrbit`](lean/Conjectures/LanglandsBridges/DanusConnectedFramingOrbit.lean) | 75 | 0 | `0777dd625` |
-| 465 | 正方形有理距离点问题 | [`FourSupport`](lean/Conjectures/RationalDistanceSquare/FourSupport.lean) | 75 | 0 | `6d36a9efd` |
-| 466 | BSD 猜想 | [`ClosureHwLegalNoUniformCostDeltaRatio`](lean/Conjectures/Bsd/ClosureHwLegalNoUniformCostDeltaRatio.lean) | 74 | 4 | `16d46f3e1` |
-| 467 | 函数域整体朗兰兹互反律与函子性 | [`DanusInverseWeightsCubeGap`](lean/Conjectures/LanglandsBridges/DanusInverseWeightsCubeGap.lean) | 74 | 0 | `b300b558e` |
-| 468 | BSD 猜想 | [`PortRankBoundsShaRational`](lean/Conjectures/Bsd/PortRankBoundsShaRational.lean) | 73 | 0 | `fac6d3b8c` |
-| 469 | MOLS(10) | [`TwentiethTwentyFourthMomentTwoPairFiberRigidityCertificate`](lean/Conjectures/MolsTen/TwentiethTwentyFourthMomentTwoPairFiberRigidityCertificate.lean) | 73 | 0 | `8d05b043b` |
-| 470 | 函数域整体朗兰兹互反律与函子性 | [`DanusSiteCochainBasisLifts`](lean/Conjectures/LanglandsBridges/DanusSiteCochainBasisLifts.lean) | 73 | 0 | `d967b4ea5` |
-| 471 | 哥德巴赫 | [`ExplorepEZeroHeightCosine`](lean/Conjectures/Goldbach/ExplorepEZeroHeightCosine.lean) | 72 | 0 | `0fafbad80` |
-| 472 | 哥德巴赫 | [`RedMixedMissRigidity`](lean/Conjectures/Goldbach/RedMixedMissRigidity.lean) | 72 | 1 | `28aeaf929` |
-| 473 | BSD 猜想 | [`ClosureErParticlePin`](lean/Conjectures/Bsd/ClosureErParticlePin.lean) | 71 | 1 | `4cb5d7d3d` |
-| 474 | 函数域整体朗兰兹互反律与函子性 | [`DanusHistoryCoordinateFibres`](lean/Conjectures/LanglandsBridges/DanusHistoryCoordinateFibres.lean) | 71 | 0 | `8abf9366c` |
-| 475 | 函数域整体朗兰兹互反律与函子性 | [`DanusNegativeFlagBlocks`](lean/Conjectures/LanglandsBridges/DanusNegativeFlagBlocks.lean) | 71 | 0 | `4d0d7b363` |
-| 476 | 哥德巴赫 | [`SynthConreyKvMajorArcErrorDomination`](lean/Conjectures/Goldbach/SynthConreyKvMajorArcErrorDomination.lean) | 70 | 0 | `0beda7995` |
-| 477 | Erdős 问题 | [`E66PeriodicMeshBoundaryIncrement`](lean/Conjectures/Erdos/E66PeriodicMeshBoundaryIncrement.lean) | 70 | 0 | `a432d96a1` |
-| 478 | BSD 猜想 | [`LowerP277C07CrossingTheory`](lean/Conjectures/Bsd/LowerP277C07CrossingTheory.lean) | 69 | 3 | `6afd64a15` |
-| 479 | MOLS(10) | [`LatinRectangleLastRow`](lean/Conjectures/MolsTen/LatinRectangleLastRow.lean) | 69 | 0 | `4169dec47` |
-| 480 | 斯坦纳系 S(4,5,21) | [`IrregularPair`](lean/Conjectures/SteinerFourFiveTwentyOne/IrregularPair.lean) | 69 | 0 | `afe041d75` |
-| 481 | 正方形有理距离点问题 | [`FoldPlane`](lean/Conjectures/RationalDistanceSquare/FoldPlane.lean) | 69 | 0 | `2ebf6ffb6` |
-| 482 | 哥德巴赫 | [`BsdClosureRadcomSeedC08`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC08.lean) | 68 | 0 | `7b33c9c13` |
-| 483 | 广义拉马努金猜想 | [`TupleGlobalConjugacy`](lean/Conjectures/GeneralizedRamanujan/TupleGlobalConjugacy.lean) | 68 | 0 | `4e21c54a2` |
-| 484 | 函数域整体朗兰兹互反律与函子性 | [`DanusChevalleyWeightedAdjoint`](lean/Conjectures/LanglandsBridges/DanusChevalleyWeightedAdjoint.lean) | 68 | 0 | `8e50b3ead` |
-| 485 | 函数域整体朗兰兹互反律与函子性 | [`DanusHermitianMiddleFrame`](lean/Conjectures/LanglandsBridges/DanusHermitianMiddleFrame.lean) | 68 | 0 | `dc7cf39ef` |
-| 486 | 哥德巴赫 | [`Cond2WeightedVolume`](lean/Conjectures/Goldbach/Cond2WeightedVolume.lean) | 66 | 0 | `3572e5b62` |
-| 487 | MOLS(10) | [`EighteenthTwentySecondMomentTwoPairFiberRigidityCertificate`](lean/Conjectures/MolsTen/EighteenthTwentySecondMomentTwoPairFiberRigidityCertificate.lean) | 66 | 0 | `04a0f552e` |
-| 488 | EDGE-Public 项目群 | [`HcFiltrationCoordinateCharacterization`](lean/Conjectures/EdgePublic/HcFiltrationCoordinateCharacterization.lean) | 66 | 0 | `d03838689` |
-| 489 | 函数域整体朗兰兹互反律与函子性 | [`DanusCentralAxisCharacterProjector`](lean/Conjectures/LanglandsBridges/DanusCentralAxisCharacterProjector.lean) | 66 | 0 | `9805f930c` |
-| 490 | BSD 猜想 | [`ClosureHwWinRearEnergyConvex`](lean/Conjectures/Bsd/ClosureHwWinRearEnergyConvex.lean) | 65 | 1 | `2f77f5d12` |
-| 491 | 函数域整体朗兰兹互反律与函子性 | [`DanusE8FourthPowerSlice`](lean/Conjectures/LanglandsBridges/DanusE8FourthPowerSlice.lean) | 65 | 0 | `72f12fe9d` |
-| 492 | 哥德巴赫 | [`B33LargeMarkerCofactorExclusion`](lean/Conjectures/Goldbach/B33LargeMarkerCofactorExclusion.lean) | 65 | 0 | `88fab1cc7` |
-| 493 | 正方形有理距离点问题 | [`ParityProfile`](lean/Conjectures/RationalDistanceSquare/ParityProfile.lean) | 65 | 0 | `a2fec17fa` |
-| 494 | BSD 猜想 | [`ClosureC08CoreTrTrV2`](lean/Conjectures/Bsd/ClosureC08CoreTrTrV2.lean) | 64 | 2 | `9b75f7d2b` |
-| 495 | BSD 猜想 | [`ShaAvMxP281GlueMxTheory`](lean/Conjectures/Bsd/ShaAvMxP281GlueMxTheory.lean) | 64 | 4 | `71f6a21b4` |
-| 496 | 广义拉马努金猜想 | [`StandardDegreeRestoration`](lean/Conjectures/GeneralizedRamanujan/StandardDegreeRestoration.lean) | 64 | 1 | `054412847` |
-| 497 | 函数域整体朗兰兹互反律与函子性 | [`DanusContinuedResidueImage`](lean/Conjectures/LanglandsBridges/DanusContinuedResidueImage.lean) | 64 | 0 | `5026cd67d` |
-| 498 | 正方形有理距离点问题 | [`CornerContent`](lean/Conjectures/RationalDistanceSquare/CornerContent.lean) | 64 | 0 | `c2fb0d1de` |
-| 499 | BSD 猜想 | [`ClosureC08CoreTrMulV2`](lean/Conjectures/Bsd/ClosureC08CoreTrMulV2.lean) | 63 | 2 | `1dd4f4e9f` |
-| 500 | BSD 猜想 | [`ClosureC08CoreTrSupV2`](lean/Conjectures/Bsd/ClosureC08CoreTrSupV2.lean) | 63 | 2 | `5ae83454a` |
-| 501 | MOLS(10) | [`NineteenthTwentyNinthMomentTwoPairRigidityCertificate`](lean/Conjectures/MolsTen/NineteenthTwentyNinthMomentTwoPairRigidityCertificate.lean) | 63 | 0 | `26fae536e` |
-| 502 | 函数域整体朗兰兹互反律与函子性 | [`DanusMarkedDivisorFibre`](lean/Conjectures/LanglandsBridges/DanusMarkedDivisorFibre.lean) | 63 | 0 | `4645efba7` |
-| 503 | 哥德巴赫 | [`SynthBsgEnergyThresholdToSumsetCoverageDichotomy`](lean/Conjectures/Goldbach/SynthBsgEnergyThresholdToSumsetCoverageDichotomy.lean) | 62 | 0 | `d4f0e59a5` |
-| 504 | 哥德巴赫 | [`LiLiuMixedLocalSpectrum`](lean/Conjectures/Goldbach/LiLiuMixedLocalSpectrum.lean) | 62 | 0 | `4f79cd811` |
-| 505 | MOLS(10) | [`CloverSlateCertificate`](lean/Conjectures/MolsTen/CloverSlateCertificate.lean) | 62 | 0 | `cd4afe75f` |
-| 506 | 函数域整体朗兰兹互反律与函子性 | [`E8SupportedSecondaryNullReplacement`](lean/Conjectures/LanglandsBridges/E8SupportedSecondaryNullReplacement.lean) | 62 | 0 | `003f6975e` |
-| 507 | 函数域整体朗兰兹互反律与函子性 | [`DanusAnchorSpectrumGap`](lean/Conjectures/LanglandsBridges/DanusAnchorSpectrumGap.lean) | 62 | 0 | `055e2a736` |
-| 508 | 函数域整体朗兰兹互反律与函子性 | [`DanusGradedCyclicReduction`](lean/Conjectures/LanglandsBridges/DanusGradedCyclicReduction.lean) | 62 | 0 | `af1f40ac5` |
-| 509 | 函数域整体朗兰兹互反律与函子性 | [`DanusStalkTruncationNilpotence`](lean/Conjectures/LanglandsBridges/DanusStalkTruncationNilpotence.lean) | 62 | 0 | `f65bc2443` |
-| 510 | 哥德巴赫 | [`TinyPrimeVoidSmallSummandMinfacProduct`](lean/Conjectures/Goldbach/TinyPrimeVoidSmallSummandMinfacProduct.lean) | 62 | 0 | `c0c3e7064` |
-| 511 | BSD 猜想 | [`ShaAvStarMixtureEntry`](lean/Conjectures/Bsd/ShaAvStarMixtureEntry.lean) | 61 | 2 | `e4cadd719` |
-| 512 | Caccetta–Häggkvist 猜想 | [`DeletionContactDichotomy`](lean/Conjectures/CaccettaHaggkvist/DeletionContactDichotomy.lean) | 61 | 0 | `9d1e233ab` |
-| 513 | 函数域整体朗兰兹互反律与函子性 | [`DanusPrimarySandwich`](lean/Conjectures/LanglandsBridges/DanusPrimarySandwich.lean) | 61 | 0 | `7d6d11259` |
-| 514 | 函数域整体朗兰兹互反律与函子性 | [`DanusHomothetyTracePeriods`](lean/Conjectures/LanglandsBridges/DanusHomothetyTracePeriods.lean) | 61 | 0 | `0b17bad69` |
-| 515 | BSD 猜想 | [`WavebC15StageAssembly`](lean/Conjectures/Bsd/WavebC15StageAssembly.lean) | 60 | 1 | `169410115` |
-| 516 | BSD 猜想 | [`WavebMixHmatOnsetInnerInv`](lean/Conjectures/Bsd/WavebMixHmatOnsetInnerInv.lean) | 60 | 1 | `8ccbf0056` |
-| 517 | arXiv 论文开放猜想 | [`EvenBandBlockingPairCountingSkeleton`](lean/Conjectures/ArxivProblems/EvenBandBlockingPairCountingSkeleton.lean) | 60 | 0 | `9e0705844` |
-| 518 | BSD 猜想 | [`PortArithmeticRankbound`](lean/Conjectures/Bsd/PortArithmeticRankbound.lean) | 60 | 0 | `833ae3259` |
-| 519 | 广义拉马努金猜想 | [`CompactLocalIntegers`](lean/Conjectures/GeneralizedRamanujan/CompactLocalIntegers.lean) | 60 | 1 | `c73adc29a` |
-| 520 | 函数域整体朗兰兹互反律与函子性 | [`DanusCorootEnergyKernel`](lean/Conjectures/LanglandsBridges/DanusCorootEnergyKernel.lean) | 60 | 0 | `d8a857b07` |
-| 521 | 函数域整体朗兰兹互反律与函子性 | [`DanusAuxiliaryDualBasis`](lean/Conjectures/LanglandsBridges/DanusAuxiliaryDualBasis.lean) | 60 | 0 | `a464c5e2d` |
-| 522 | 函数域整体朗兰兹互反律与函子性 | [`DanusPrefixJetRecords`](lean/Conjectures/LanglandsBridges/DanusPrefixJetRecords.lean) | 60 | 0 | `d17b92a0c` |
-| 523 | 函数域整体朗兰兹互反律与函子性 | [`DanusStabilizerToralObstruction`](lean/Conjectures/LanglandsBridges/DanusStabilizerToralObstruction.lean) | 60 | 0 | `9acd842b4` |
-| 524 | 哥德巴赫 | [`FixedPrimitiveCoprimeRowSeparation`](lean/Conjectures/Goldbach/FixedPrimitiveCoprimeRowSeparation.lean) | 60 | 0 | `a15c57c73` |
-| 525 | 哥德巴赫 | [`B13InsideProductGcdWindow`](lean/Conjectures/Goldbach/B13InsideProductGcdWindow.lean) | 60 | 0 | `52ac29925` |
-| 526 | BSD 猜想 | [`MapIsoAddatorTotal`](lean/Conjectures/Bsd/MapIsoAddatorTotal.lean) | 59 | 1 | `10a8470ad` |
-| 527 | BSD 猜想 | [`LowerP277C07RawThm`](lean/Conjectures/Bsd/LowerP277C07RawThm.lean) | 59 | 1 | `66c728738` |
-| 528 | BSD 猜想 | [`ClosureHwEllSeparationSource`](lean/Conjectures/Bsd/ClosureHwEllSeparationSource.lean) | 59 | 2 | `f0856db1d` |
-| 529 | PCC/AH 与零点分析 | [`Ig01TailBound`](lean/Conjectures/TriangleLogSaving/Ig01TailBound.lean) | 59 | 0 | `733f72428` |
-| 530 | 函数域整体朗兰兹互反律与函子性 | [`DanusWildBlockTrace`](lean/Conjectures/LanglandsBridges/DanusWildBlockTrace.lean) | 59 | 0 | `ecbe84292` |
-| 531 | 函数域整体朗兰兹互反律与函子性 | [`DanusInertMiddleRootGroup`](lean/Conjectures/LanglandsBridges/DanusInertMiddleRootGroup.lean) | 59 | 0 | `4fdc914ba` |
-| 532 | 函数域整体朗兰兹互反律与函子性 | [`DanusDivisorDefectFiltration`](lean/Conjectures/LanglandsBridges/DanusDivisorDefectFiltration.lean) | 59 | 0 | `a961fe69e` |
-| 533 | 函数域整体朗兰兹互反律与函子性 | [`DanusPairedNilpotentChart`](lean/Conjectures/LanglandsBridges/DanusPairedNilpotentChart.lean) | 59 | 0 | `1fdbf2402` |
-| 534 | 函数域整体朗兰兹互反律与函子性 | [`DanusNormalChartClearedSaturation`](lean/Conjectures/LanglandsBridges/DanusNormalChartClearedSaturation.lean) | 59 | 0 | `7a9b35bf4` |
-| 535 | 正方形有理距离点问题 | [`QuarticContentFive`](lean/Conjectures/RationalDistanceSquare/QuarticContentFive.lean) | 59 | 0 | `1e198a69a` |
-| 536 | 哥德巴赫 | [`ExploreHalaszDaboussiMinorArcParityClosure`](lean/Conjectures/Goldbach/ExploreHalaszDaboussiMinorArcParityClosure.lean) | 58 | 0 | `4c6953239` |
-| 537 | BSD 猜想 | [`PortStripDeficitRankEleven`](lean/Conjectures/Bsd/PortStripDeficitRankEleven.lean) | 58 | 0 | `8124f4528` |
-| 538 | 函数域整体朗兰兹互反律与函子性 | [`DanusInertiaDeterminantCut`](lean/Conjectures/LanglandsBridges/DanusInertiaDeterminantCut.lean) | 58 | 0 | `ca0a0e16f` |
-| 539 | 函数域整体朗兰兹互反律与函子性 | [`DanusSupportedSquareHomotopy`](lean/Conjectures/LanglandsBridges/DanusSupportedSquareHomotopy.lean) | 58 | 0 | `e12d3ad0a` |
-| 540 | 函数域整体朗兰兹互反律与函子性 | [`DanusPlanePoleScaling`](lean/Conjectures/LanglandsBridges/DanusPlanePoleScaling.lean) | 58 | 0 | `629d789c5` |
-| 541 | 正方形有理距离点问题 | [`QuarticReturn`](lean/Conjectures/RationalDistanceSquare/QuarticReturn.lean) | 58 | 0 | `fa262da9f` |
-| 542 | BSD 猜想 | [`BridgeUpperErRadialDeficit`](lean/Conjectures/Bsd/BridgeUpperErRadialDeficit.lean) | 57 | 4 | `328e7bd6f` |
-| 543 | BSD 猜想 | [`ShaAvStarApproxTmul`](lean/Conjectures/Bsd/ShaAvStarApproxTmul.lean) | 57 | 5 | `a2aeea886` |
-| 544 | BSD 猜想 | [`ShaAvArenaEdgeSignCounts`](lean/Conjectures/Bsd/ShaAvArenaEdgeSignCounts.lean) | 57 | 3 | `774b665dd` |
-| 545 | MOLS(10) | [`MacwilliamsCharacterOrthogonality`](lean/Conjectures/MolsTen/MacwilliamsCharacterOrthogonality.lean) | 57 | 0 | `a1715254a` |
-| 546 | 哥德巴赫 | [`LiLiuCentralPositiveQuadraticFloor`](lean/Conjectures/Goldbach/LiLiuCentralPositiveQuadraticFloor.lean) | 57 | 0 | `e564206a2` |
-| 547 | 哥德巴赫 | [`ZpFactorGap`](lean/Conjectures/Goldbach/ZpFactorGap.lean) | 56 | 0 | `37ae35273` |
-| 548 | 哥德巴赫 | [`ExplorepGReciprocalHeight`](lean/Conjectures/Goldbach/ExplorepGReciprocalHeight.lean) | 56 | 0 | `1539b2b09` |
-| 549 | 哥德巴赫 | [`Cond2FiniteRankExpansion`](lean/Conjectures/Goldbach/Cond2FiniteRankExpansion.lean) | 56 | 0 | `3e1904370` |
-| 550 | MOLS(10) | [`LatinPartialTransversalHalf`](lean/Conjectures/MolsTen/LatinPartialTransversalHalf.lean) | 56 | 0 | `c92846ddb` |
-| 551 | BSD 猜想 | [`UpperEchoLaxOrder`](lean/Conjectures/Bsd/UpperEchoLaxOrder.lean) | 56 | 1 | `02fcc90f0` |
-| 552 | 广义拉马努金猜想 | [`LocalCoefficientCriterion`](lean/Conjectures/GeneralizedRamanujan/LocalCoefficientCriterion.lean) | 56 | 0 | `2c1d2c0d9` |
-| 553 | 广义拉马努金猜想 | [`SemisimpleTraceDetection`](lean/Conjectures/GeneralizedRamanujan/SemisimpleTraceDetection.lean) | 56 | 0 | `e409a1e97` |
-| 554 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicJetDerivative`](lean/Conjectures/LanglandsBridges/DanusCubicJetDerivative.lean) | 56 | 0 | `0040a89d0` |
-| 555 | 函数域整体朗兰兹互反律与函子性 | [`DanusOrthogonalCoevaluation`](lean/Conjectures/LanglandsBridges/DanusOrthogonalCoevaluation.lean) | 56 | 0 | `8ff8d3140` |
-| 556 | 函数域整体朗兰兹互反律与函子性 | [`DanusSchrodingerCentralKernel`](lean/Conjectures/LanglandsBridges/DanusSchrodingerCentralKernel.lean) | 56 | 0 | `d1fe85cee` |
-| 557 | 哥德巴赫 | [`ExploreVoronoiTotientDispersionRemainderBudget`](lean/Conjectures/Goldbach/ExploreVoronoiTotientDispersionRemainderBudget.lean) | 55 | 0 | `6de03be22` |
-| 558 | BSD 猜想 | [`ShaV3ArchTheory`](lean/Conjectures/Bsd/ShaV3ArchTheory.lean) | 55 | 1 | `bee88568a` |
-| 559 | BSD 猜想 | [`ClosureLabelKlLikelihoodApi`](lean/Conjectures/Bsd/ClosureLabelKlLikelihoodApi.lean) | 55 | 3 | `2a1742ed2` |
-| 560 | 中心手稿 | [`LarkspurMarjoramSpeedwell`](lean/Conjectures/CenterManuscripts/LarkspurMarjoramSpeedwell.lean) | 55 | 0 | `19c96a290` |
-| 561 | 函数域整体朗兰兹互反律与函子性 | [`DanusThirdOrderOrbitAlgebra`](lean/Conjectures/LanglandsBridges/DanusThirdOrderOrbitAlgebra.lean) | 55 | 0 | `96736047a` |
-| 562 | 函数域整体朗兰兹互反律与函子性 | [`DanusReverseFlagSplitting`](lean/Conjectures/LanglandsBridges/DanusReverseFlagSplitting.lean) | 55 | 0 | `79928dbb8` |
-| 563 | 函数域整体朗兰兹互反律与函子性 | [`DanusMarkedDivisorMultiplicity`](lean/Conjectures/LanglandsBridges/DanusMarkedDivisorMultiplicity.lean) | 55 | 0 | `977152de4` |
-| 564 | 函数域整体朗兰兹互反律与函子性 | [`DanusEqualPairLatticeCut`](lean/Conjectures/LanglandsBridges/DanusEqualPairLatticeCut.lean) | 55 | 0 | `a81ebf6b8` |
-| 565 | 函数域整体朗兰兹互反律与函子性 | [`DanusOddCoefficientIdeal`](lean/Conjectures/LanglandsBridges/DanusOddCoefficientIdeal.lean) | 55 | 0 | `17610167a` |
-| 566 | 哥德巴赫 | [`Cond2TiedPrefixes`](lean/Conjectures/Goldbach/Cond2TiedPrefixes.lean) | 54 | 0 | `4f79ddc65` |
-| 567 | MOLS(10) | [`WhistPartnerRoundCount`](lean/Conjectures/MolsTen/WhistPartnerRoundCount.lean) | 54 | 0 | `abe1a469a` |
-| 568 | 哥德巴赫 | [`JointshiftCheapDensityCap`](lean/Conjectures/Goldbach/JointshiftCheapDensityCap.lean) | 54 | 1 | `78c40e847` |
-| 569 | MOLS(10) | [`TwelveMomentSinglePairRigidityCertificate`](lean/Conjectures/MolsTen/TwelveMomentSinglePairRigidityCertificate.lean) | 54 | 0 | `f59151cb1` |
-| 570 | 函数域整体朗兰兹互反律与函子性 | [`DanusCentralIsogenyCommutator`](lean/Conjectures/LanglandsBridges/DanusCentralIsogenyCommutator.lean) | 54 | 0 | `2901687fd` |
-| 571 | 函数域整体朗兰兹互反律与函子性 | [`DanusFrameSquarePoles`](lean/Conjectures/LanglandsBridges/DanusFrameSquarePoles.lean) | 54 | 0 | `d76fa3578` |
-| 572 | 正方形有理距离点问题 | [`CrossedFactors`](lean/Conjectures/RationalDistanceSquare/CrossedFactors.lean) | 54 | 0 | `a785a865a` |
-| 573 | 哥德巴赫 | [`ExplorePrimorialReflectionSievedGoldbachClosure`](lean/Conjectures/Goldbach/ExplorePrimorialReflectionSievedGoldbachClosure.lean) | 53 | 0 | `2c64ceeda` |
-| 574 | 哥德巴赫 | [`Cond2ColumnMoment`](lean/Conjectures/Goldbach/Cond2ColumnMoment.lean) | 53 | 0 | `a64526be9` |
-| 575 | 中心手稿 | [`QuarticNormObstruction`](lean/Conjectures/CenterManuscripts/QuarticNormObstruction.lean) | 53 | 0 | `62fe23247` |
-| 576 | 斯坦纳系 S(4,5,21) | [`PairResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/PairResidualCertificate.lean) | 53 | 0 | `9b851fa40` |
-| 577 | BSD 猜想 | [`PortRadcomTwentythreeCoefficient`](lean/Conjectures/Bsd/PortRadcomTwentythreeCoefficient.lean) | 53 | 0 | `2556e9168` |
-| 578 | BSD 猜想 | [`PortRadcomSixtyCoefficient`](lean/Conjectures/Bsd/PortRadcomSixtyCoefficient.lean) | 53 | 0 | `125b1266a` |
-| 579 | BSD 猜想 | [`PortRadcomOnehundredtwelveCoefficient`](lean/Conjectures/Bsd/PortRadcomOnehundredtwelveCoefficient.lean) | 53 | 0 | `4ed9b5649` |
-| 580 | BSD 猜想 | [`PortRadcomOnehundredeighteenCoefficient`](lean/Conjectures/Bsd/PortRadcomOnehundredeighteenCoefficient.lean) | 53 | 0 | `e3eee1586` |
-| 581 | BSD 猜想 | [`PortRadcomOnehundredsixtyfourCoefficient`](lean/Conjectures/Bsd/PortRadcomOnehundredsixtyfourCoefficient.lean) | 53 | 0 | `6bc4ed66b` |
-| 582 | BSD 猜想 | [`PortRadcomOnehundredninetyfiveCoefficient`](lean/Conjectures/Bsd/PortRadcomOnehundredninetyfiveCoefficient.lean) | 53 | 0 | `13689d382` |
-| 583 | BSD 猜想 | [`PortRadcomTwohundredsevenCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredsevenCoefficient.lean) | 53 | 0 | `de9940311` |
-| 584 | BSD 猜想 | [`PortRadcomTwohundredtwentyfourCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredtwentyfourCoefficient.lean) | 53 | 0 | `52d57aaa0` |
-| 585 | 广义拉马努金猜想 | [`FrobeniusLiftTransport`](lean/Conjectures/GeneralizedRamanujan/FrobeniusLiftTransport.lean) | 53 | 0 | `0c6d90f29` |
-| 586 | BSD 猜想 | [`PortRadcomTwohundredtwentyeightCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredtwentyeightCoefficient.lean) | 53 | 0 | `30d122e34` |
-| 587 | BSD 猜想 | [`PortRadcomTwohundredfiftyeightCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredfiftyeightCoefficient.lean) | 53 | 0 | `27fcee648` |
-| 588 | BSD 猜想 | [`PortRadcomTwohundredsixtyfourCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredsixtyfourCoefficient.lean) | 53 | 0 | `32c63100a` |
-| 589 | 函数域整体朗兰兹互反律与函子性 | [`DanusTruncatedWeightInvertibility`](lean/Conjectures/LanglandsBridges/DanusTruncatedWeightInvertibility.lean) | 53 | 0 | `cc15ee17e` |
-| 590 | 函数域整体朗兰兹互反律与函子性 | [`DanusSmoothDenseIrreducibility`](lean/Conjectures/LanglandsBridges/DanusSmoothDenseIrreducibility.lean) | 53 | 0 | `2196fb532` |
-| 591 | 函数域整体朗兰兹互反律与函子性 | [`DanusFlagRegularSection`](lean/Conjectures/LanglandsBridges/DanusFlagRegularSection.lean) | 53 | 0 | `a2dbe337f` |
-| 592 | 哥德巴赫 | [`ExploreSelbergQuadraticFormDiagonalizationMinimum`](lean/Conjectures/Goldbach/ExploreSelbergQuadraticFormDiagonalizationMinimum.lean) | 52 | 0 | `ea533021a` |
-| 593 | 哥德巴赫 | [`LiLiuRampTransfer`](lean/Conjectures/Goldbach/LiLiuRampTransfer.lean) | 52 | 0 | `0954aba83` |
-| 594 | BSD 猜想 | [`ShaAvStarEuclideanVarignon`](lean/Conjectures/Bsd/ShaAvStarEuclideanVarignon.lean) | 52 | 3 | `325f6ef59` |
-| 595 | 函数域整体朗兰兹互反律与函子性 | [`DanusSphericalTangentKernel`](lean/Conjectures/LanglandsBridges/DanusSphericalTangentKernel.lean) | 52 | 0 | `10ee72d35` |
-| 596 | 哥德巴赫 | [`PrimeLagShiftedEvenTargetSeparation`](lean/Conjectures/Goldbach/PrimeLagShiftedEvenTargetSeparation.lean) | 52 | 0 | `0e3032f02` |
-| 597 | 正方形有理距离点问题 | [`PrimeBlock`](lean/Conjectures/RationalDistanceSquare/PrimeBlock.lean) | 52 | 0 | `9b0463868` |
-| 598 | BSD 猜想 | [`LowerP277C07RebaseTheory`](lean/Conjectures/Bsd/LowerP277C07RebaseTheory.lean) | 51 | 3 | `5dbc968b6` |
-| 599 | BSD 猜想 | [`ShaAvStarComparisonTmul`](lean/Conjectures/Bsd/ShaAvStarComparisonTmul.lean) | 51 | 3 | `a69febdf9` |
-| 600 | 哥德巴赫 | [`ParityDyadicWindowCongruenceAndPrimepow`](lean/Conjectures/Goldbach/ParityDyadicWindowCongruenceAndPrimepow.lean) | 51 | 0 | `b19a70be7` |
-| 601 | MOLS(10) | [`QuartzMeadowCertificate`](lean/Conjectures/MolsTen/QuartzMeadowCertificate.lean) | 51 | 0 | `cfc7ff42d` |
-| 602 | 函数域整体朗兰兹互反律与函子性 | [`DanusHighestStalkRestriction`](lean/Conjectures/LanglandsBridges/DanusHighestStalkRestriction.lean) | 51 | 0 | `8916a29c5` |
-| 603 | 正方形有理距离点问题 | [`EdgeProduct`](lean/Conjectures/RationalDistanceSquare/EdgeProduct.lean) | 51 | 0 | `0c840b457` |
-| 604 | 哥德巴赫 | [`AtgKernelSections`](lean/Conjectures/Goldbach/AtgKernelSections.lean) | 50 | 0 | `a8721b923` |
-| 605 | BSD 猜想 | [`ClosureVmarkAxesClosed`](lean/Conjectures/Bsd/ClosureVmarkAxesClosed.lean) | 50 | 1 | `3f09b291d` |
-| 606 | 哥德巴赫 | [`SurplusAffinePhase`](lean/Conjectures/Goldbach/SurplusAffinePhase.lean) | 50 | 0 | `b09fe1018` |
-| 607 | BSD 猜想 | [`PortStrongWeakRational`](lean/Conjectures/Bsd/PortStrongWeakRational.lean) | 50 | 0 | `5bd075278` |
-| 608 | 函数域整体朗兰兹互反律与函子性 | [`E8HyperplaneSquareAndSupportedLift`](lean/Conjectures/LanglandsBridges/E8HyperplaneSquareAndSupportedLift.lean) | 50 | 0 | `4cfe401f2` |
-| 609 | 函数域整体朗兰兹互反律与函子性 | [`DanusRibbonDeterminantPrecision`](lean/Conjectures/LanglandsBridges/DanusRibbonDeterminantPrecision.lean) | 50 | 0 | `281e58879` |
-| 610 | 正方形有理距离点问题 | [`ThreeProfile`](lean/Conjectures/RationalDistanceSquare/ThreeProfile.lean) | 50 | 0 | `4e35d9a41` |
-| 611 | 正方形有理距离点问题 | [`NearDivisors`](lean/Conjectures/RationalDistanceSquare/NearDivisors.lean) | 50 | 0 | `b4e1fc8d4` |
-| 612 | 正方形有理距离点问题 | [`CornerPrimeTest`](lean/Conjectures/RationalDistanceSquare/CornerPrimeTest.lean) | 50 | 0 | `0424e4b36` |
-| 613 | 哥德巴赫 | [`ExplorepGFactorExit`](lean/Conjectures/Goldbach/ExplorepGFactorExit.lean) | 49 | 0 | `c9618d41d` |
-| 614 | BSD 猜想 | [`ShaAvStarComparisonZeroRight`](lean/Conjectures/Bsd/ShaAvStarComparisonZeroRight.lean) | 49 | 2 | `41d0c8115` |
-| 615 | 函数域整体朗兰兹互反律与函子性 | [`DanusSecondNormPolar`](lean/Conjectures/LanglandsBridges/DanusSecondNormPolar.lean) | 49 | 0 | `4edefbd81` |
-| 616 | 函数域整体朗兰兹互反律与函子性 | [`DanusDominantCorootBound`](lean/Conjectures/LanglandsBridges/DanusDominantCorootBound.lean) | 49 | 0 | `92d88259b` |
-| 617 | 函数域整体朗兰兹互反律与函子性 | [`DanusHeightHilbertProduct`](lean/Conjectures/LanglandsBridges/DanusHeightHilbertProduct.lean) | 49 | 0 | `2881d79ce` |
-| 618 | 函数域整体朗兰兹互反律与函子性 | [`DanusEnvelopeLevelSurjection`](lean/Conjectures/LanglandsBridges/DanusEnvelopeLevelSurjection.lean) | 49 | 0 | `75049e705` |
-| 619 | 函数域整体朗兰兹互反律与函子性 | [`DanusDeckPathDescent`](lean/Conjectures/LanglandsBridges/DanusDeckPathDescent.lean) | 49 | 0 | `25d95cfc5` |
-| 620 | 函数域整体朗兰兹互反律与函子性 | [`DanusAdjointWindowRank`](lean/Conjectures/LanglandsBridges/DanusAdjointWindowRank.lean) | 49 | 0 | `9f7a74725` |
-| 621 | 哥德巴赫 | [`PiCutOptimum`](lean/Conjectures/Goldbach/PiCutOptimum.lean) | 49 | 0 | `af8662104` |
-| 622 | 哥德巴赫 | [`BsdClosureRadcomEnergyFclosed`](lean/Conjectures/Goldbach/BsdClosureRadcomEnergyFclosed.lean) | 48 | 0 | `b0a667087` |
-| 623 | 中心手稿 | [`CubicProjectiveCandidates`](lean/Conjectures/CenterManuscripts/CubicProjectiveCandidates.lean) | 48 | 0 | `c6f12790b` |
-| 624 | BSD 猜想 | [`ClosureHwJointFiveReduced`](lean/Conjectures/Bsd/ClosureHwJointFiveReduced.lean) | 48 | 4 | `d10eff331` |
-| 625 | 广义拉马努金猜想 | [`SemisimpleTripleLift`](lean/Conjectures/GeneralizedRamanujan/SemisimpleTripleLift.lean) | 48 | 0 | `298dc01da` |
-| 626 | 广义拉马努金猜想 | [`SpanningActionDescent`](lean/Conjectures/GeneralizedRamanujan/SpanningActionDescent.lean) | 48 | 0 | `99802c099` |
-| 627 | 中心手稿 | [`BrackenHeatherCombe`](lean/Conjectures/CenterManuscripts/BrackenHeatherCombe.lean) | 48 | 0 | `fd8c22d4d` |
-| 628 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicWeightHessian`](lean/Conjectures/LanglandsBridges/DanusCubicWeightHessian.lean) | 48 | 0 | `8a62df29a` |
-| 629 | 函数域整体朗兰兹互反律与函子性 | [`DanusJordanGraphShear`](lean/Conjectures/LanglandsBridges/DanusJordanGraphShear.lean) | 48 | 0 | `69708e0ab` |
-| 630 | 函数域整体朗兰兹互反律与函子性 | [`DanusRelativeWeylIntegrality`](lean/Conjectures/LanglandsBridges/DanusRelativeWeylIntegrality.lean) | 48 | 0 | `75d74cb69` |
-| 631 | BSD 猜想 | [`ClosureC08OrbitLeIffV2`](lean/Conjectures/Bsd/ClosureC08OrbitLeIffV2.lean) | 47 | 2 | `2c39a766c` |
-| 632 | 哥德巴赫 | [`Cond2ExteriorKernel`](lean/Conjectures/Goldbach/Cond2ExteriorKernel.lean) | 47 | 0 | `12c876c83` |
-| 633 | 中心手稿 | [`HighResidueMapUnique`](lean/Conjectures/CenterManuscripts/HighResidueMapUnique.lean) | 47 | 0 | `5a473a0ff` |
-| 634 | BSD 猜想 | [`ClosureVmarkShorteningDetect`](lean/Conjectures/Bsd/ClosureVmarkShorteningDetect.lean) | 47 | 1 | `89993fb7c` |
-| 635 | BSD 猜想 | [`LowerC15StageAtGlueV2`](lean/Conjectures/Bsd/LowerC15StageAtGlueV2.lean) | 47 | 2 | `af2ec2bdb` |
-| 636 | 广义拉马努金猜想 | [`TangentConjugation`](lean/Conjectures/GeneralizedRamanujan/TangentConjugation.lean) | 47 | 0 | `bc7213116` |
-| 637 | MOLS(10) | [`CedarCompassCertificate`](lean/Conjectures/MolsTen/CedarCompassCertificate.lean) | 47 | 0 | `48fb6a161` |
-| 638 | 函数域整体朗兰兹互反律与函子性 | [`DanusGeometricFiniteImage`](lean/Conjectures/LanglandsBridges/DanusGeometricFiniteImage.lean) | 47 | 0 | `658f94e20` |
-| 639 | 函数域整体朗兰兹互反律与函子性 | [`DanusZeroSlopePolynomialBound`](lean/Conjectures/LanglandsBridges/DanusZeroSlopePolynomialBound.lean) | 47 | 0 | `05dd4da00` |
-| 640 | 函数域整体朗兰兹互反律与函子性 | [`DanusExceptionalQuadricNormalization`](lean/Conjectures/LanglandsBridges/DanusExceptionalQuadricNormalization.lean) | 47 | 0 | `6579272fa` |
-| 641 | 函数域整体朗兰兹互反律与函子性 | [`DanusCentralGraphFibreProduct`](lean/Conjectures/LanglandsBridges/DanusCentralGraphFibreProduct.lean) | 47 | 0 | `6a05a6c09` |
-| 642 | 函数域整体朗兰兹互反律与函子性 | [`DanusSocleTestSaturation`](lean/Conjectures/LanglandsBridges/DanusSocleTestSaturation.lean) | 47 | 0 | `4ec8692e6` |
-| 643 | 哥德巴赫 | [`SynthB48BktMinkowskiHurwitzModularGate`](lean/Conjectures/Goldbach/SynthB48BktMinkowskiHurwitzModularGate.lean) | 46 | 0 | `90400f55b` |
-| 644 | BSD 猜想 | [`ClosureEctowerRenwidthStandardRenOn`](lean/Conjectures/Bsd/ClosureEctowerRenwidthStandardRenOn.lean) | 46 | 1 | `601ec6357` |
-| 645 | BSD 猜想 | [`ShaAvStarApproxPerturb`](lean/Conjectures/Bsd/ShaAvStarApproxPerturb.lean) | 46 | 5 | `ef1946bf5` |
-| 646 | 哥德巴赫 | [`SurplusAffineSplit`](lean/Conjectures/Goldbach/SurplusAffineSplit.lean) | 46 | 0 | `50768a4f8` |
-| 647 | 中心手稿 | [`AconiteBryonyCatmint`](lean/Conjectures/CenterManuscripts/AconiteBryonyCatmint.lean) | 46 | 0 | `108c9d8d8` |
-| 648 | EDGE-Public 项目群 | [`HcFiltrationInversePreservation`](lean/Conjectures/EdgePublic/HcFiltrationInversePreservation.lean) | 46 | 0 | `71bf89eef` |
-| 649 | 函数域整体朗兰兹互反律与函子性 | [`DanusSubgroupIdealStabilizer`](lean/Conjectures/LanglandsBridges/DanusSubgroupIdealStabilizer.lean) | 46 | 0 | `8358ac09c` |
-| 650 | 函数域整体朗兰兹互反律与函子性 | [`DanusGroupedDegreeFactors`](lean/Conjectures/LanglandsBridges/DanusGroupedDegreeFactors.lean) | 46 | 1 | `f9759e836` |
-| 651 | 函数域整体朗兰兹互反律与函子性 | [`DanusTwoPointLiftEquivalence`](lean/Conjectures/LanglandsBridges/DanusTwoPointLiftEquivalence.lean) | 46 | 0 | `4db0358dd` |
-| 652 | 斯坦纳系 S(4,5,21) | [`LinkInternalWitness`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkInternalWitness.lean) | 46 | 0 | `9f25e1ac7` |
-| 653 | 正方形有理距离点问题 | [`TwentyFourLegs`](lean/Conjectures/RationalDistanceSquare/TwentyFourLegs.lean) | 46 | 0 | `127309fc6` |
-| 654 | 中心手稿 | [`SurfaceDegreeDescent`](lean/Conjectures/CenterManuscripts/SurfaceDegreeDescent.lean) | 45 | 1 | `2304375e4` |
-| 655 | MOLS(10) | [`DataProcessingKlAggregation`](lean/Conjectures/MolsTen/DataProcessingKlAggregation.lean) | 45 | 0 | `c2ef2bcac` |
-| 656 | 函数域整体朗兰兹互反律与函子性 | [`DanusGraphKernelRotation`](lean/Conjectures/LanglandsBridges/DanusGraphKernelRotation.lean) | 45 | 0 | `b3300c48a` |
-| 657 | 函数域整体朗兰兹互反律与函子性 | [`DanusPrincipalGradingCentralizer`](lean/Conjectures/LanglandsBridges/DanusPrincipalGradingCentralizer.lean) | 45 | 0 | `afef7a274` |
-| 658 | 函数域整体朗兰兹互反律与函子性 | [`DanusEndpointAnnihilatorExponent`](lean/Conjectures/LanglandsBridges/DanusEndpointAnnihilatorExponent.lean) | 45 | 0 | `5a0840c19` |
-| 659 | 斯坦纳系 S(4,5,21) | [`LinkThirdTriple`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkThirdTriple.lean) | 45 | 0 | `cf4800850` |
-| 660 | 正方形有理距离点问题 | [`CoveredPrimes`](lean/Conjectures/RationalDistanceSquare/CoveredPrimes.lean) | 45 | 0 | `4a752aef4` |
-| 661 | BSD 猜想 | [`PatchUpperV2DownFinishAndUpperChain`](lean/Conjectures/Bsd/PatchUpperV2DownFinishAndUpperChain.lean) | 44 | 8 | `c81a7b5b2` |
-| 662 | 3n+1（考拉兹）猜想 | [`SyracuseThirtySevenClassSplit`](lean/Conjectures/Collatz/SyracuseThirtySevenClassSplit.lean) | 44 | 0 | `fc2037551` |
-| 663 | BSD 猜想 | [`ClosureHwSImageSource`](lean/Conjectures/Bsd/ClosureHwSImageSource.lean) | 44 | 2 | `1bef04162` |
-| 664 | 广义拉马努金猜想 | [`DifferentialVanishingFamily`](lean/Conjectures/GeneralizedRamanujan/DifferentialVanishingFamily.lean) | 44 | 0 | `23fa35d53` |
-| 665 | 函数域整体朗兰兹互反律与函子性 | [`DanusLeviErasureCriterion`](lean/Conjectures/LanglandsBridges/DanusLeviErasureCriterion.lean) | 44 | 0 | `da39ad460` |
-| 666 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicLoopCosetFibre`](lean/Conjectures/LanglandsBridges/DanusCubicLoopCosetFibre.lean) | 44 | 0 | `cc1a7760f` |
-| 667 | 函数域整体朗兰兹互反律与函子性 | [`DanusCotangentTraceInvariant`](lean/Conjectures/LanglandsBridges/DanusCotangentTraceInvariant.lean) | 44 | 0 | `010b57073` |
-| 668 | 函数域整体朗兰兹互反律与函子性 | [`DanusDoublePoleDualTest`](lean/Conjectures/LanglandsBridges/DanusDoublePoleDualTest.lean) | 44 | 0 | `84b94f5de` |
-| 669 | 斯坦纳系 S(4,5,21) | [`LinkNoClosedPair`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkNoClosedPair.lean) | 44 | 0 | `738387cf8` |
-| 670 | Erdős 问题 | [`Hgt2ShiftMoment`](lean/Conjectures/Erdos/Hgt2ShiftMoment.lean) | 43 | 0 | `9805c58c9` |
-| 671 | 孤独跑者 | [`NineRunnerBoundedRatioCase`](lean/Conjectures/LonelyRunner/NineRunnerBoundedRatioCase.lean) | 43 | 0 | `b29c3c93f` |
-| 672 | BSD 猜想 | [`ClosureVmarkTransferPromoRightShard2InflateRetainDual`](lean/Conjectures/Bsd/ClosureVmarkTransferPromoRightShard2InflateRetainDual.lean) | 43 | 2 | `5afed6ae0` |
-| 673 | 广义拉马努金猜想 | [`FiniteCharacterSeparation`](lean/Conjectures/GeneralizedRamanujan/FiniteCharacterSeparation.lean) | 43 | 0 | `f7e9bcf44` |
-| 674 | 函数域整体朗兰兹互反律与函子性 | [`DanusCellMultiplierTranslation`](lean/Conjectures/LanglandsBridges/DanusCellMultiplierTranslation.lean) | 43 | 0 | `bf6c1da11` |
-| 675 | 函数域整体朗兰兹互反律与函子性 | [`DanusCompactScalarImageFactor`](lean/Conjectures/LanglandsBridges/DanusCompactScalarImageFactor.lean) | 43 | 0 | `2aaecdab9` |
-| 676 | BSD 猜想 | [`UpperSsPasBoardPackV2`](lean/Conjectures/Bsd/UpperSsPasBoardPackV2.lean) | 42 | 1 | `aa4b04d87` |
-| 677 | 广义拉马努金猜想 | [`WhittakerTensorDescent`](lean/Conjectures/GeneralizedRamanujan/WhittakerTensorDescent.lean) | 42 | 0 | `2a6dd91c3` |
-| 678 | 中心手稿 | [`BonesetGoldenrodSkullcap`](lean/Conjectures/CenterManuscripts/BonesetGoldenrodSkullcap.lean) | 42 | 0 | `1e2ab2e7a` |
-| 679 | 函数域整体朗兰兹互反律与函子性 | [`DanusTrialityCorootFrames`](lean/Conjectures/LanglandsBridges/DanusTrialityCorootFrames.lean) | 42 | 0 | `020317aae` |
-| 680 | 函数域整体朗兰兹互反律与函子性 | [`DanusHighestCorootFrameJet`](lean/Conjectures/LanglandsBridges/DanusHighestCorootFrameJet.lean) | 42 | 0 | `e9c6ce7e9` |
-| 681 | 函数域整体朗兰兹互反律与函子性 | [`DanusLeadingHeckeVector`](lean/Conjectures/LanglandsBridges/DanusLeadingHeckeVector.lean) | 42 | 0 | `2ef7f1883` |
-| 682 | 函数域整体朗兰兹互反律与函子性 | [`DanusUnitaryTraceOneLift`](lean/Conjectures/LanglandsBridges/DanusUnitaryTraceOneLift.lean) | 42 | 0 | `5a15e6d11` |
-| 683 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicChartParametrization`](lean/Conjectures/LanglandsBridges/DanusCubicChartParametrization.lean) | 42 | 0 | `acdc1ccfa` |
-| 684 | 正方形有理距离点问题 | [`CornerCommonPrime`](lean/Conjectures/RationalDistanceSquare/CornerCommonPrime.lean) | 42 | 0 | `d6dd2e1a5` |
-| 685 | 哥德巴赫 | [`BsdClosureRadcomSeedC02Book`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC02Book.lean) | 41 | 0 | `b02209cdf` |
-| 686 | BSD 猜想 | [`ShaAvArenaEdgeSignDecomposition`](lean/Conjectures/Bsd/ShaAvArenaEdgeSignDecomposition.lean) | 41 | 3 | `b8a9cf225` |
-| 687 | BSD 猜想 | [`ShaAvArenaEdgeHadamard`](lean/Conjectures/Bsd/ShaAvArenaEdgeHadamard.lean) | 41 | 3 | `91c6c67ff` |
-| 688 | 函数域整体朗兰兹互反律与函子性 | [`DanusLeviIdealInvariants`](lean/Conjectures/LanglandsBridges/DanusLeviIdealInvariants.lean) | 41 | 0 | `874d638e0` |
-| 689 | 函数域整体朗兰兹互反律与函子性 | [`DanusMinusculeCentralSpan`](lean/Conjectures/LanglandsBridges/DanusMinusculeCentralSpan.lean) | 41 | 0 | `bc8cb9199` |
-| 690 | 函数域整体朗兰兹互反律与函子性 | [`DanusPathCentroid`](lean/Conjectures/LanglandsBridges/DanusPathCentroid.lean) | 41 | 0 | `834ce83b8` |
-| 691 | 哥德巴赫 | [`B23LongStepCapBelowTarget`](lean/Conjectures/Goldbach/B23LongStepCapBelowTarget.lean) | 41 | 0 | `352898c5d` |
-| 692 | 哥德巴赫 | [`ExploreSidonSetMinimalAdditiveEnergyCharacterization`](lean/Conjectures/Goldbach/ExploreSidonSetMinimalAdditiveEnergyCharacterization.lean) | 40 | 0 | `07ced41c7` |
-| 693 | MOLS(10) | [`OrthogonalMateTransversalIff`](lean/Conjectures/MolsTen/OrthogonalMateTransversalIff.lean) | 40 | 0 | `010d14b95` |
-| 694 | 3n+1（考拉兹）猜想 | [`EscapeEntropyRoot`](lean/Conjectures/Collatz/EscapeEntropyRoot.lean) | 40 | 0 | `eab9dacef` |
-| 695 | 经典论文开放问题 | [`MarkelDistinctExistsProperNontrivialSubgroup`](lean/Conjectures/PaperProblems/MarkelDistinctExistsProperNontrivialSubgroup.lean) | 40 | 0 | `d9b7f38c7` |
-| 696 | MOLS(10) | [`LatinRectangleHallCondition`](lean/Conjectures/MolsTen/LatinRectangleHallCondition.lean) | 40 | 0 | `a13e4ad5a` |
-| 697 | BSD 猜想 | [`ShaAvStarEuclideanStewartSegment`](lean/Conjectures/Bsd/ShaAvStarEuclideanStewartSegment.lean) | 40 | 3 | `5702c31c0` |
-| 698 | MOLS(10) | [`HilbertDoubleSumBound`](lean/Conjectures/MolsTen/HilbertDoubleSumBound.lean) | 40 | 0 | `e83f78f6d` |
-| 699 | 广义拉马努金猜想 | [`TruncatedRootCoordinates`](lean/Conjectures/GeneralizedRamanujan/TruncatedRootCoordinates.lean) | 40 | 0 | `8e85994ca` |
-| 700 | 函数域整体朗兰兹互反律与函子性 | [`DanusComplementaryDivisorTangent`](lean/Conjectures/LanglandsBridges/DanusComplementaryDivisorTangent.lean) | 40 | 0 | `a4271ae4e` |
-| 701 | 函数域整体朗兰兹互反律与函子性 | [`DanusProductPoleBidegrees`](lean/Conjectures/LanglandsBridges/DanusProductPoleBidegrees.lean) | 40 | 0 | `0d42e529a` |
-| 702 | 哥德巴赫 | [`LiLiuWindowSignedPointwiseSpectralSplit`](lean/Conjectures/Goldbach/LiLiuWindowSignedPointwiseSpectralSplit.lean) | 40 | 0 | `017b51046` |
-| 703 | BSD 猜想 | [`ClosureHwFlatsPressDiag`](lean/Conjectures/Bsd/ClosureHwFlatsPressDiag.lean) | 39 | 1 | `af4bf7d29` |
-| 704 | BSD 猜想 | [`UpperEchoTwinsEquiv`](lean/Conjectures/Bsd/UpperEchoTwinsEquiv.lean) | 39 | 1 | `6911e9bca` |
-| 705 | 广义拉马努金猜想 | [`AffineFiberOrigin`](lean/Conjectures/GeneralizedRamanujan/AffineFiberOrigin.lean) | 39 | 0 | `fc7bcb276` |
-| 706 | 函数域整体朗兰兹互反律与函子性 | [`DanusSelfAdjointRoot`](lean/Conjectures/LanglandsBridges/DanusSelfAdjointRoot.lean) | 39 | 0 | `520e1ae2f` |
-| 707 | 函数域整体朗兰兹互反律与函子性 | [`DanusRationalFrameKernel`](lean/Conjectures/LanglandsBridges/DanusRationalFrameKernel.lean) | 39 | 0 | `72eb3c931` |
-| 708 | 函数域整体朗兰兹互反律与函子性 | [`DanusNormalMarkedTranslation`](lean/Conjectures/LanglandsBridges/DanusNormalMarkedTranslation.lean) | 39 | 0 | `40e7b8414` |
-| 709 | 哥德巴赫 | [`ParityZmodInvolutionPolarization`](lean/Conjectures/Goldbach/ParityZmodInvolutionPolarization.lean) | 38 | 0 | `b87354914` |
-| 710 | 经典论文开放问题 | [`MarkelDistinctOrderGeSix`](lean/Conjectures/PaperProblems/MarkelDistinctOrderGeSix.lean) | 38 | 0 | `31a8f9693` |
-| 711 | 哥德巴赫 | [`SurplusAffineMarks`](lean/Conjectures/Goldbach/SurplusAffineMarks.lean) | 38 | 0 | `195795242` |
-| 712 | 广义拉马努金猜想 | [`FaithfulBlockRetwist`](lean/Conjectures/GeneralizedRamanujan/FaithfulBlockRetwist.lean) | 38 | 1 | `30c4f4c34` |
-| 713 | 函数域整体朗兰兹互反律与函子性 | [`DanusInvariantQuotientDescent`](lean/Conjectures/LanglandsBridges/DanusInvariantQuotientDescent.lean) | 38 | 0 | `d25cb2a5e` |
-| 714 | BSD 猜想 | [`ClosureHwSStepCoverFinite`](lean/Conjectures/Bsd/ClosureHwSStepCoverFinite.lean) | 37 | 1 | `53f4281c4` |
-| 715 | MOLS(10) | [`HuffmanKraftExpectedLengthBound`](lean/Conjectures/MolsTen/HuffmanKraftExpectedLengthBound.lean) | 37 | 0 | `12a885184` |
-| 716 | 正方形有理距离点问题 | [`NormalizeResidues`](lean/Conjectures/RationalDistanceSquare/NormalizeResidues.lean) | 37 | 0 | `cce07caa2` |
-| 717 | 正方形有理距离点问题 | [`PrimePowerGap`](lean/Conjectures/RationalDistanceSquare/PrimePowerGap.lean) | 37 | 0 | `93e2c9630` |
-| 718 | MOLS(10) | [`S4EvenCyclicNoTransversal`](lean/Conjectures/MolsTen/S4EvenCyclicNoTransversal.lean) | 36 | 0 | `2689b8ddf` |
-| 719 | BSD 猜想 | [`MegaC10Spine`](lean/Conjectures/Bsd/MegaC10Spine.lean) | 36 | 1 | `38fc8857a` |
-| 720 | BSD 猜想（反驳） | [`Refute9de72aa48bbb7e14c3cce89d`](lean/Conjectures/Cuts/Refute9de72aa48bbb7e14c3cce89d.lean) | 36 | 1 | `ffaf4181f` |
-| 721 | 中心手稿 | [`ChenWeylNormalization`](lean/Conjectures/CenterManuscripts/ChenWeylNormalization.lean) | 36 | 0 | `152fcb28a` |
-| 722 | 广义拉马努金猜想 | [`NeutralSimpleWitness`](lean/Conjectures/GeneralizedRamanujan/NeutralSimpleWitness.lean) | 36 | 0 | `ff4719381` |
-| 723 | arXiv 论文开放猜想 | [`EvenBandBlockingAlphaFiftyNineEightyThreeExplicit`](lean/Conjectures/ArxivProblems/EvenBandBlockingAlphaFiftyNineEightyThreeExplicit.lean) | 36 | 0 | `a295b696b` |
-| 724 | BSD 猜想 | [`ClosureHwFamilyMassUniformK`](lean/Conjectures/Bsd/ClosureHwFamilyMassUniformK.lean) | 36 | 2 | `801a37625` |
-| 725 | MOLS(10) | [`NineteenMomentRectangleRigidityCertificate`](lean/Conjectures/MolsTen/NineteenMomentRectangleRigidityCertificate.lean) | 36 | 0 | `909555ba1` |
-| 726 | 广义拉马努金猜想 | [`CompactActionDensity`](lean/Conjectures/GeneralizedRamanujan/CompactActionDensity.lean) | 36 | 0 | `9540804d9` |
-| 727 | 函数域整体朗兰兹互反律与函子性 | [`DanusTopCoefficientLiftIndependence`](lean/Conjectures/LanglandsBridges/DanusTopCoefficientLiftIndependence.lean) | 36 | 0 | `329acd25d` |
-| 728 | 哥德巴赫 | [`BsdClosureRadcomSeedC07`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC07.lean) | 35 | 0 | `a702298c0` |
-| 729 | BSD 猜想 | [`ClosureP15RfIsCrossV2`](lean/Conjectures/Bsd/ClosureP15RfIsCrossV2.lean) | 35 | 1 | `dd6b70dfb` |
-| 730 | 经典论文开放问题 | [`MarkelDistinctClassSizeGeThree`](lean/Conjectures/PaperProblems/MarkelDistinctClassSizeGeThree.lean) | 35 | 0 | `d1537be95` |
-| 731 | BSD 猜想 | [`WavefC09SkyBasicMonotone`](lean/Conjectures/Bsd/WavefC09SkyBasicMonotone.lean) | 35 | 1 | `1d90061fe` |
-| 732 | BSD 猜想 | [`ShaAvArenaEdgeComplement`](lean/Conjectures/Bsd/ShaAvArenaEdgeComplement.lean) | 35 | 3 | `7c604d5bc` |
-| 733 | BSD 猜想 | [`ClosureLabelBanditUcbApi`](lean/Conjectures/Bsd/ClosureLabelBanditUcbApi.lean) | 35 | 3 | `1b0bbaba9` |
-| 734 | BSD 猜想 | [`PortRadcomDistinctNine`](lean/Conjectures/Bsd/PortRadcomDistinctNine.lean) | 35 | 0 | `c804d5156` |
-| 735 | 中心手稿 | [`HeliotropeCalendulaVerbena`](lean/Conjectures/CenterManuscripts/HeliotropeCalendulaVerbena.lean) | 35 | 0 | `0305f0bd0` |
-| 736 | MOLS(10) | [`ThirtyFourMomentShiftedQuantifiedCertificate`](lean/Conjectures/MolsTen/ThirtyFourMomentShiftedQuantifiedCertificate.lean) | 35 | 0 | `da568a968` |
-| 737 | MOLS(10) | [`FibonacciExponentTenMomentCertificate`](lean/Conjectures/MolsTen/FibonacciExponentTenMomentCertificate.lean) | 35 | 0 | `db9594cf3` |
-| 738 | 函数域整体朗兰兹互反律与函子性 | [`DanusHorizontalFlagLift`](lean/Conjectures/LanglandsBridges/DanusHorizontalFlagLift.lean) | 35 | 0 | `7547fd976` |
-| 739 | 哥德巴赫 | [`BulkKernelHalfPeriod`](lean/Conjectures/Goldbach/BulkKernelHalfPeriod.lean) | 35 | 0 | `dd1bd6489` |
-| 740 | 哥德巴赫 | [`ExplorepGCycleApex`](lean/Conjectures/Goldbach/ExplorepGCycleApex.lean) | 34 | 0 | `7569cb164` |
-| 741 | 中心手稿 | [`LocalFactorialPeriod`](lean/Conjectures/CenterManuscripts/LocalFactorialPeriod.lean) | 34 | 0 | `f646790bd` |
-| 742 | BSD 猜想 | [`LowerP277C07StageGlue`](lean/Conjectures/Bsd/LowerP277C07StageGlue.lean) | 34 | 3 | `2d9975ec6` |
-| 743 | 3n+1（考拉兹）猜想 | [`BasinAffineStep`](lean/Conjectures/Collatz/BasinAffineStep.lean) | 34 | 0 | `9388c6fb6` |
-| 744 | BSD 猜想 | [`UpperPorBrakeFuel`](lean/Conjectures/Bsd/UpperPorBrakeFuel.lean) | 34 | 1 | `407274c30` |
-| 745 | BSD 猜想 | [`PortFullRankAssemblyRational`](lean/Conjectures/Bsd/PortFullRankAssemblyRational.lean) | 34 | 0 | `11bd206cc` |
-| 746 | MOLS(10) | [`TwentyNineMomentRectangleRigidityCertificate`](lean/Conjectures/MolsTen/TwentyNineMomentRectangleRigidityCertificate.lean) | 34 | 0 | `9803ae094` |
-| 747 | MOLS(10) | [`ThirtyFiveMomentCompositeQuantifiedCertificate`](lean/Conjectures/MolsTen/ThirtyFiveMomentCompositeQuantifiedCertificate.lean) | 34 | 0 | `010c2eac6` |
-| 748 | MOLS(10) | [`MotzkinQuantifiedMomentLatticeCertificate`](lean/Conjectures/MolsTen/MotzkinQuantifiedMomentLatticeCertificate.lean) | 34 | 0 | `e821acb3f` |
-| 749 | 哥德巴赫 | [`ExploreSmoothRoughDickmanComplementConservation`](lean/Conjectures/Goldbach/ExploreSmoothRoughDickmanComplementConservation.lean) | 33 | 0 | `82c951752` |
-| 750 | BSD 猜想 | [`ShaAvImpossibleV1ShowTheory`](lean/Conjectures/Bsd/ShaAvImpossibleV1ShowTheory.lean) | 33 | 1 | `b90ec3d60` |
-| 751 | MOLS(10) | [`MolsUpperBound`](lean/Conjectures/MolsTen/MolsUpperBound.lean) | 33 | 0 | `eeb64a2a3` |
-| 752 | 经典论文开放问题 | [`MarkelDistinctTwoDvdExponent`](lean/Conjectures/PaperProblems/MarkelDistinctTwoDvdExponent.lean) | 33 | 0 | `08c5eb57e` |
-| 753 | BSD 猜想 | [`ShaV2WearTheory`](lean/Conjectures/Bsd/ShaV2WearTheory.lean) | 33 | 1 | `5f7a35a0a` |
-| 754 | 朗兰兹纲领 | [`AsaiSign`](lean/Conjectures/Langlands/AsaiSign.lean) | 33 | 0 | `47371f07a` |
-| 755 | MOLS(10) | [`TribonacciFiberLanternCertificate`](lean/Conjectures/MolsTen/TribonacciFiberLanternCertificate.lean) | 33 | 0 | `069e5c93b` |
-| 756 | MOLS(10) | [`SableOrchardCertificate`](lean/Conjectures/MolsTen/SableOrchardCertificate.lean) | 33 | 0 | `21abedac9` |
-| 757 | 斯坦纳系 S(4,5,21) | [`PairHitFour`](lean/Conjectures/SteinerFourFiveTwentyOne/PairHitFour.lean) | 33 | 0 | `a75601dbf` |
-| 758 | 函数域整体朗兰兹互反律与函子性 | [`DanusParabolicLatticeLift`](lean/Conjectures/LanglandsBridges/DanusParabolicLatticeLift.lean) | 33 | 0 | `7f8b1751e` |
-| 759 | 函数域整体朗兰兹互反律与函子性 | [`DanusCoactionTwoTermExactness`](lean/Conjectures/LanglandsBridges/DanusCoactionTwoTermExactness.lean) | 33 | 0 | `f69c42844` |
-| 760 | 函数域整体朗兰兹互反律与函子性 | [`DanusGenusOneBlockDescent`](lean/Conjectures/LanglandsBridges/DanusGenusOneBlockDescent.lean) | 33 | 0 | `c14f5d31f` |
-| 761 | BSD 猜想 | [`ClosureC04ProvidepacerSlowGrowth`](lean/Conjectures/Bsd/ClosureC04ProvidepacerSlowGrowth.lean) | 32 | 1 | `a33e00c0c` |
-| 762 | 哥德巴赫 | [`RedFifthDefectSpectrum`](lean/Conjectures/Goldbach/RedFifthDefectSpectrum.lean) | 32 | 1 | `691a0f0cb` |
-| 763 | MOLS(10) | [`ElboIdentity`](lean/Conjectures/MolsTen/ElboIdentity.lean) | 32 | 0 | `b5d5db1f9` |
-| 764 | 正方形有理距离点问题 | [`SignedCorner`](lean/Conjectures/RationalDistanceSquare/SignedCorner.lean) | 32 | 0 | `36e523c52` |
-| 765 | 哥德巴赫 | [`AntOkpolyMonicLinearNoBinaryMonicIrreducibles`](lean/Conjectures/Goldbach/AntOkpolyMonicLinearNoBinaryMonicIrreducibles.lean) | 31 | 0 | `cf68e8557` |
-| 766 | 经典论文开放问题 | [`MarkelDistinctInvertingSquare`](lean/Conjectures/PaperProblems/MarkelDistinctInvertingSquare.lean) | 31 | 0 | `a6c76518a` |
-| 767 | 经典论文开放问题 | [`MarkelDistinctClassCountGeThree`](lean/Conjectures/PaperProblems/MarkelDistinctClassCountGeThree.lean) | 31 | 0 | `924ebe387` |
-| 768 | BSD 猜想 | [`WavebMixReachesEmptyDetection`](lean/Conjectures/Bsd/WavebMixReachesEmptyDetection.lean) | 31 | 1 | `403acf72b` |
-| 769 | 哥德巴赫 | [`LiouvilleRed2MissedTargetCertificate`](lean/Conjectures/Goldbach/LiouvilleRed2MissedTargetCertificate.lean) | 31 | 0 | `d81903a1c` |
-| 770 | 广义拉马努金猜想 | [`WeightNormPrescription`](lean/Conjectures/GeneralizedRamanujan/WeightNormPrescription.lean) | 31 | 0 | `69a3a314e` |
-| 771 | MOLS(10) | [`TwentyFiveMomentRectangleRigidityCertificate`](lean/Conjectures/MolsTen/TwentyFiveMomentRectangleRigidityCertificate.lean) | 31 | 0 | `109a3e297` |
-| 772 | 函数域整体朗兰兹互反律与函子性 | [`DanusRedundantCentralJets`](lean/Conjectures/LanglandsBridges/DanusRedundantCentralJets.lean) | 31 | 0 | `319eb0817` |
-| 773 | 斯坦纳系 S(4,5,21) | [`LinkEightCut`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkEightCut.lean) | 31 | 0 | `84a7883dd` |
-| 774 | MOLS(10) | [`HalfSubsquaresIntersectionBound`](lean/Conjectures/MolsTen/HalfSubsquaresIntersectionBound.lean) | 30 | 0 | `d86647191` |
-| 775 | 广义拉马努金猜想 | [`JointAvoidance`](lean/Conjectures/GeneralizedRamanujan/JointAvoidance.lean) | 30 | 0 | `4b018ae45` |
-| 776 | 广义拉马努金猜想 | [`CompactDeterminantTest`](lean/Conjectures/GeneralizedRamanujan/CompactDeterminantTest.lean) | 30 | 0 | `a8f4606eb` |
-| 777 | BSD 猜想 | [`PortBsd386MassDispersion`](lean/Conjectures/Bsd/PortBsd386MassDispersion.lean) | 30 | 0 | `afc2afeef` |
-| 778 | 哥德巴赫 | [`BlueRoughStripSmallRadicalSecondMomentCertificate`](lean/Conjectures/Goldbach/BlueRoughStripSmallRadicalSecondMomentCertificate.lean) | 30 | 0 | `d5cc63786` |
-| 779 | arXiv 论文开放猜想 | [`EvenBandGroupedCoefficientSharpBudgetSynthesis`](lean/Conjectures/ArxivProblems/EvenBandGroupedCoefficientSharpBudgetSynthesis.lean) | 30 | 0 | `b45f247cb` |
-| 780 | Kourovka 群论问题集 | [`UniformLogClassBoundOrderMulClassSizeDvdCard`](lean/Conjectures/Kourovka/UniformLogClassBoundOrderMulClassSizeDvdCard.lean) | 30 | 0 | `13f5648da` |
-| 781 | 中心手稿 | [`HawthornValeCipher`](lean/Conjectures/CenterManuscripts/HawthornValeCipher.lean) | 30 | 0 | `b9bfc3db0` |
-| 782 | MOLS(10) | [`BellPartitionMomentTapestryCertificate`](lean/Conjectures/MolsTen/BellPartitionMomentTapestryCertificate.lean) | 30 | 0 | `f9a7db8b3` |
-| 783 | BSD 猜想 | [`PortArithmeticRadialOnehundredtwentyeightOnehundredtwentyninth`](lean/Conjectures/Bsd/PortArithmeticRadialOnehundredtwentyeightOnehundredtwentyninth.lean) | 30 | 0 | `74b7de483` |
-| 784 | 函数域整体朗兰兹互反律与函子性 | [`DanusMovingRowDivisibility`](lean/Conjectures/LanglandsBridges/DanusMovingRowDivisibility.lean) | 30 | 0 | `77be5fb7d` |
-| 785 | 斯坦纳系 S(4,5,21) | [`LinkClosedPairs`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkClosedPairs.lean) | 30 | 0 | `4d6dd4482` |
-| 786 | 哥德巴赫 | [`AnfSparseTolevIntegerExponentObstruction`](lean/Conjectures/Goldbach/AnfSparseTolevIntegerExponentObstruction.lean) | 29 | 0 | `c9641d2df` |
-| 787 | BSD 猜想 | [`ClosureP15RfIsCrossTotal`](lean/Conjectures/Bsd/ClosureP15RfIsCrossTotal.lean) | 29 | 1 | `5fb233c5c` |
-| 788 | BSD 猜想 | [`WaveeP347TransferStepInterval`](lean/Conjectures/Bsd/WaveeP347TransferStepInterval.lean) | 29 | 4 | `7db35bc84` |
-| 789 | BSD 猜想 | [`ClosureLabelEoqNewsvendorApi`](lean/Conjectures/Bsd/ClosureLabelEoqNewsvendorApi.lean) | 29 | 3 | `451553edd` |
-| 790 | BSD 猜想 | [`PortArithmeticRadialOnehundredthirteenOnehundredfourteenth`](lean/Conjectures/Bsd/PortArithmeticRadialOnehundredthirteenOnehundredfourteenth.lean) | 29 | 0 | `4ef33af33` |
-| 791 | 斯坦纳系 S(4,5,21) | [`LinkLastVertex`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkLastVertex.lean) | 29 | 0 | `fd672f138` |
-| 792 | 哥德巴赫 | [`BsdClosureRadcomTwoCores`](lean/Conjectures/Goldbach/BsdClosureRadcomTwoCores.lean) | 28 | 0 | `1fa7f5117` |
-| 793 | 哥德巴赫 | [`BsdClosureSeedProductionPnt`](lean/Conjectures/Goldbach/BsdClosureSeedProductionPnt.lean) | 28 | 0 | `9f60dcb94` |
-| 794 | MOLS(10) | [`AzumaMartingaleVarianceIdentity`](lean/Conjectures/MolsTen/AzumaMartingaleVarianceIdentity.lean) | 28 | 0 | `e5a68b438` |
-| 795 | BSD 猜想 | [`ClosureLabelShamirLagrangeApi`](lean/Conjectures/Bsd/ClosureLabelShamirLagrangeApi.lean) | 28 | 3 | `8c4f5d6e6` |
-| 796 | BSD 猜想 | [`ClosureHwBudgetsDivert`](lean/Conjectures/Bsd/ClosureHwBudgetsDivert.lean) | 27 | 1 | `3fe2d473c` |
-| 797 | 经典论文开放问题 | [`GiugaPrescribedEightFactorValues`](lean/Conjectures/PaperProblems/GiugaPrescribedEightFactorValues.lean) | 27 | 0 | `e54aa426e` |
-| 798 | MOLS(10) | [`TransversalPartitionMate`](lean/Conjectures/MolsTen/TransversalPartitionMate.lean) | 27 | 0 | `4ee8018fd` |
-| 799 | BSD 猜想 | [`ShaAvArenaEdgeCatalan`](lean/Conjectures/Bsd/ShaAvArenaEdgeCatalan.lean) | 27 | 3 | `1720a13a6` |
-| 800 | MOLS(10) | [`EffectiveResistanceEnergyIdentity`](lean/Conjectures/MolsTen/EffectiveResistanceEnergyIdentity.lean) | 27 | 0 | `2475e7dfa` |
-| 801 | 朗兰兹纲领 | [`CentralQuotient`](lean/Conjectures/Langlands/CentralQuotient.lean) | 27 | 0 | `14871ab7d` |
-| 802 | BSD 猜想 | [`ClosureLabelOrderstatSpacingApi`](lean/Conjectures/Bsd/ClosureLabelOrderstatSpacingApi.lean) | 27 | 3 | `7b9fe5553` |
-| 803 | BSD 猜想 | [`PortCertifiedWeakComponent`](lean/Conjectures/Bsd/PortCertifiedWeakComponent.lean) | 27 | 0 | `49a9f978f` |
-| 804 | 斯坦纳系 S(4,5,21) | [`LinkShortCut`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkShortCut.lean) | 27 | 0 | `cc4022125` |
-| 805 | 斯坦纳系 S(4,5,21) | [`LinkSplitWitness`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkSplitWitness.lean) | 27 | 0 | `e86878e85` |
-| 806 | 哥德巴赫 | [`AnfSparseMissingDigit1CarryObstruction`](lean/Conjectures/Goldbach/AnfSparseMissingDigit1CarryObstruction.lean) | 26 | 0 | `e7fffce3a` |
-| 807 | 哥德巴赫 | [`BsdClosureRadcomExpMulLe`](lean/Conjectures/Goldbach/BsdClosureRadcomExpMulLe.lean) | 26 | 0 | `d38aa252e` |
-| 808 | BSD 猜想 | [`BridgeLowerEcMrpC11C13ToShort`](lean/Conjectures/Bsd/BridgeLowerEcMrpC11C13ToShort.lean) | 26 | 1 | `0c7d8e60b` |
-| 809 | 中心手稿 | [`ChenDyadicRestriction`](lean/Conjectures/CenterManuscripts/ChenDyadicRestriction.lean) | 26 | 0 | `cd92e2c02` |
-| 810 | BSD 猜想 | [`WaveeP347TransferStepdataNormalization`](lean/Conjectures/Bsd/WaveeP347TransferStepdataNormalization.lean) | 26 | 4 | `b6d328b22` |
-| 811 | BSD 猜想 | [`WaveeP347TransferStepTelescoping`](lean/Conjectures/Bsd/WaveeP347TransferStepTelescoping.lean) | 26 | 4 | `d7ab5e853` |
-| 812 | BSD 猜想 | [`ClosureLabelCopulaFrechetApi`](lean/Conjectures/Bsd/ClosureLabelCopulaFrechetApi.lean) | 26 | 3 | `c2d0a5423` |
-| 813 | 广义拉马努金猜想 | [`TorsorLayerCorrection`](lean/Conjectures/GeneralizedRamanujan/TorsorLayerCorrection.lean) | 26 | 0 | `f559de6fb` |
-| 814 | 经典论文开放问题 | [`MarkelDistinctProductOneThirteenthFifteenthPairOdd1`](lean/Conjectures/PaperProblems/MarkelDistinctProductOneThirteenthFifteenthPairOdd1.lean) | 26 | 0 | `dbb2a214c` |
-| 815 | MOLS(10) | [`ViterbiPathProductBound`](lean/Conjectures/MolsTen/ViterbiPathProductBound.lean) | 26 | 0 | `99cd5b8fe` |
-| 816 | 函数域整体朗兰兹互反律与函子性 | [`DanusPermutedVertexTrace`](lean/Conjectures/LanglandsBridges/DanusPermutedVertexTrace.lean) | 26 | 0 | `38a0d512f` |
-| 817 | 斯坦纳系 S(4,5,21) | [`LinkInsideTriples`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkInsideTriples.lean) | 26 | 0 | `a388dac9c` |
-| 818 | 斯坦纳系 S(4,5,21) | [`LinkLongCut`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkLongCut.lean) | 26 | 0 | `3089cea66` |
-| 819 | 经典论文开放问题 | [`MarkelDistinctInvertingPowers`](lean/Conjectures/PaperProblems/MarkelDistinctInvertingPowers.lean) | 25 | 0 | `7d0483b56` |
-| 820 | 广义拉马努金猜想 | [`CompletionTransport`](lean/Conjectures/GeneralizedRamanujan/CompletionTransport.lean) | 25 | 1 | `035ff2397` |
-| 821 | 广义拉马努金猜想 | [`DeligneRootGeneration`](lean/Conjectures/GeneralizedRamanujan/DeligneRootGeneration.lean) | 25 | 0 | `f0b5f4465` |
-| 822 | 广义拉马努金猜想 | [`FiniteResidueAgreement`](lean/Conjectures/GeneralizedRamanujan/FiniteResidueAgreement.lean) | 25 | 0 | `c03b2c0ee` |
-| 823 | 函数域整体朗兰兹互反律与函子性 | [`DanusFourOrderGraphTerm`](lean/Conjectures/LanglandsBridges/DanusFourOrderGraphTerm.lean) | 25 | 0 | `e67bb273b` |
-| 824 | 斯坦纳系 S(4,5,21) | [`LinkOutsideEdges`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkOutsideEdges.lean) | 25 | 0 | `55e2e8d1a` |
-| 825 | 经典论文开放问题 | [`MarkelDistinctExistsOddPrimeDvd`](lean/Conjectures/PaperProblems/MarkelDistinctExistsOddPrimeDvd.lean) | 24 | 0 | `6c0966826` |
-| 826 | BSD 猜想 | [`WavefC09SkyVolBlockSwapBound`](lean/Conjectures/Bsd/WavefC09SkyVolBlockSwapBound.lean) | 24 | 1 | `4b6350bec` |
-| 827 | BSD 猜想 | [`ClosureLabelAndersonAccelerationApi`](lean/Conjectures/Bsd/ClosureLabelAndersonAccelerationApi.lean) | 24 | 3 | `b79be19da` |
-| 828 | MOLS(10) | [`MerkleTreeProofCountingBound`](lean/Conjectures/MolsTen/MerkleTreeProofCountingBound.lean) | 24 | 0 | `e36359479` |
-| 829 | BSD 猜想 | [`ClosureLabelPaddedMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelPaddedMergeSortApi.lean) | 24 | 3 | `e22671038` |
-| 830 | BSD 猜想 | [`W28ValidTransportPriceBoundUnifiedYkerTaylorGlobalJetHarmonic`](lean/Conjectures/Bsd/W28ValidTransportPriceBoundUnifiedYkerTaylorGlobalJetHarmonic.lean) | 24 | 2 | `b5922a8c0` |
-| 831 | 斯坦纳系 S(4,5,21) | [`LinkSecondSix`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkSecondSix.lean) | 24 | 0 | `2690fe648` |
-| 832 | 斯坦纳系 S(4,5,21) | [`LinkOutsideDichotomy`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkOutsideDichotomy.lean) | 24 | 0 | `3b7b0939d` |
-| 833 | 哥德巴赫 | [`GouModFourSmallPrimeSquareMultipliersProductModFour`](lean/Conjectures/Goldbach/GouModFourSmallPrimeSquareMultipliersProductModFour.lean) | 24 | 0 | `4d902f455` |
-| 834 | 广义拉马努金猜想 | [`DeligneWeilRecovery`](lean/Conjectures/GeneralizedRamanujan/DeligneWeilRecovery.lean) | 23 | 0 | `ca5d631af` |
-| 835 | MOLS(10) | [`NoOrthogonalPairOrderTwo`](lean/Conjectures/MolsTen/NoOrthogonalPairOrderTwo.lean) | 22 | 0 | `32c50c23f` |
-| 836 | BSD 猜想 | [`WavebMixRestorationCoreReductionV2`](lean/Conjectures/Bsd/WavebMixRestorationCoreReductionV2.lean) | 22 | 1 | `f50581cb2` |
-| 837 | BSD 猜想 | [`ShaAvArenaEdgeMatching`](lean/Conjectures/Bsd/ShaAvArenaEdgeMatching.lean) | 22 | 3 | `8dbd9a554` |
-| 838 | BSD 猜想 | [`ShaAvArenaEdgeCovering`](lean/Conjectures/Bsd/ShaAvArenaEdgeCovering.lean) | 22 | 3 | `a7bf76e25` |
-| 839 | Kourovka 群论问题集 | [`UniformLogClassBoundProductCard`](lean/Conjectures/Kourovka/UniformLogClassBoundProductCard.lean) | 22 | 0 | `72054af11` |
-| 840 | 斯坦纳系 S(4,5,21) | [`PairCount51`](lean/Conjectures/SteinerFourFiveTwentyOne/PairCount51.lean) | 22 | 0 | `bece9af66` |
-| 841 | 斯坦纳系 S(4,5,21) | [`LinkClosedInter`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkClosedInter.lean) | 22 | 0 | `3ec350e21` |
-| 842 | 斯坦纳系 S(4,5,21) | [`LinkSingleCycle`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkSingleCycle.lean) | 22 | 0 | `07511091f` |
-| 843 | 正方形有理距离点问题 | [`ThirteenClasses`](lean/Conjectures/RationalDistanceSquare/ThirteenClasses.lean) | 22 | 0 | `334f11719` |
-| 844 | BSD 猜想 | [`ClosureMegaMixReturnsThm`](lean/Conjectures/Bsd/ClosureMegaMixReturnsThm.lean) | 21 | 1 | `99b27e41c` |
-| 845 | 朗兰兹纲领 | [`EllipticImage`](lean/Conjectures/Langlands/EllipticImage.lean) | 21 | 0 | `59050ef75` |
-| 846 | MOLS(10) | [`PagerankStationaryConservationIdentity`](lean/Conjectures/MolsTen/PagerankStationaryConservationIdentity.lean) | 21 | 0 | `d1ad7adfd` |
-| 847 | MOLS(10) | [`JacksonNetworkTrafficEquationIdentity`](lean/Conjectures/MolsTen/JacksonNetworkTrafficEquationIdentity.lean) | 21 | 0 | `d76ff1387` |
-| 848 | MOLS(10) | [`GradientClippingNormScalingBound`](lean/Conjectures/MolsTen/GradientClippingNormScalingBound.lean) | 21 | 0 | `4e4d2aa2b` |
-| 849 | 中心手稿 | [`RankWeakBsdFromEntireOrderBounds`](lean/Conjectures/CenterManuscripts/RankWeakBsdFromEntireOrderBounds.lean) | 21 | 0 | `d3eb55878` |
-| 850 | 哥德巴赫 | [`AlpogePrimeConductorSquarefreeDivisor`](lean/Conjectures/Goldbach/AlpogePrimeConductorSquarefreeDivisor.lean) | 21 | 0 | `c7c4eb2db` |
-| 851 | 中心手稿 | [`LocalDenominatorPrecision`](lean/Conjectures/CenterManuscripts/LocalDenominatorPrecision.lean) | 20 | 0 | `d4e76e0a2` |
-| 852 | 中心手稿 | [`LocalCosetWitnessBound`](lean/Conjectures/CenterManuscripts/LocalCosetWitnessBound.lean) | 20 | 0 | `5849d2800` |
-| 853 | BSD 猜想（反驳） | [`Refute692898810d69e8d2783c6428`](lean/Conjectures/Cuts/Refute692898810d69e8d2783c6428.lean) | 20 | 1 | `951372864` |
-| 854 | 经典论文开放问题 | [`GiugaPrescribedSmallValues`](lean/Conjectures/PaperProblems/GiugaPrescribedSmallValues.lean) | 20 | 0 | `1c63eb631` |
-| 855 | BSD 猜想 | [`LowerP317BookCompactTheoryV2`](lean/Conjectures/Bsd/LowerP317BookCompactTheoryV2.lean) | 20 | 1 | `cdc6e2249` |
-| 856 | 经典论文开放问题 | [`MarkelDistinctCommutatorNeBot`](lean/Conjectures/PaperProblems/MarkelDistinctCommutatorNeBot.lean) | 20 | 0 | `1a85a1aad` |
-| 857 | 朗兰兹纲领 | [`OddAlternating`](lean/Conjectures/Langlands/OddAlternating.lean) | 20 | 0 | `3d8d6ac77` |
-| 858 | 广义拉马努金猜想 | [`DeterminantDefect`](lean/Conjectures/GeneralizedRamanujan/DeterminantDefect.lean) | 20 | 0 | `e73546cd9` |
-| 859 | 广义拉马努金猜想 | [`DegreeResidues`](lean/Conjectures/GeneralizedRamanujan/DegreeResidues.lean) | 20 | 0 | `499a0ea17` |
-| 860 | BSD 猜想 | [`ClosureLabelSimpsonRuleApi`](lean/Conjectures/Bsd/ClosureLabelSimpsonRuleApi.lean) | 20 | 3 | `983168e36` |
-| 861 | 哥德巴赫 | [`FocusThreeBandCostIdentity`](lean/Conjectures/Goldbach/FocusThreeBandCostIdentity.lean) | 20 | 0 | `f20b38905` |
-| 862 | BSD 猜想 | [`PortWeakNumberFieldOfComponents`](lean/Conjectures/Bsd/PortWeakNumberFieldOfComponents.lean) | 20 | 0 | `a40749d17` |
-| 863 | BSD 猜想 | [`PortCertifiedWeakRationalOrderNumberFieldShaLeadingRational`](lean/Conjectures/Bsd/PortCertifiedWeakRationalOrderNumberFieldShaLeadingRational.lean) | 20 | 0 | `2bee7b55a` |
-| 864 | 函数域整体朗兰兹互反律与函子性 | [`DanusOppositionCentralSplitting`](lean/Conjectures/LanglandsBridges/DanusOppositionCentralSplitting.lean) | 20 | 0 | `9a7e5205b` |
-| 865 | BSD 猜想 | [`ClosureMegaMixTransferApi`](lean/Conjectures/Bsd/ClosureMegaMixTransferApi.lean) | 19 | 1 | `7249e97bd` |
-| 866 | BSD 猜想 | [`ClosureMegaMixComparisonThm`](lean/Conjectures/Bsd/ClosureMegaMixComparisonThm.lean) | 19 | 1 | `33a9af781` |
-| 867 | BSD 猜想 | [`ClosureMegaMixConstruction`](lean/Conjectures/Bsd/ClosureMegaMixConstruction.lean) | 19 | 1 | `4eecddd2e` |
-| 868 | BSD 猜想 | [`WaveeP347TransferPipelineReduction`](lean/Conjectures/Bsd/WaveeP347TransferPipelineReduction.lean) | 19 | 4 | `4e529f80e` |
-| 869 | MOLS(10) | [`OddOrderGroupOrthogonalMate`](lean/Conjectures/MolsTen/OddOrderGroupOrthogonalMate.lean) | 19 | 0 | `425e073eb` |
-| 870 | BSD 猜想 | [`WavefC09SkyVolCalculus`](lean/Conjectures/Bsd/WavefC09SkyVolCalculus.lean) | 19 | 1 | `5138640dd` |
-| 871 | BSD 猜想 | [`LowerP277C07OperationTheoryV2`](lean/Conjectures/Bsd/LowerP277C07OperationTheoryV2.lean) | 19 | 1 | `4fbe5524b` |
-| 872 | 朗兰兹纲领 | [`AsaiConjugation`](lean/Conjectures/Langlands/AsaiConjugation.lean) | 19 | 0 | `63ed1335b` |
-| 873 | BSD 猜想 | [`ClosureLabelCouponCrpApi`](lean/Conjectures/Bsd/ClosureLabelCouponCrpApi.lean) | 19 | 3 | `48bb0fb6f` |
-| 874 | MOLS(10) | [`WeightDecayShrinkageIdentity`](lean/Conjectures/MolsTen/WeightDecayShrinkageIdentity.lean) | 19 | 0 | `38b5a0454` |
-| 875 | MOLS(10) | [`DeltaEncodingTelescopingIdentity`](lean/Conjectures/MolsTen/DeltaEncodingTelescopingIdentity.lean) | 19 | 0 | `0e61feb1a` |
-| 876 | MOLS(10) | [`BatchNormalizationVarianceIdentity`](lean/Conjectures/MolsTen/BatchNormalizationVarianceIdentity.lean) | 19 | 0 | `1618a12cb` |
-| 877 | MOLS(10) | [`SampleCompressionPredictorPigeonholeCertificate`](lean/Conjectures/MolsTen/SampleCompressionPredictorPigeonholeCertificate.lean) | 19 | 0 | `b8f7847c8` |
-| 878 | 哥德巴赫 | [`BsdClosureRadcomSeedC03bCoh`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC03bCoh.lean) | 18 | 0 | `fae2e91b1` |
-| 879 | BSD 猜想 | [`ClosureHwLayoutAssemblyExists`](lean/Conjectures/Bsd/ClosureHwLayoutAssemblyExists.lean) | 18 | 3 | `71f057ec7` |
-| 880 | MOLS(10) | [`BloomFilterOccupancyBound`](lean/Conjectures/MolsTen/BloomFilterOccupancyBound.lean) | 18 | 0 | `d59f90093` |
-| 881 | arXiv 论文开放猜想 | [`EvenBandGcdAssembly`](lean/Conjectures/ArxivProblems/EvenBandGcdAssembly.lean) | 18 | 0 | `910f2b724` |
-| 882 | 零错误容量与覆盖码 | [`ProductIndependentSetCertificate`](lean/Conjectures/ZeroErrorCodes/ProductIndependentSetCertificate.lean) | 18 | 0 | `7548f1a43` |
-| 883 | BSD 猜想 | [`DeltaMinNonzeroApi`](lean/Conjectures/Bsd/DeltaMinNonzeroApi.lean) | 18 | 0 | `a65eba9c6` |
-| 884 | 中心手稿 | [`DamsonSorrelThicket`](lean/Conjectures/CenterManuscripts/DamsonSorrelThicket.lean) | 18 | 0 | `6dbe78024` |
-| 885 | 斯坦纳系 S(4,5,21) | [`LinkSaturatedCut`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkSaturatedCut.lean) | 18 | 0 | `feb23b9f6` |
-| 886 | 哥德巴赫 | [`BlueRoughStripOddComplementDyadic`](lean/Conjectures/Goldbach/BlueRoughStripOddComplementDyadic.lean) | 18 | 0 | `efd8282ce` |
-| 887 | 哥德巴赫 | [`AlpogeRamifiedSquaredDivisorConductor`](lean/Conjectures/Goldbach/AlpogeRamifiedSquaredDivisorConductor.lean) | 18 | 0 | `58e004f3c` |
-| 888 | 哥德巴赫 | [`AnfHlpowerHongzeLiPrimeTwoPrimeSqSqueeze`](lean/Conjectures/Goldbach/AnfHlpowerHongzeLiPrimeTwoPrimeSqSqueeze.lean) | 18 | 0 | `961d82a63` |
-| 889 | 哥德巴赫 | [`BsdClosureRadcomSeedC03aCat`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC03aCat.lean) | 17 | 0 | `380662fdb` |
-| 890 | 哥德巴赫 | [`BsdClosureRadcomSeedEcTowerA`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedEcTowerA.lean) | 17 | 0 | `6c0a2fc26` |
-| 891 | BSD 猜想 | [`ClosureEctowerStandardDoubledOfZeroDiagonal`](lean/Conjectures/Bsd/ClosureEctowerStandardDoubledOfZeroDiagonal.lean) | 17 | 1 | `008b82a2f` |
-| 892 | BSD 猜想 | [`ShaV3DescentAndReduceToSeed`](lean/Conjectures/Bsd/ShaV3DescentAndReduceToSeed.lean) | 17 | 1 | `f89e5b992` |
-| 893 | MOLS(10) | [`AbelianOrthomorphismMate`](lean/Conjectures/MolsTen/AbelianOrthomorphismMate.lean) | 17 | 0 | `03e08cbd5` |
-| 894 | BSD 猜想 | [`LowerFinalHorizRealizeContract`](lean/Conjectures/Bsd/LowerFinalHorizRealizeContract.lean) | 17 | 1 | `6c5542608` |
-| 895 | 朗兰兹纲领 | [`ConeTail`](lean/Conjectures/Langlands/ConeTail.lean) | 17 | 0 | `5b1f11c01` |
-| 896 | MOLS(10) | [`RingAllReduceCommunicationCountingIdentity`](lean/Conjectures/MolsTen/RingAllReduceCommunicationCountingIdentity.lean) | 17 | 0 | `3944d02e8` |
-| 897 | BSD 猜想 | [`ClosureLabelFibonacciMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelFibonacciMergeSortApi.lean) | 17 | 3 | `3ba00b992` |
-| 898 | Kourovka 群论问题集 | [`UniformLogClassBoundAbelianLogClassBound`](lean/Conjectures/Kourovka/UniformLogClassBoundAbelianLogClassBound.lean) | 17 | 0 | `53aaa0794` |
-| 899 | 哥德巴赫 | [`LiLiuWindowSignedObstructionCertificate`](lean/Conjectures/Goldbach/LiLiuWindowSignedObstructionCertificate.lean) | 17 | 0 | `0fd43aeaf` |
-| 900 | 中心手稿 | [`SlateHeronCompass`](lean/Conjectures/CenterManuscripts/SlateHeronCompass.lean) | 17 | 0 | `a909ff750` |
-| 901 | 函数域整体朗兰兹互反律与函子性 | [`DanusStalkTensorReflection`](lean/Conjectures/LanglandsBridges/DanusStalkTensorReflection.lean) | 17 | 0 | `dd6c6264d` |
-| 902 | 斯坦纳系 S(4,5,21) | [`LinkClosedEven`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkClosedEven.lean) | 17 | 0 | `6334c092d` |
-| 903 | 哥德巴赫 | [`AlpogeErhPairParitySeparation`](lean/Conjectures/Goldbach/AlpogeErhPairParitySeparation.lean) | 17 | 0 | `ac21e920d` |
-| 904 | 哥德巴赫 | [`AlpogeAquilaUltralongCofactorCoprimeProduct`](lean/Conjectures/Goldbach/AlpogeAquilaUltralongCofactorCoprimeProduct.lean) | 17 | 0 | `82df80739` |
-| 905 | 正方形有理距离点问题 | [`FiveClasses`](lean/Conjectures/RationalDistanceSquare/FiveClasses.lean) | 17 | 0 | `56e61a054` |
-| 906 | 正方形有理距离点问题 | [`ElevenClasses`](lean/Conjectures/RationalDistanceSquare/ElevenClasses.lean) | 17 | 0 | `af8199f86` |
-| 907 | 哥德巴赫 | [`ExploreExplicitFormulaOffLineZeroContributionSplit`](lean/Conjectures/Goldbach/ExploreExplicitFormulaOffLineZeroContributionSplit.lean) | 16 | 0 | `9bcd9471c` |
-| 908 | 朗兰兹纲领 | [`DiscriminantCharacter`](lean/Conjectures/Langlands/DiscriminantCharacter.lean) | 16 | 0 | `da6a4c354` |
-| 909 | BSD 猜想 | [`ClosureLabelCrtGarnerApi`](lean/Conjectures/Bsd/ClosureLabelCrtGarnerApi.lean) | 16 | 3 | `4c58bff65` |
-| 910 | MOLS(10) | [`LookaheadSlowWeightIdentity`](lean/Conjectures/MolsTen/LookaheadSlowWeightIdentity.lean) | 16 | 0 | `edca9d7e7` |
-| 911 | BSD 猜想 | [`ClosureLabelBronzedMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelBronzedMergeSortApi.lean) | 16 | 3 | `4eae77fe9` |
-| 912 | BSD 猜想 | [`ClosureLabelShavedMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelShavedMergeSortApi.lean) | 16 | 3 | `4f014656f` |
-| 913 | BSD 猜想 | [`ClosureHwSignedCancellationExcess`](lean/Conjectures/Bsd/ClosureHwSignedCancellationExcess.lean) | 16 | 1 | `5cb7a1d0f` |
-| 914 | BSD 猜想 | [`WavecChartColumnsWeave`](lean/Conjectures/Bsd/WavecChartColumnsWeave.lean) | 15 | 1 | `0f56b058c` |
-| 915 | BSD 猜想（反驳） | [`Refute1cbb3d9ab52e56b8eb16aa9d`](lean/Conjectures/Cuts/Refute1cbb3d9ab52e56b8eb16aa9d.lean) | 15 | 1 | `0788aba2a` |
-| 916 | 3n+1（考拉兹）猜想 | [`SyracuseValuationResidues`](lean/Conjectures/Collatz/SyracuseValuationResidues.lean) | 15 | 0 | `3fd8550d5` |
-| 917 | BSD 猜想 | [`LowerFinalShortCurveAdapter`](lean/Conjectures/Bsd/LowerFinalShortCurveAdapter.lean) | 15 | 1 | `d6d7c9df9` |
-| 918 | 广义拉马努金猜想 | [`LatticeDifference`](lean/Conjectures/GeneralizedRamanujan/LatticeDifference.lean) | 15 | 0 | `b6a1db1a8` |
-| 919 | 朗兰兹纲领 | [`OuterProjection`](lean/Conjectures/Langlands/OuterProjection.lean) | 15 | 0 | `2fd6d9c84` |
-| 920 | BSD 猜想 | [`ClosureLabelSqrtDecompositionApi`](lean/Conjectures/Bsd/ClosureLabelSqrtDecompositionApi.lean) | 15 | 3 | `358c84033` |
-| 921 | BSD 猜想 | [`ClosureLabelOscillatingMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelOscillatingMergeSortApi.lean) | 15 | 3 | `887c0726f` |
-| 922 | MOLS(10) | [`ExponentialMovingAverageIdentity`](lean/Conjectures/MolsTen/ExponentialMovingAverageIdentity.lean) | 15 | 0 | `394177245` |
-| 923 | MOLS(10) | [`FiniteElementStiffnessAssemblyIdentity`](lean/Conjectures/MolsTen/FiniteElementStiffnessAssemblyIdentity.lean) | 15 | 0 | `a903acab1` |
-| 924 | arXiv 论文开放猜想 | [`CayleyFourCoveredCasesAssemblyColoring`](lean/Conjectures/ArxivProblems/CayleyFourCoveredCasesAssemblyColoring.lean) | 15 | 3 | `3abb0b6f4` |
-| 925 | BSD 猜想 | [`PortCertifiedWeakRational`](lean/Conjectures/Bsd/PortCertifiedWeakRational.lean) | 15 | 0 | `622aca67e` |
-| 926 | 中心手稿 | [`CedarQuillMeadow`](lean/Conjectures/CenterManuscripts/CedarQuillMeadow.lean) | 15 | 0 | `0f67ec578` |
-| 927 | 哥德巴赫 | [`BsdClosureRadcomSeedEcTowerB`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedEcTowerB.lean) | 14 | 0 | `eb390be5e` |
-| 928 | MOLS(10) | [`OddOrderGroupCompleteMappingExplicit`](lean/Conjectures/MolsTen/OddOrderGroupCompleteMappingExplicit.lean) | 14 | 0 | `b871126dd` |
-| 929 | 朗兰兹纲领 | [`AsaiSquare`](lean/Conjectures/Langlands/AsaiSquare.lean) | 14 | 0 | `45e3f20e0` |
-| 930 | MOLS(10) | [`DiscreteHarmonicMaximumPrinciple`](lean/Conjectures/MolsTen/DiscreteHarmonicMaximumPrinciple.lean) | 14 | 0 | `2e6be67a3` |
-| 931 | MOLS(10) | [`AstarHeuristicConsistencyBound`](lean/Conjectures/MolsTen/AstarHeuristicConsistencyBound.lean) | 14 | 0 | `e7537645b` |
-| 932 | MOLS(10) | [`VolumeRenderingWeightIdentity`](lean/Conjectures/MolsTen/VolumeRenderingWeightIdentity.lean) | 14 | 0 | `b66c373ac` |
-| 933 | BSD 猜想 | [`ClosureLabelBrushedMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelBrushedMergeSortApi.lean) | 14 | 3 | `2808e9874` |
-| 934 | BSD 猜想 | [`ShaAvArenaEdgeFreivalds`](lean/Conjectures/Bsd/ShaAvArenaEdgeFreivalds.lean) | 14 | 3 | `b0736feb5` |
-| 935 | 高斯整数 Beal 方程 | [`QuarticElevenNormBound`](lean/Conjectures/GaussianBeal/QuarticElevenNormBound.lean) | 14 | 0 | `9c99c9ba3` |
-| 936 | BSD 猜想 | [`PortLfunctionRationalOfNumberField`](lean/Conjectures/Bsd/PortLfunctionRationalOfNumberField.lean) | 14 | 0 | `5d9532138` |
-| 937 | 哥德巴赫 | [`FiniteMinorFixed105DstarCertificate`](lean/Conjectures/Goldbach/FiniteMinorFixed105DstarCertificate.lean) | 14 | 0 | `5394bb63b` |
-| 938 | 哥德巴赫 | [`RoughGaussianOrderedCollisionUpperCertificate`](lean/Conjectures/Goldbach/RoughGaussianOrderedCollisionUpperCertificate.lean) | 14 | 0 | `9680185af` |
-| 939 | 哥德巴赫 | [`AlpogeConditionalHalfSplitSeparation`](lean/Conjectures/Goldbach/AlpogeConditionalHalfSplitSeparation.lean) | 14 | 0 | `525639ad2` |
-| 940 | 哥德巴赫 | [`AlpogeAquilaCofactorCoprimeSplit`](lean/Conjectures/Goldbach/AlpogeAquilaCofactorCoprimeSplit.lean) | 14 | 0 | `9ec406a64` |
-| 941 | 中心手稿 | [`UnitEnlargeSupport`](lean/Conjectures/CenterManuscripts/UnitEnlargeSupport.lean) | 13 | 0 | `3f97cddf3` |
-| 942 | 哥德巴赫 | [`LiouvilleDoubleSquareFactorInvariant`](lean/Conjectures/Goldbach/LiouvilleDoubleSquareFactorInvariant.lean) | 13 | 0 | `cbab10eb5` |
-| 943 | MOLS(10) | [`NormalizedSecondRowDerangement`](lean/Conjectures/MolsTen/NormalizedSecondRowDerangement.lean) | 13 | 0 | `7a4a4c921` |
-| 944 | MOLS(10) | [`OddOrderCompleteMapping`](lean/Conjectures/MolsTen/OddOrderCompleteMapping.lean) | 13 | 0 | `0d9d84b42` |
-| 945 | MOLS(10) | [`LatinSymbolExistsUnique`](lean/Conjectures/MolsTen/LatinSymbolExistsUnique.lean) | 13 | 0 | `be765fd66` |
-| 946 | MOLS(10) | [`PriceEquation`](lean/Conjectures/MolsTen/PriceEquation.lean) | 13 | 0 | `7d7b265e8` |
-| 947 | 广义拉马努金猜想 | [`ExtremeWeight`](lean/Conjectures/GeneralizedRamanujan/ExtremeWeight.lean) | 13 | 0 | `1389f3e01` |
-| 948 | 广义拉马努金猜想 | [`DegreeTwist`](lean/Conjectures/GeneralizedRamanujan/DegreeTwist.lean) | 13 | 0 | `b0b476bea` |
-| 949 | MOLS(10) | [`ProximalPolicyClippingCertificate`](lean/Conjectures/MolsTen/ProximalPolicyClippingCertificate.lean) | 13 | 0 | `d5c33fd80` |
-| 950 | MOLS(10) | [`MixtureOfExpertsRoutingCountingBound`](lean/Conjectures/MolsTen/MixtureOfExpertsRoutingCountingBound.lean) | 13 | 0 | `e092b6a68` |
-| 951 | MOLS(10) | [`LdpcParityCheckDoubleCountingBound`](lean/Conjectures/MolsTen/LdpcParityCheckDoubleCountingBound.lean) | 13 | 0 | `c62dedfde` |
-| 952 | MOLS(10) | [`OrthogonalLatinSquarePairBijectionCertificate`](lean/Conjectures/MolsTen/OrthogonalLatinSquarePairBijectionCertificate.lean) | 13 | 0 | `ef0cd64de` |
-| 953 | MOLS(10) | [`SymbolPermutationOrthogonalityCertificate`](lean/Conjectures/MolsTen/SymbolPermutationOrthogonalityCertificate.lean) | 13 | 0 | `efc4898ea` |
-| 954 | 哥德巴赫 | [`Chi4StaggeredSieveUniformMarginCertificate`](lean/Conjectures/Goldbach/Chi4StaggeredSieveUniformMarginCertificate.lean) | 13 | 0 | `17a25e2b9` |
-| 955 | 哥德巴赫 | [`AlpogeDetectiveMicroarcHalfOdd`](lean/Conjectures/Goldbach/AlpogeDetectiveMicroarcHalfOdd.lean) | 13 | 0 | `b43148002` |
-| 956 | 哥德巴赫 | [`LinnikTwoCarryShortPrimeFirstMomentUniqueHalving`](lean/Conjectures/Goldbach/LinnikTwoCarryShortPrimeFirstMomentUniqueHalving.lean) | 13 | 0 | `a2a018d64` |
-| 957 | 哥德巴赫 | [`BsdClosureRadcomDerivRightShift`](lean/Conjectures/Goldbach/BsdClosureRadcomDerivRightShift.lean) | 12 | 0 | `32afe6cbf` |
-| 958 | 哥德巴赫 | [`BsdClosureEcSlopeOfNe`](lean/Conjectures/Goldbach/BsdClosureEcSlopeOfNe.lean) | 12 | 0 | `bffe10dbf` |
-| 959 | MOLS(10) | [`GradientDescentLemma`](lean/Conjectures/MolsTen/GradientDescentLemma.lean) | 12 | 0 | `0a216ca8a` |
-| 960 | 广义拉马努金猜想 | [`OpenOrbit`](lean/Conjectures/GeneralizedRamanujan/OpenOrbit.lean) | 12 | 0 | `597fa2a52` |
-| 961 | 朗兰兹纲领 | [`TensorSpectrum`](lean/Conjectures/Langlands/TensorSpectrum.lean) | 12 | 0 | `22d571bd0` |
-| 962 | 朗兰兹纲领 | [`CocycleLaw`](lean/Conjectures/Langlands/CocycleLaw.lean) | 12 | 0 | `055b4755e` |
-| 963 | 朗兰兹纲领（反驳） | [`Refute1ae7de938d8943b77b773b2a`](lean/Conjectures/Cuts/Refute1ae7de938d8943b77b773b2a.lean) | 12 | 0 | `3fbc877f2` |
-| 964 | MOLS(10) | [`SpectralNormalizationScalingBound`](lean/Conjectures/MolsTen/SpectralNormalizationScalingBound.lean) | 12 | 0 | `f5537f85f` |
-| 965 | MOLS(10) | [`LsmCompactionGeometricBound`](lean/Conjectures/MolsTen/LsmCompactionGeometricBound.lean) | 12 | 0 | `9e107d51f` |
-| 966 | MOLS(10) | [`AdaptiveComputationHaltingBound`](lean/Conjectures/MolsTen/AdaptiveComputationHaltingBound.lean) | 12 | 0 | `459753a19` |
-| 967 | 中心手稿 | [`HqqPairedTwistsPtWitnessNe`](lean/Conjectures/CenterManuscripts/HqqPairedTwistsPtWitnessNe.lean) | 12 | 0 | `cd05982ee` |
-| 968 | 哥德巴赫 | [`LiLiuMissPositiveRankCertificate`](lean/Conjectures/Goldbach/LiLiuMissPositiveRankCertificate.lean) | 12 | 0 | `829355f56` |
-| 969 | 哥德巴赫 | [`BlueType2B22FarGapResidualCertificate`](lean/Conjectures/Goldbach/BlueType2B22FarGapResidualCertificate.lean) | 12 | 0 | `6a1309645` |
-| 970 | 哥德巴赫 | [`TernaryWitnessPrimeMidpointInsertionCertificate`](lean/Conjectures/Goldbach/TernaryWitnessPrimeMidpointInsertionCertificate.lean) | 12 | 0 | `aa8ee0135` |
-| 971 | 哥德巴赫 | [`B13NondividingResidueOuterCertificate`](lean/Conjectures/Goldbach/B13NondividingResidueOuterCertificate.lean) | 12 | 0 | `8cfeebf09` |
-| 972 | 哥德巴赫 | [`Red2SemiprimeDiagonalDivisor`](lean/Conjectures/Goldbach/Red2SemiprimeDiagonalDivisor.lean) | 12 | 0 | `497c1f948` |
-| 973 | 哥德巴赫 | [`AlpogeDirectParityDivisorScale`](lean/Conjectures/Goldbach/AlpogeDirectParityDivisorScale.lean) | 12 | 0 | `7cbf8b453` |
-| 974 | 哥德巴赫 | [`AnfMinpGranvillePartitionParitySqueeze`](lean/Conjectures/Goldbach/AnfMinpGranvillePartitionParitySqueeze.lean) | 12 | 0 | `90891125d` |
-| 975 | 哥德巴赫 | [`ExploreSelbergSieveBinaryGoldbachFactorFourVsTwo`](lean/Conjectures/Goldbach/ExploreSelbergSieveBinaryGoldbachFactorFourVsTwo.lean) | 11 | 0 | `d6a9607bd` |
-| 976 | 哥德巴赫 | [`LiouvilleCubeEqualsSelf`](lean/Conjectures/Goldbach/LiouvilleCubeEqualsSelf.lean) | 11 | 0 | `34865f1a6` |
-| 977 | BSD 猜想 | [`ShaAvStarEuclideanCircumcenterpoint`](lean/Conjectures/Bsd/ShaAvStarEuclideanCircumcenterpoint.lean) | 11 | 3 | `ece6175c0` |
-| 978 | 哥德巴赫的另一猜想 | [`PortFiniteOfThirdException`](lean/Conjectures/GoldbachOther/PortFiniteOfThirdException.lean) | 11 | 0 | `b9a48fdd7` |
-| 979 | 哥德巴赫 | [`LiouvilleSquareCofactorInvariant`](lean/Conjectures/Goldbach/LiouvilleSquareCofactorInvariant.lean) | 10 | 0 | `08e201aed` |
-| 980 | BSD 猜想 | [`ShaAvStarEuclideanBrianchon`](lean/Conjectures/Bsd/ShaAvStarEuclideanBrianchon.lean) | 10 | 3 | `7eab994f7` |
-| 981 | MOLS(10) | [`LittleLawOccupancyCounting`](lean/Conjectures/MolsTen/LittleLawOccupancyCounting.lean) | 10 | 0 | `babc5e670` |
-| 982 | BSD 猜想 | [`ShaAvStarEuclideanPoncelet`](lean/Conjectures/Bsd/ShaAvStarEuclideanPoncelet.lean) | 10 | 3 | `0911adbc7` |
-| 983 | 哥德巴赫 | [`RoughGaussianFirstMassLowerCertificate`](lean/Conjectures/Goldbach/RoughGaussianFirstMassLowerCertificate.lean) | 10 | 0 | `a83b7492f` |
-| 984 | 哥德巴赫 | [`PythagoreanShiftSharedMarginalsCertificate`](lean/Conjectures/Goldbach/PythagoreanShiftSharedMarginalsCertificate.lean) | 10 | 0 | `8a9602df3` |
-| 985 | 哥德巴赫 | [`BlueCentralChenSmallFactorCapCertificate`](lean/Conjectures/Goldbach/BlueCentralChenSmallFactorCapCertificate.lean) | 10 | 0 | `341323d5d` |
-| 986 | 哥德巴赫 | [`R32OrderedPrimePairWindow`](lean/Conjectures/Goldbach/R32OrderedPrimePairWindow.lean) | 10 | 0 | `d3349bc6e` |
-| 987 | 哥德巴赫 | [`RedARoughThreeFactorProductSandwich`](lean/Conjectures/Goldbach/RedARoughThreeFactorProductSandwich.lean) | 10 | 0 | `164be84b5` |
-| 988 | 哥德巴赫 | [`ExploreOfflineZeroFractionSymmetryPairingBound`](lean/Conjectures/Goldbach/ExploreOfflineZeroFractionSymmetryPairingBound.lean) | 9 | 0 | `397a1c637` |
-| 989 | 哥德巴赫 | [`LiouvilleFourthPowerUnitSign`](lean/Conjectures/Goldbach/LiouvilleFourthPowerUnitSign.lean) | 9 | 0 | `4b3e3236a` |
-| 990 | 哥德巴赫 | [`LiouvilleSquaredSquareSign`](lean/Conjectures/Goldbach/LiouvilleSquaredSquareSign.lean) | 9 | 0 | `f6e7d9a04` |
-| 991 | BSD 猜想 | [`UpperAsmCoreAirportV1`](lean/Conjectures/Bsd/UpperAsmCoreAirportV1.lean) | 9 | 1 | `bd7ef222b` |
-| 992 | MOLS(10) | [`ChebyshevSumInequality`](lean/Conjectures/MolsTen/ChebyshevSumInequality.lean) | 9 | 0 | `509f57e18` |
-| 993 | 广义拉马努金猜想 | [`CompactReflection`](lean/Conjectures/GeneralizedRamanujan/CompactReflection.lean) | 9 | 0 | `a8b96b35d` |
-| 994 | MOLS(10) | [`ShamirSecretSharingThresholdCountingBound`](lean/Conjectures/MolsTen/ShamirSecretSharingThresholdCountingBound.lean) | 9 | 0 | `776ccf6ee` |
-| 995 | BSD 猜想 | [`ShaAvStarEuclideanSine`](lean/Conjectures/Bsd/ShaAvStarEuclideanSine.lean) | 9 | 3 | `b24749e16` |
-| 996 | BSD 猜想 | [`ShaAvStarEuclideanInradius`](lean/Conjectures/Bsd/ShaAvStarEuclideanInradius.lean) | 9 | 3 | `d58c793df` |
-| 997 | MOLS(10) | [`TransposeOrthogonalityCertificate`](lean/Conjectures/MolsTen/TransposeOrthogonalityCertificate.lean) | 9 | 0 | `12f3972c8` |
-| 998 | Kourovka 群论问题集 | [`UniformLogClassBoundAbelianConjclassesCardEq`](lean/Conjectures/Kourovka/UniformLogClassBoundAbelianConjclassesCardEq.lean) | 9 | 0 | `550ca7a74` |
-| 999 | 哥德巴赫 | [`SpectralPolynomialBoxCumulativeResidualCertificate`](lean/Conjectures/Goldbach/SpectralPolynomialBoxCumulativeResidualCertificate.lean) | 9 | 0 | `007d74897` |
-| 1000 | 哥德巴赫 | [`LinnikSinglePowerThirdSupportCertificate`](lean/Conjectures/Goldbach/LinnikSinglePowerThirdSupportCertificate.lean) | 9 | 0 | `6ab2c8060` |
-| 1001 | 哥德巴赫 | [`SynthSelbergUpperSieveMinusSatheP2NetMargin`](lean/Conjectures/Goldbach/SynthSelbergUpperSieveMinusSatheP2NetMargin.lean) | 8 | 0 | `6bd5e8eb7` |
-| 1002 | 哥德巴赫 | [`BsdClosureRadcomAleLe`](lean/Conjectures/Goldbach/BsdClosureRadcomAleLe.lean) | 8 | 0 | `5356311a3` |
-| 1003 | BSD 猜想 | [`ClosureP15RfBound`](lean/Conjectures/Bsd/ClosureP15RfBound.lean) | 8 | 1 | `9c8e31ca8` |
-| 1004 | BSD 猜想 | [`LowerP277C08SplitSpineGlue`](lean/Conjectures/Bsd/LowerP277C08SplitSpineGlue.lean) | 8 | 3 | `e57c99f3e` |
-| 1005 | 经典论文开放问题 | [`MarkelClassSizeBounds`](lean/Conjectures/PaperProblems/MarkelClassSizeBounds.lean) | 8 | 0 | `47433b123` |
-| 1006 | BSD 猜想 | [`UpperEchoFlashResonance`](lean/Conjectures/Bsd/UpperEchoFlashResonance.lean) | 8 | 1 | `33550e3ad` |
-| 1007 | BSD 猜想 | [`UpperAsmCoreFairwayV1`](lean/Conjectures/Bsd/UpperAsmCoreFairwayV1.lean) | 8 | 1 | `1ff852c12` |
-| 1008 | 广义拉马努金猜想 | [`GenericSlice`](lean/Conjectures/GeneralizedRamanujan/GenericSlice.lean) | 8 | 0 | `55604b871` |
-| 1009 | MOLS(10) | [`DouglasRachfordResidualIdentity`](lean/Conjectures/MolsTen/DouglasRachfordResidualIdentity.lean) | 8 | 0 | `fb65814e2` |
-| 1010 | MOLS(10) | [`DiffusionNoiseScheduleProductBound`](lean/Conjectures/MolsTen/DiffusionNoiseScheduleProductBound.lean) | 8 | 0 | `9cf45724b` |
-| 1011 | BSD 猜想 | [`ShaAvStarEuclideanPedalpoint`](lean/Conjectures/Bsd/ShaAvStarEuclideanPedalpoint.lean) | 8 | 3 | `66bb6e311` |
-| 1012 | 中心手稿 | [`HilbertRationalRankFromCertified`](lean/Conjectures/CenterManuscripts/HilbertRationalRankFromCertified.lean) | 8 | 0 | `a34a179a8` |
-| 1013 | 矩阵乘法的乘法次数 | [`RestrictionBilinearCertificate`](lean/Conjectures/MatmulRank/RestrictionBilinearCertificate.lean) | 8 | 0 | `3de5d922f` |
-| 1014 | 经典论文开放问题 | [`MarkelQuotientClassCountLe`](lean/Conjectures/PaperProblems/MarkelQuotientClassCountLe.lean) | 8 | 0 | `3fbe2431f` |
-| 1015 | MOLS(10) | [`DecisionTreeSortingLowerBound`](lean/Conjectures/MolsTen/DecisionTreeSortingLowerBound.lean) | 7 | 0 | `fedb6a060` |
-| 1016 | 哥德巴赫 | [`BlueDyadicRoughDampedMarginCertificate`](lean/Conjectures/Goldbach/BlueDyadicRoughDampedMarginCertificate.lean) | 7 | 0 | `80aaf6da6` |
-| 1017 | 哥德巴赫 | [`LiLiuCoprimePrimeNondivisor`](lean/Conjectures/Goldbach/LiLiuCoprimePrimeNondivisor.lean) | 7 | 0 | `90638bdde` |
-| 1018 | 哥德巴赫 | [`BsdClosureRadcomAleOfEps`](lean/Conjectures/Goldbach/BsdClosureRadcomAleOfEps.lean) | 6 | 0 | `c03b3016e` |
-| 1019 | BSD 猜想 | [`ClosureCohRhoRf`](lean/Conjectures/Bsd/ClosureCohRhoRf.lean) | 6 | 1 | `edf7868ee` |
-| 1020 | BSD 猜想 | [`ClosureCohIsrf`](lean/Conjectures/Bsd/ClosureCohIsrf.lean) | 6 | 1 | `6a584102f` |
-| 1021 | BSD 猜想 | [`ClosureP15RestrictionTheory`](lean/Conjectures/Bsd/ClosureP15RestrictionTheory.lean) | 6 | 1 | `a69f1174a` |
-| 1022 | BSD 猜想 | [`ClosureP15RfDefect`](lean/Conjectures/Bsd/ClosureP15RfDefect.lean) | 6 | 1 | `a0c56977f` |
-| 1023 | BSD 猜想 | [`ClosureP15RfMult`](lean/Conjectures/Bsd/ClosureP15RfMult.lean) | 6 | 1 | `0082dc34b` |
-| 1024 | BSD 猜想 | [`ClosureP15RfRho`](lean/Conjectures/Bsd/ClosureP15RfRho.lean) | 6 | 1 | `18bf2badc` |
-| 1025 | 哥德巴赫 | [`SquaresModEightValues`](lean/Conjectures/Goldbach/SquaresModEightValues.lean) | 6 | 0 | `7529db734` |
-| 1026 | 经典论文开放问题 | [`MarkelClassEquation`](lean/Conjectures/PaperProblems/MarkelClassEquation.lean) | 6 | 0 | `61093e77d` |
-| 1027 | MOLS(10) | [`LawvereFixedPointTheorem`](lean/Conjectures/MolsTen/LawvereFixedPointTheorem.lean) | 6 | 0 | `50dbb31b3` |
-| 1028 | 素性证书 | [`NonresidueCert139104940714063`](lean/Conjectures/PrimeCertificates/NonresidueCert139104940714063.lean) | 6 | 0 | `c2a4ef1c6` |
-| 1029 | MOLS(10) | [`VerletReversibilityIdentity`](lean/Conjectures/MolsTen/VerletReversibilityIdentity.lean) | 6 | 0 | `76620d0e0` |
-| 1030 | 素性证书 | [`Terndet98289070630026311522646756463905514442`](lean/Conjectures/PrimeCertificates/Terndet98289070630026311522646756463905514442.lean) | 6 | 0 | `d0bad39eb` |
-| 1031 | MOLS(10) | [`GradientClippingNormBound`](lean/Conjectures/MolsTen/GradientClippingNormBound.lean) | 6 | 0 | `5da8d208b` |
-| 1032 | 哥德巴赫 | [`FrontierAntispikeShiftTransferCertificate`](lean/Conjectures/Goldbach/FrontierAntispikeShiftTransferCertificate.lean) | 6 | 0 | `5c3b4bf5c` |
-| 1033 | 中心手稿 | [`HqqSeventeenPolyMergeCoeff`](lean/Conjectures/CenterManuscripts/HqqSeventeenPolyMergeCoeff.lean) | 6 | 0 | `8c7ab5b68` |
-| 1034 | 中心手稿 | [`HqqPairedTwistsOkProductSquarefree`](lean/Conjectures/CenterManuscripts/HqqPairedTwistsOkProductSquarefree.lean) | 6 | 0 | `f796e6099` |
-| 1035 | 哥德巴赫 | [`BinaryShiftSharedExponentCertificate`](lean/Conjectures/Goldbach/BinaryShiftSharedExponentCertificate.lean) | 6 | 0 | `417e8f463` |
-| 1036 | 哥德巴赫 | [`Gn24BistableWallNarcissus`](lean/Conjectures/Goldbach/Gn24BistableWallNarcissus.lean) | 6 | 0 | `54c438c00` |
-| 1037 | 经典论文开放问题 | [`MarkelClassSizeCentralizerIndex`](lean/Conjectures/PaperProblems/MarkelClassSizeCentralizerIndex.lean) | 5 | 0 | `24f6010f3` |
-| 1038 | 哥德巴赫 | [`LiLiuCentralPositiveObstructionCertificate`](lean/Conjectures/Goldbach/LiLiuCentralPositiveObstructionCertificate.lean) | 5 | 0 | `1402ad2cf` |
-| 1039 | 哥德巴赫 | [`B12SecondaryVaughanBilateralCertificate`](lean/Conjectures/Goldbach/B12SecondaryVaughanBilateralCertificate.lean) | 5 | 0 | `5b9ee6456` |
-| 1040 | 哥德巴赫 | [`BalancedChenPrimePairsCertificate`](lean/Conjectures/Goldbach/BalancedChenPrimePairsCertificate.lean) | 5 | 0 | `149695b76` |
-| 1041 | 哥德巴赫 | [`CubicBalancedGoldbachValuesCertificate`](lean/Conjectures/Goldbach/CubicBalancedGoldbachValuesCertificate.lean) | 5 | 0 | `c39779f9e` |
-| 1042 | 哥德巴赫 | [`ChenCommonPrimeTwoTargetsCertificate`](lean/Conjectures/Goldbach/ChenCommonPrimeTwoTargetsCertificate.lean) | 5 | 0 | `7d85ef71e` |
-| 1043 | 哥德巴赫 | [`ChenShortTargetWindowCertificate`](lean/Conjectures/Goldbach/ChenShortTargetWindowCertificate.lean) | 5 | 0 | `2842d6d33` |
-| 1044 | 哥德巴赫 | [`ChenTwoFactorWindowsCertificate`](lean/Conjectures/Goldbach/ChenTwoFactorWindowsCertificate.lean) | 5 | 0 | `3279fba5e` |
-| 1045 | 哥德巴赫 | [`BlueHeckeFiberShortDisplacementsCertificate`](lean/Conjectures/Goldbach/BlueHeckeFiberShortDisplacementsCertificate.lean) | 5 | 0 | `5cffc1fe0` |
-| 1046 | 哥德巴赫 | [`BlueRomanovLocalSmallShiftPairsCertificate`](lean/Conjectures/Goldbach/BlueRomanovLocalSmallShiftPairsCertificate.lean) | 5 | 0 | `4a827163f` |
-| 1047 | 哥德巴赫 | [`RomanovSeparatedBandSupportCertificate`](lean/Conjectures/Goldbach/RomanovSeparatedBandSupportCertificate.lean) | 5 | 0 | `b307f2563` |
-| 1048 | 哥德巴赫 | [`LinnikSinglePowerEscapeAtDoubleMissesCertificate`](lean/Conjectures/Goldbach/LinnikSinglePowerEscapeAtDoubleMissesCertificate.lean) | 5 | 0 | `6e6d98a87` |
-| 1049 | 哥德巴赫 | [`FixedWheelRenewalGapDriftCertificate`](lean/Conjectures/Goldbach/FixedWheelRenewalGapDriftCertificate.lean) | 5 | 0 | `c86b78a1a` |
-| 1050 | 哥德巴赫 | [`EisensteinTernaryGoldbachCertificate`](lean/Conjectures/Goldbach/EisensteinTernaryGoldbachCertificate.lean) | 5 | 0 | `9a89fe5a7` |
-| 1051 | 哥德巴赫 | [`PrimorialPrimitiveParityBlockEnergyCertificate`](lean/Conjectures/Goldbach/PrimorialPrimitiveParityBlockEnergyCertificate.lean) | 5 | 0 | `77c9d36fa` |
-| 1052 | 哥德巴赫 | [`GaussianNormPrimeAngleMinorTransferCertificate`](lean/Conjectures/Goldbach/GaussianNormPrimeAngleMinorTransferCertificate.lean) | 5 | 0 | `8470e07e0` |
-| 1053 | 哥德巴赫 | [`LiLiuSplitTwistedPairMassBudgetCertificate`](lean/Conjectures/Goldbach/LiLiuSplitTwistedPairMassBudgetCertificate.lean) | 5 | 0 | `d60bda85e` |
-| 1054 | 哥德巴赫 | [`LinnikOneCarryShortPrimeFirstMomentCertificate`](lean/Conjectures/Goldbach/LinnikOneCarryShortPrimeFirstMomentCertificate.lean) | 5 | 0 | `ed6820364` |
-| 1055 | 哥德巴赫 | [`Watt1995MultiplicativeExceptionalMaassLargeSieveCertificate`](lean/Conjectures/Goldbach/Watt1995MultiplicativeExceptionalMaassLargeSieveCertificate.lean) | 5 | 0 | `8e5205b1f` |
-| 1056 | 哥德巴赫 | [`GouModFourBalancedMultiplierDispersionCertificate`](lean/Conjectures/Goldbach/GouModFourBalancedMultiplierDispersionCertificate.lean) | 5 | 0 | `0c96420cc` |
-| 1057 | 哥德巴赫 | [`AntQneg7QuadrantBinaryConjectureCertificate`](lean/Conjectures/Goldbach/AntQneg7QuadrantBinaryConjectureCertificate.lean) | 5 | 0 | `501ce7241` |
-| 1058 | 哥德巴赫 | [`AlpogeDyadicOddZeroAdditiveWindowCertificate`](lean/Conjectures/Goldbach/AlpogeDyadicOddZeroAdditiveWindowCertificate.lean) | 5 | 0 | `5e8e6def2` |
-| 1059 | 哥德巴赫 | [`AlpogeDetectiveCubicTraceLowerTransferCertificate`](lean/Conjectures/Goldbach/AlpogeDetectiveCubicTraceLowerTransferCertificate.lean) | 5 | 0 | `09b6d40cc` |
-| 1060 | 哥德巴赫 | [`CkSqrtUnconditionalLiouvilleCertificate`](lean/Conjectures/Goldbach/CkSqrtUnconditionalLiouvilleCertificate.lean) | 5 | 0 | `907056b50` |
-| 1061 | 哥德巴赫 | [`AnfLemoineOddPrimesOpenCertificate`](lean/Conjectures/Goldbach/AnfLemoineOddPrimesOpenCertificate.lean) | 5 | 0 | `63ee0f384` |
-| 1062 | 哥德巴赫 | [`FiniteStandardMiddleTo3999999999857269825Certificate`](lean/Conjectures/Goldbach/FiniteStandardMiddleTo3999999999857269825Certificate.lean) | 5 | 0 | `f42ac83e0` |
-| 1063 | 哥德巴赫 | [`NtqLegFixedCertificate`](lean/Conjectures/Goldbach/NtqLegFixedCertificate.lean) | 5 | 0 | `230a7eced` |
-| 1064 | 哥德巴赫 | [`Gn10RamseyFusionCertificate`](lean/Conjectures/Goldbach/Gn10RamseyFusionCertificate.lean) | 5 | 0 | `650355c3e` |
-| 1065 | 哥德巴赫 | [`Gn25AdaptiveSecondOrderBalanceCertificate`](lean/Conjectures/Goldbach/Gn25AdaptiveSecondOrderBalanceCertificate.lean) | 5 | 0 | `d02241b20` |
-| 1066 | 哥德巴赫 | [`Gn37StackedGraphGenusCertificate`](lean/Conjectures/Goldbach/Gn37StackedGraphGenusCertificate.lean) | 5 | 0 | `45ae0d8a1` |
-| 1067 | 样本压缩猜想 | [`UniformRoundingS7LatestTightenedWinnerCertificate`](lean/Conjectures/SampleCompression/UniformRoundingS7LatestTightenedWinnerCertificate.lean) | 5 | 0 | `16e89a423` |
-| 1068 | 哥德巴赫 | [`Gn57ScaledBinaryMantissaCertificate`](lean/Conjectures/Goldbach/Gn57ScaledBinaryMantissaCertificate.lean) | 5 | 0 | `0e1d3d2f8` |
-| 1069 | 哥德巴赫 | [`Gs10InteriorLaneFaultCoreCertificate`](lean/Conjectures/Goldbach/Gs10InteriorLaneFaultCoreCertificate.lean) | 5 | 0 | `b8e7e06b1` |
-| 1070 | 哥德巴赫 | [`ExplorepDOctantPrimeFloorCertificate`](lean/Conjectures/Goldbach/ExplorepDOctantPrimeFloorCertificate.lean) | 5 | 0 | `74d6fbfef` |
-| 1071 | 哥德巴赫 | [`Gn06InversePermutationPatternCertificate`](lean/Conjectures/Goldbach/Gn06InversePermutationPatternCertificate.lean) | 5 | 0 | `be7536739` |
-| 1072 | 哥德巴赫 | [`LiouvilleCorrelationLimsupUnboundedWindowRecord`](lean/Conjectures/Goldbach/LiouvilleCorrelationLimsupUnboundedWindowRecord.lean) | 5 | 0 | `64386106c` |
-| 1073 | 哥德巴赫 | [`TernaryWitnessPrimeMidpointInsertionMidNote`](lean/Conjectures/Goldbach/TernaryWitnessPrimeMidpointInsertionMidNote.lean) | 5 | 0 | `d71d8547c` |
-| 1074 | 哥德巴赫 | [`LiuSmoothBformWeightedNote`](lean/Conjectures/Goldbach/LiuSmoothBformWeightedNote.lean) | 5 | 0 | `715cd1848` |
-| 1075 | 哥德巴赫 | [`TmGoldbach15BlankSearchSingletonList`](lean/Conjectures/Goldbach/TmGoldbach15BlankSearchSingletonList.lean) | 5 | 0 | `367596efa` |
-| 1076 | 样本压缩猜想 | [`UniformRoundingS7SharpenedWinnerCertificate`](lean/Conjectures/SampleCompression/UniformRoundingS7SharpenedWinnerCertificate.lean) | 5 | 0 | `85ecc5692` |
-| 1077 | 哥德巴赫 | [`TmGoldbach14BlankSearchOrchard`](lean/Conjectures/Goldbach/TmGoldbach14BlankSearchOrchard.lean) | 5 | 0 | `64f69e1a4` |
-| 1078 | 样本压缩猜想 | [`UniformRoundingS7FreshlyTightenedWinnerCertificate`](lean/Conjectures/SampleCompression/UniformRoundingS7FreshlyTightenedWinnerCertificate.lean) | 5 | 0 | `8adb75205` |
-| 1079 | 素性证书 | [`Pellcert3145957432880439877573562749820930923`](lean/Conjectures/PrimeCertificates/Pellcert3145957432880439877573562749820930923.lean) | 4 | 0 | `0db60c968` |
-| 1080 | 素性证书 | [`Pellcert1960496018625847459087726827123457296`](lean/Conjectures/PrimeCertificates/Pellcert1960496018625847459087726827123457296.lean) | 4 | 0 | `a662c94bd` |
-| 1081 | 中心手稿 | [`HqqSeventeenPolyConst`](lean/Conjectures/CenterManuscripts/HqqSeventeenPolyConst.lean) | 4 | 0 | `fab244451` |
-| 1082 | 中心手稿 | [`HilbertEllipticDecidablePred`](lean/Conjectures/CenterManuscripts/HilbertEllipticDecidablePred.lean) | 4 | 0 | `2e90484e9` |
-| 1083 | 哥德巴赫 | [`RoughFifthTwoPositiveWeightsSemiprimeNullCertificate`](lean/Conjectures/Goldbach/RoughFifthTwoPositiveWeightsSemiprimeNullCertificate.lean) | 4 | 0 | `d760c2d89` |
+| 229 | 哥德巴赫 | [`AllqHankelTail`](lean/Conjectures/Goldbach/AllqHankelTail.lean) | 187 | 0 | `79113dcaa` |
+| 230 | MOLS(10) | [`S4CyclicTwoBlockerExclusion`](lean/Conjectures/MolsTen/S4CyclicTwoBlockerExclusion.lean) | 186 | 0 | `824ed810d` |
+| 231 | MOLS(10) | [`S4SingletonDeficitBound`](lean/Conjectures/MolsTen/S4SingletonDeficitBound.lean) | 185 | 0 | `b39a85c40` |
+| 232 | 哥德巴赫 | [`Cond2CollisionSecond`](lean/Conjectures/Goldbach/Cond2CollisionSecond.lean) | 185 | 0 | `13d3776c4` |
+| 233 | 样本压缩猜想 | [`FiniteCoverMenu`](lean/Conjectures/SampleCompression/FiniteCoverMenu.lean) | 185 | 0 | `f9be17a9d` |
+| 234 | 哥德巴赫 | [`ZpMomentInversion`](lean/Conjectures/Goldbach/ZpMomentInversion.lean) | 183 | 0 | `51d03b687` |
+| 235 | BSD 猜想 | [`ClosureHwGGaussianUpgrade`](lean/Conjectures/Bsd/ClosureHwGGaussianUpgrade.lean) | 183 | 1 | `d0e4b5a65` |
+| 236 | BSD 猜想 | [`UpperSsBalletPerfV4`](lean/Conjectures/Bsd/UpperSsBalletPerfV4.lean) | 183 | 1 | `ab0bb6301` |
+| 237 | 函数域整体朗兰兹互反律与函子性 | [`SliceSocleGrowthRate`](lean/Conjectures/LanglandsBridges/SliceSocleGrowthRate.lean) | 180 | 0 | `c786b2fb8` |
+| 238 | 哥德巴赫 | [`Red2RoughMobiusLeastFactorStrict`](lean/Conjectures/Goldbach/Red2RoughMobiusLeastFactorStrict.lean) | 179 | 0 | `6ccaccbf7` |
+| 239 | 3n+1（考拉兹）猜想 | [`ImageLongRuns`](lean/Conjectures/Collatz/ImageLongRuns.lean) | 179 | 0 | `192f3d051` |
+| 240 | EDGE-Public 项目群 | [`HcInseparableSliceAndInvariantPullback`](lean/Conjectures/EdgePublic/HcInseparableSliceAndInvariantPullback.lean) | 179 | 0 | `1f174005d` |
+| 241 | Erdős 问题 | [`Hgt2CrossUnionPolynomial`](lean/Conjectures/Erdos/Hgt2CrossUnionPolynomial.lean) | 178 | 0 | `75235f4fd` |
+| 242 | 哥德巴赫 | [`AtgRampStability`](lean/Conjectures/Goldbach/AtgRampStability.lean) | 178 | 0 | `c37033b08` |
+| 243 | 函数域整体朗兰兹互反律与函子性 | [`WildTrialityImmersionObstruction`](lean/Conjectures/LanglandsBridges/WildTrialityImmersionObstruction.lean) | 177 | 0 | `c33b20eea` |
+| 244 | BSD 猜想（反驳） | [`Refute5d824f05e83f12b28fab79ff`](lean/Conjectures/Cuts/Refute5d824f05e83f12b28fab79ff.lean) | 176 | 1 | `0fe62ed8c` |
+| 245 | 函数域整体朗兰兹互反律与函子性 | [`OrthogonalSpectrumCriterion`](lean/Conjectures/LanglandsBridges/OrthogonalSpectrumCriterion.lean) | 176 | 0 | `5696dd2d3` |
+| 246 | 中心手稿 | [`HqqContactLift`](lean/Conjectures/CenterManuscripts/HqqContactLift.lean) | 175 | 0 | `7e2b027f7` |
+| 247 | 哥德巴赫 | [`AiDivisorInformation`](lean/Conjectures/Goldbach/AiDivisorInformation.lean) | 173 | 0 | `1c0ebc1b2` |
+| 248 | 函数域整体朗兰兹互反律与函子性 | [`CentralGraphLosslessProjection`](lean/Conjectures/LanglandsBridges/CentralGraphLosslessProjection.lean) | 173 | 0 | `b2586f41f` |
+| 249 | 哥德巴赫 | [`Hpz75mHistory`](lean/Conjectures/Goldbach/Hpz75mHistory.lean) | 171 | 0 | `d138eaa60` |
+| 250 | BSD 猜想 | [`ClosureC15Stage`](lean/Conjectures/Bsd/ClosureC15Stage.lean) | 166 | 1 | `7aba13c8e` |
+| 251 | Erdős 问题 | [`Hgt2PartPriceOrder`](lean/Conjectures/Erdos/Hgt2PartPriceOrder.lean) | 166 | 0 | `a4ce20de3` |
+| 252 | Erdős 问题 | [`Hgt2HalfVertexMix`](lean/Conjectures/Erdos/Hgt2HalfVertexMix.lean) | 164 | 0 | `6034b5424` |
+| 253 | 函数域整体朗兰兹互反律与函子性 | [`V3UnitarySimultaneousWildTwist`](lean/Conjectures/LanglandsBridges/V3UnitarySimultaneousWildTwist.lean) | 164 | 0 | `e9bcdffc2` |
+| 254 | 哥德巴赫 | [`AllqCubicJet`](lean/Conjectures/Goldbach/AllqCubicJet.lean) | 163 | 0 | `fcdd8132d` |
+| 255 | 哥德巴赫 | [`BsdClosureRadcomVarSpansLipAt`](lean/Conjectures/Goldbach/BsdClosureRadcomVarSpansLipAt.lean) | 162 | 0 | `255ed8b48` |
+| 256 | 函数域整体朗兰兹互反律与函子性 | [`ProjectiveTrialityTraceIntersection`](lean/Conjectures/LanglandsBridges/ProjectiveTrialityTraceIntersection.lean) | 159 | 0 | `3c3c1b944` |
+| 257 | 哥德巴赫 | [`Hpz49sRatio`](lean/Conjectures/Goldbach/Hpz49sRatio.lean) | 158 | 0 | `a4da996e3` |
+| 258 | 函数域整体朗兰兹互反律与函子性 | [`PinnedReturnRegularClosure`](lean/Conjectures/LanglandsBridges/PinnedReturnRegularClosure.lean) | 158 | 0 | `90c447cf2` |
+| 259 | 哥德巴赫 | [`ExplorepFSquarePoleResidue`](lean/Conjectures/Goldbach/ExplorepFSquarePoleResidue.lean) | 157 | 0 | `5ad661736` |
+| 260 | Erdős 问题 | [`Hgt2TwoClassPacking`](lean/Conjectures/Erdos/Hgt2TwoClassPacking.lean) | 156 | 0 | `6ccfe8254` |
+| 261 | EDGE-Public 项目群 | [`HcNilpotentFourierTransposeStabilization`](lean/Conjectures/EdgePublic/HcNilpotentFourierTransposeStabilization.lean) | 155 | 0 | `532b181bf` |
+| 262 | 正方形有理距离点问题 | [`PrimitiveModel`](lean/Conjectures/RationalDistanceSquare/PrimitiveModel.lean) | 155 | 0 | `af176f00f` |
+| 263 | BSD 猜想 | [`ShaAvStarEuclideanThales`](lean/Conjectures/Bsd/ShaAvStarEuclideanThales.lean) | 154 | 3 | `390010602` |
+| 264 | 刘济豪 liuxiv 论文形式化 | [`ExceptionalWeylPrimitiveOrders`](lean/Conjectures/Liuxiv/ExceptionalWeylPrimitiveOrders.lean) | 154 | 0 | `01879dc80` |
+| 265 | Erdős 问题 | [`Hgt2PartialClassMatching`](lean/Conjectures/Erdos/Hgt2PartialClassMatching.lean) | 153 | 0 | `4f95279a0` |
+| 266 | Elliott–Halberstam 矩方法前沿 | [`YounglogfreeKernelCurvature`](lean/Conjectures/EhMomentFrontier/YounglogfreeKernelCurvature.lean) | 153 | 0 | `b30864c88` |
+| 267 | 样本压缩猜想 | [`LabeledDiscountDuality`](lean/Conjectures/SampleCompression/LabeledDiscountDuality.lean) | 152 | 0 | `1826ce7da` |
+| 268 | 正方形有理距离点问题 | [`QuarticFactorSplit`](lean/Conjectures/RationalDistanceSquare/QuarticFactorSplit.lean) | 151 | 0 | `336fd3e27` |
+| 269 | Erdős 问题 | [`SmoothTriplesShortLagWindow`](lean/Conjectures/Erdos/SmoothTriplesShortLagWindow.lean) | 150 | 0 | `ca154c3eb` |
+| 270 | 哥德巴赫 | [`AlpogeWangDeterminantFiberBudget`](lean/Conjectures/Goldbach/AlpogeWangDeterminantFiberBudget.lean) | 149 | 0 | `1f37aa858` |
+| 271 | 函数域整体朗兰兹互反律与函子性 | [`SquareDetectionInSixthPowerFrames`](lean/Conjectures/LanglandsBridges/SquareDetectionInSixthPowerFrames.lean) | 149 | 0 | `a07497391` |
+| 272 | Erdős 问题 | [`Hgt2FixedTableAvoidance`](lean/Conjectures/Erdos/Hgt2FixedTableAvoidance.lean) | 147 | 0 | `949b3eb60` |
+| 273 | Erdős 问题 | [`Hgt2WalshSliceMass`](lean/Conjectures/Erdos/Hgt2WalshSliceMass.lean) | 147 | 0 | `306ca267b` |
+| 274 | EDGE-Public 项目群 | [`HcCompactDirectionsNecessaryCriterion`](lean/Conjectures/EdgePublic/HcCompactDirectionsNecessaryCriterion.lean) | 147 | 0 | `06f52f8db` |
+| 275 | BSD 猜想 | [`ClosureShaArchTheory`](lean/Conjectures/Bsd/ClosureShaArchTheory.lean) | 146 | 1 | `3d2e881b1` |
+| 276 | 哥德巴赫 | [`LiLiuLiftedOddSplit`](lean/Conjectures/Goldbach/LiLiuLiftedOddSplit.lean) | 146 | 1 | `2adf136fa` |
+| 277 | Elliott–Halberstam 矩方法前沿 | [`YounglogfreeMertensBalance`](lean/Conjectures/EhMomentFrontier/YounglogfreeMertensBalance.lean) | 146 | 0 | `148571e7d` |
+| 278 | 函数域整体朗兰兹互反律与函子性 | [`PrincipalSectorAtLevel`](lean/Conjectures/LanglandsBridges/PrincipalSectorAtLevel.lean) | 145 | 0 | `3c1da8030` |
+| 279 | 函数域整体朗兰兹互反律与函子性 | [`RelativeCriticalFunctionObstruction`](lean/Conjectures/LanglandsBridges/RelativeCriticalFunctionObstruction.lean) | 144 | 0 | `86de9a250` |
+| 280 | BSD 猜想 | [`ShaAvArenaEdgeVariance`](lean/Conjectures/Bsd/ShaAvArenaEdgeVariance.lean) | 143 | 3 | `887475a1c` |
+| 281 | 哥德巴赫 | [`SynthB47PrimeGapEnergyToPositiveDensityGoldbach`](lean/Conjectures/Goldbach/SynthB47PrimeGapEnergyToPositiveDensityGoldbach.lean) | 141 | 0 | `2acd16ac8` |
+| 282 | 哥德巴赫 | [`SynthFkmPolyaVinogradovPrimeTracePowerSaving`](lean/Conjectures/Goldbach/SynthFkmPolyaVinogradovPrimeTracePowerSaving.lean) | 141 | 0 | `4f181d51e` |
+| 283 | 函数域整体朗兰兹互反律与函子性 | [`V4GlobalReductiveHopfPresentation`](lean/Conjectures/LanglandsBridges/V4GlobalReductiveHopfPresentation.lean) | 140 | 1 | `b5defec31` |
+| 284 | 广义拉马努金猜想 | [`NilpotentDoubleTrace`](lean/Conjectures/GeneralizedRamanujan/NilpotentDoubleTrace.lean) | 139 | 0 | `92294263d` |
+| 285 | 函数域整体朗兰兹互反律与函子性 | [`NormalizedAbelOriginModel`](lean/Conjectures/LanglandsBridges/NormalizedAbelOriginModel.lean) | 139 | 0 | `2509d6fa6` |
+| 286 | 哥德巴赫 | [`ExploreDyadic2kLevelsetMinorArcL2Energy`](lean/Conjectures/Goldbach/ExploreDyadic2kLevelsetMinorArcL2Energy.lean) | 137 | 0 | `b464d5d85` |
+| 287 | 哥德巴赫 | [`Cond2BinomialWindow`](lean/Conjectures/Goldbach/Cond2BinomialWindow.lean) | 137 | 0 | `f6052a73c` |
+| 288 | 哥德巴赫 | [`Cond2NewtonLayers`](lean/Conjectures/Goldbach/Cond2NewtonLayers.lean) | 137 | 0 | `fb83dbdfe` |
+| 289 | 函数域整体朗兰兹互反律与函子性 | [`CommonMinorSpecialization`](lean/Conjectures/LanglandsBridges/CommonMinorSpecialization.lean) | 137 | 0 | `f9405935e` |
+| 290 | 函数域整体朗兰兹互反律与函子性 | [`VerticalFourAxisTraceCriterion`](lean/Conjectures/LanglandsBridges/VerticalFourAxisTraceCriterion.lean) | 137 | 0 | `8d47897f6` |
+| 291 | BSD 猜想 | [`ClosureErDownFinishHwTests`](lean/Conjectures/Bsd/ClosureErDownFinishHwTests.lean) | 136 | 1 | `fabea3aaa` |
+| 292 | BSD 猜想 | [`ClosureHwEnSysIntegral`](lean/Conjectures/Bsd/ClosureHwEnSysIntegral.lean) | 136 | 1 | `978846604` |
+| 293 | BSD 猜想 | [`ClosureShaAssemblyImpossible`](lean/Conjectures/Bsd/ClosureShaAssemblyImpossible.lean) | 135 | 1 | `5ae328483` |
+| 294 | 3n+1（考拉兹）猜想 | [`ArcPrefixCapacity`](lean/Conjectures/Collatz/ArcPrefixCapacity.lean) | 135 | 0 | `fa800ad3d` |
+| 295 | 刘济豪 liuxiv 论文形式化 | [`CurveScatteringSimpleResidue`](lean/Conjectures/Liuxiv/CurveScatteringSimpleResidue.lean) | 135 | 0 | `68d503df8` |
+| 296 | Erdős 问题 | [`Hgt2ThirdCluster`](lean/Conjectures/Erdos/Hgt2ThirdCluster.lean) | 134 | 0 | `a622e30af` |
+| 297 | BSD 猜想 | [`ClosureVmarkSeedReduction`](lean/Conjectures/Bsd/ClosureVmarkSeedReduction.lean) | 134 | 1 | `bb5196e59` |
+| 298 | 函数域整体朗兰兹互反律与函子性 | [`InertUnitDescent`](lean/Conjectures/LanglandsBridges/InertUnitDescent.lean) | 134 | 0 | `6289de032` |
+| 299 | BSD 猜想（反驳） | [`Refute12f19224c73147ad541fba2b`](lean/Conjectures/Cuts/Refute12f19224c73147ad541fba2b.lean) | 132 | 1 | `f7d4c98ca` |
+| 300 | Erdős 问题 | [`Hgt2SwitchCorrelation`](lean/Conjectures/Erdos/Hgt2SwitchCorrelation.lean) | 131 | 0 | `086e218e7` |
+| 301 | Erdős 问题 | [`Hgt2SharedCoordinates`](lean/Conjectures/Erdos/Hgt2SharedCoordinates.lean) | 130 | 0 | `a9c0938f9` |
+| 302 | 哥德巴赫 | [`SynthB47AnnulusVsSquarefreeParityJointSurvival`](lean/Conjectures/Goldbach/SynthB47AnnulusVsSquarefreeParityJointSurvival.lean) | 129 | 0 | `174371050` |
+| 303 | K₆₄ 的完美 1-因子分解 | [`K28PerfectOneFactorization`](lean/Conjectures/PerfectFactorsSixtyFour/K28PerfectOneFactorization.lean) | 129 | 0 | `d28313333` |
+| 304 | Erdős 问题 | [`E1191QuadraticResiduePacking`](lean/Conjectures/Erdos/E1191QuadraticResiduePacking.lean) | 128 | 0 | `6caf5a38d` |
+| 305 | 哥德巴赫 | [`SynthDirichletHyperbolaExactFiniteIdentity`](lean/Conjectures/Goldbach/SynthDirichletHyperbolaExactFiniteIdentity.lean) | 127 | 0 | `63cc32c8c` |
+| 306 | BSD 猜想 | [`ClosureHwClutchAllocationScores`](lean/Conjectures/Bsd/ClosureHwClutchAllocationScores.lean) | 127 | 2 | `c1b6801de` |
+| 307 | 函数域整体朗兰兹互反律与函子性 | [`V3LeviSplitCentralPeriodBound`](lean/Conjectures/LanglandsBridges/V3LeviSplitCentralPeriodBound.lean) | 127 | 0 | `7c413c4ae` |
+| 308 | BSD 猜想 | [`LowerWavebMixCompareBeamV2`](lean/Conjectures/Bsd/LowerWavebMixCompareBeamV2.lean) | 124 | 1 | `0248ebb32` |
+| 309 | Erdős 问题 | [`SidonExactExtensionStateForAFullWindow`](lean/Conjectures/Erdos/SidonExactExtensionStateForAFullWindow.lean) | 123 | 0 | `0f73f0e86` |
+| 310 | 哥德巴赫（反驳） | [`Refuteea5b8db6a9abddd7f52a862a`](lean/Conjectures/Cuts/Refuteea5b8db6a9abddd7f52a862a.lean) | 123 | 0 | `8a723a94c` |
+| 311 | Erdős 问题 | [`Hgt2TripleLaw`](lean/Conjectures/Erdos/Hgt2TripleLaw.lean) | 123 | 0 | `0e5c94ed1` |
+| 312 | 正方形有理距离点问题 | [`SparseSplit`](lean/Conjectures/RationalDistanceSquare/SparseSplit.lean) | 123 | 0 | `3fbaa1643` |
+| 313 | 哥德巴赫 | [`AntZneg5OddClassZeroBinaryPrimeSums`](lean/Conjectures/Goldbach/AntZneg5OddClassZeroBinaryPrimeSums.lean) | 122 | 0 | `0c179c152` |
+| 314 | 哥德巴赫 | [`Hpz75aSplit`](lean/Conjectures/Goldbach/Hpz75aSplit.lean) | 122 | 0 | `8555db995` |
+| 315 | BSD 猜想 | [`ClosureErCouponsAndChoreo`](lean/Conjectures/Bsd/ClosureErCouponsAndChoreo.lean) | 122 | 1 | `223ae3cec` |
+| 316 | MOLS(10) | [`S4ArrayIsotopyInvariance`](lean/Conjectures/MolsTen/S4ArrayIsotopyInvariance.lean) | 121 | 0 | `a45c8c6be` |
+| 317 | Erdős 问题 | [`Hgt2CrossEnergy`](lean/Conjectures/Erdos/Hgt2CrossEnergy.lean) | 121 | 0 | `061d92e91` |
+| 318 | BSD 猜想 | [`WavefC09EnergyTransfer`](lean/Conjectures/Bsd/WavefC09EnergyTransfer.lean) | 121 | 1 | `6ef729feb` |
+| 319 | 函数域整体朗兰兹互反律与函子性 | [`V213Part4CoherentProjectiveProjection`](lean/Conjectures/LanglandsBridges/V213Part4CoherentProjectiveProjection.lean) | 121 | 0 | `530d48a98` |
+| 320 | BSD 猜想 | [`ShaAvStarEuclideanBessel`](lean/Conjectures/Bsd/ShaAvStarEuclideanBessel.lean) | 120 | 3 | `76de2957e` |
+| 321 | BSD 猜想 | [`ClosureHwStepAggregationCauchy`](lean/Conjectures/Bsd/ClosureHwStepAggregationCauchy.lean) | 119 | 1 | `0045d9be7` |
+| 322 | EDGE-Public 项目群 | [`TothKilledPropagation`](lean/Conjectures/EdgePublic/TothKilledPropagation.lean) | 119 | 0 | `507f500c3` |
+| 323 | BSD 猜想 | [`ClosureHwGearGainBracketUpper`](lean/Conjectures/Bsd/ClosureHwGearGainBracketUpper.lean) | 118 | 2 | `4d897c57f` |
+| 324 | 中心手稿 | [`HqqIntervalProjection`](lean/Conjectures/CenterManuscripts/HqqIntervalProjection.lean) | 118 | 0 | `4bc8815e7` |
+| 325 | 广义拉马努金猜想 | [`GenericLocalAssembly`](lean/Conjectures/GeneralizedRamanujan/GenericLocalAssembly.lean) | 118 | 0 | `d325cd1c3` |
+| 326 | 斯坦纳系 S(4,5,21) | [`TricosadMarigoldResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/TricosadMarigoldResidualCertificate.lean) | 118 | 0 | `3ddb78b91` |
+| 327 | 函数域整体朗兰兹互反律与函子性 | [`UniformCyclicCharacterTest`](lean/Conjectures/LanglandsBridges/UniformCyclicCharacterTest.lean) | 118 | 0 | `92c8e3d17` |
+| 328 | BSD 猜想 | [`ClosureErVfProducerRun`](lean/Conjectures/Bsd/ClosureErVfProducerRun.lean) | 117 | 1 | `430497f67` |
+| 329 | BSD 猜想 | [`BridgeUpperRankUpperRational`](lean/Conjectures/Bsd/BridgeUpperRankUpperRational.lean) | 117 | 6 | `3d2372385` |
+| 330 | 哥德巴赫 | [`SynthB48BalasubramanianHoheiselUnifiedWindowGate`](lean/Conjectures/Goldbach/SynthB48BalasubramanianHoheiselUnifiedWindowGate.lean) | 116 | 0 | `43cd6b3a2` |
+| 331 | MOLS(10) | [`S4BcReindexingBridge`](lean/Conjectures/MolsTen/S4BcReindexingBridge.lean) | 116 | 0 | `399b7e44e` |
+| 332 | 中心手稿 | [`CuspSquareCoefficients`](lean/Conjectures/CenterManuscripts/CuspSquareCoefficients.lean) | 116 | 0 | `d02ddb810` |
+| 333 | 函数域整体朗兰兹互反律与函子性 | [`HorizontalNilpotentComponentExclusion`](lean/Conjectures/LanglandsBridges/HorizontalNilpotentComponentExclusion.lean) | 116 | 0 | `7ce7a5dae` |
+| 334 | MOLS(10) | [`S4Order4LatinDichotomy`](lean/Conjectures/MolsTen/S4Order4LatinDichotomy.lean) | 115 | 0 | `bca427a00` |
+| 335 | 3n+1（考拉兹）猜想 | [`ArcSquareFrequency`](lean/Conjectures/Collatz/ArcSquareFrequency.lean) | 114 | 0 | `0da34c6b3` |
+| 336 | 哥德巴赫 | [`AsymptoticSieveRoughDivisorFactorProfile`](lean/Conjectures/Goldbach/AsymptoticSieveRoughDivisorFactorProfile.lean) | 113 | 0 | `e436988e3` |
+| 337 | MOLS(10) | [`UuBranchEliminator`](lean/Conjectures/MolsTen/UuBranchEliminator.lean) | 112 | 3 | `65e15fd86` |
+| 338 | 3n+1（考拉兹）猜想 | [`ArcCeilingCount`](lean/Conjectures/Collatz/ArcCeilingCount.lean) | 112 | 0 | `e4676f226` |
+| 339 | 函数域整体朗兰兹互反律与函子性 | [`IteratedPureStepGradedRetract`](lean/Conjectures/LanglandsBridges/IteratedPureStepGradedRetract.lean) | 111 | 0 | `229fdb006` |
+| 340 | BSD 猜想 | [`ClosureLabelDoobPredictableQvApi`](lean/Conjectures/Bsd/ClosureLabelDoobPredictableQvApi.lean) | 109 | 3 | `d5cea7adc` |
+| 341 | BSD 猜想 | [`ClosureHwLegalStepPlanckOscillatorMalusDiagonalCharge`](lean/Conjectures/Bsd/ClosureHwLegalStepPlanckOscillatorMalusDiagonalCharge.lean) | 109 | 0 | `c409a6e8f` |
+| 342 | 哥德巴赫 | [`ExploreB47SumVsDifferenceEnergyExactIdentity`](lean/Conjectures/Goldbach/ExploreB47SumVsDifferenceEnergyExactIdentity.lean) | 108 | 0 | `d11082087` |
+| 343 | 斯坦纳系 S(4,5,21) | [`HeptadecadMapleResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/HeptadecadMapleResidualCertificate.lean) | 108 | 0 | `7d6f01134` |
+| 344 | 广义拉马努金猜想 | [`UniformCuspSupport`](lean/Conjectures/GeneralizedRamanujan/UniformCuspSupport.lean) | 108 | 1 | `eddb28da8` |
+| 345 | 函数域整体朗兰兹互反律与函子性 | [`DanusClockShiftCentralizer`](lean/Conjectures/LanglandsBridges/DanusClockShiftCentralizer.lean) | 108 | 0 | `738e7ba89` |
+| 346 | MOLS(10) | [`S4CyclicVxExclusion`](lean/Conjectures/MolsTen/S4CyclicVxExclusion.lean) | 107 | 0 | `227e382aa` |
+| 347 | MOLS(10) | [`S4UnmarkedLevelTwoFar`](lean/Conjectures/MolsTen/S4UnmarkedLevelTwoFar.lean) | 107 | 0 | `4e7604514` |
+| 348 | BSD 猜想 | [`ClosureBook2PageTransportTheory`](lean/Conjectures/Bsd/ClosureBook2PageTransportTheory.lean) | 107 | 1 | `2441023bd` |
+| 349 | 函数域整体朗兰兹互反律与函子性 | [`ValuationSeparation`](lean/Conjectures/LanglandsBridges/ValuationSeparation.lean) | 107 | 0 | `77166249b` |
+| 350 | 3n+1（考拉兹）猜想 | [`ArcAssembly`](lean/Conjectures/Collatz/ArcAssembly.lean) | 105 | 0 | `438f348b0` |
+| 351 | 函数域整体朗兰兹互反律与函子性 | [`GysinOriginScalarCoaction`](lean/Conjectures/LanglandsBridges/GysinOriginScalarCoaction.lean) | 105 | 0 | `f4b7b3ec1` |
+| 352 | 函数域整体朗兰兹互反律与函子性 | [`E7DisjointPairSimultaneousReturns`](lean/Conjectures/LanglandsBridges/E7DisjointPairSimultaneousReturns.lean) | 105 | 0 | `5a22f646f` |
+| 353 | BSD 猜想 | [`ClosureLabelEmVariationalApi`](lean/Conjectures/Bsd/ClosureLabelEmVariationalApi.lean) | 104 | 3 | `4f3f96b56` |
+| 354 | 函数域整体朗兰兹互反律与函子性 | [`FrobeniusJoinComponents`](lean/Conjectures/LanglandsBridges/FrobeniusJoinComponents.lean) | 104 | 0 | `417a993d7` |
+| 355 | Erdős 问题 | [`Hgt2ParallelLabels`](lean/Conjectures/Erdos/Hgt2ParallelLabels.lean) | 103 | 0 | `57ad94911` |
+| 356 | 哥德巴赫 | [`Cond2SubsetVariance`](lean/Conjectures/Goldbach/Cond2SubsetVariance.lean) | 103 | 0 | `df71226fe` |
+| 357 | 哥德巴赫 | [`BlueHeckeFiberLongCertificate`](lean/Conjectures/Goldbach/BlueHeckeFiberLongCertificate.lean) | 103 | 0 | `5d901f5da` |
+| 358 | 函数域整体朗兰兹互反律与函子性 | [`TypeAProjectiveCommutant`](lean/Conjectures/LanglandsBridges/TypeAProjectiveCommutant.lean) | 103 | 0 | `84fb205ac` |
+| 359 | 函数域整体朗兰兹互反律与函子性 | [`DeterminantTensorRetract`](lean/Conjectures/LanglandsBridges/DeterminantTensorRetract.lean) | 102 | 0 | `beb754b16` |
+| 360 | 函数域整体朗兰兹互反律与函子性 | [`DanusOrthogonalCuspSection`](lean/Conjectures/LanglandsBridges/DanusOrthogonalCuspSection.lean) | 102 | 0 | `4f306da66` |
+| 361 | 函数域整体朗兰兹互反律与函子性 | [`DanusMiddleFlagBranchCount`](lean/Conjectures/LanglandsBridges/DanusMiddleFlagBranchCount.lean) | 102 | 0 | `21aea8efa` |
+| 362 | 哥德巴赫 | [`RoughFifthComplementMinfacBand`](lean/Conjectures/Goldbach/RoughFifthComplementMinfacBand.lean) | 102 | 0 | `fb99b9743` |
+| 363 | 斯坦纳系 S(4,5,21) | [`HenicosadAmberResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/HenicosadAmberResidualCertificate.lean) | 101 | 0 | `c1775f6e4` |
+| 364 | 刘济豪 liuxiv 论文形式化 | [`Oai158RestrictedJordan`](lean/Conjectures/Liuxiv/Oai158RestrictedJordan.lean) | 100 | 0 | `14894954e` |
+| 365 | 斯坦纳系 S(4,5,21) | [`HexadPairedExclusionCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/HexadPairedExclusionCertificate.lean) | 100 | 0 | `71d365057` |
+| 366 | 函数域整体朗兰兹互反律与函子性 | [`LatticeTestSpan`](lean/Conjectures/LanglandsBridges/LatticeTestSpan.lean) | 100 | 0 | `0994f4aee` |
+| 367 | BSD 猜想 | [`LowerP277C06StageGlue`](lean/Conjectures/Bsd/LowerP277C06StageGlue.lean) | 99 | 3 | `3ccbca8d1` |
+| 368 | 3n+1（考拉兹）猜想 | [`ImageFirstHitPhase`](lean/Conjectures/Collatz/ImageFirstHitPhase.lean) | 99 | 0 | `99b2689c9` |
+| 369 | 函数域整体朗兰兹互反律与函子性 | [`InertMiddleUnipotentFibres`](lean/Conjectures/LanglandsBridges/InertMiddleUnipotentFibres.lean) | 99 | 0 | `8fca26706` |
+| 370 | BSD 猜想 | [`PortLeadingExistenceOfLfunctionOrderNumberField`](lean/Conjectures/Bsd/PortLeadingExistenceOfLfunctionOrderNumberField.lean) | 98 | 0 | `0a16483cc` |
+| 371 | 哥德巴赫 | [`AlpogeWangLowFareyScaledPoisson`](lean/Conjectures/Goldbach/AlpogeWangLowFareyScaledPoisson.lean) | 97 | 0 | `1a7f237d2` |
+| 372 | 哥德巴赫 | [`SynthFreiman3k4VsAdditiveEnergyDichotomy`](lean/Conjectures/Goldbach/SynthFreiman3k4VsAdditiveEnergyDichotomy.lean) | 97 | 0 | `815eb2ec2` |
+| 373 | Erdős 问题 | [`E66IntervalExceptionBudget`](lean/Conjectures/Erdos/E66IntervalExceptionBudget.lean) | 97 | 0 | `c2b71de37` |
+| 374 | MOLS(10) | [`S4IndexedFarTraceLaw`](lean/Conjectures/MolsTen/S4IndexedFarTraceLaw.lean) | 97 | 0 | `ee4efb967` |
+| 375 | BSD 猜想 | [`ClosureLabelBranchingProcessApi`](lean/Conjectures/Bsd/ClosureLabelBranchingProcessApi.lean) | 97 | 3 | `1e03865a8` |
+| 376 | 函数域整体朗兰兹互反律与函子性 | [`SquareCriticalHyperplaneUniformVanishing`](lean/Conjectures/LanglandsBridges/SquareCriticalHyperplaneUniformVanishing.lean) | 97 | 0 | `69d1933da` |
+| 377 | 函数域整体朗兰兹互反律与函子性 | [`DanusContactOpenCoordinate`](lean/Conjectures/LanglandsBridges/DanusContactOpenCoordinate.lean) | 97 | 0 | `e85349632` |
+| 378 | 哥德巴赫 | [`SieveParityU4BeurlingComplementExclusion`](lean/Conjectures/Goldbach/SieveParityU4BeurlingComplementExclusion.lean) | 97 | 0 | `3767509e2` |
+| 379 | 哥德巴赫 | [`ExploreDyadic2kCubicGowers8vertexDifferenceLaw`](lean/Conjectures/Goldbach/ExploreDyadic2kCubicGowers8vertexDifferenceLaw.lean) | 96 | 0 | `76a8afdb2` |
+| 380 | 刘济豪 liuxiv 论文形式化 | [`SignedWeylScatteringCocycle`](lean/Conjectures/Liuxiv/SignedWeylScatteringCocycle.lean) | 96 | 0 | `8b29a463d` |
+| 381 | 正方形有理距离点问题 | [`FiveSecondStep`](lean/Conjectures/RationalDistanceSquare/FiveSecondStep.lean) | 96 | 0 | `62e137b75` |
+| 382 | 哥德巴赫 | [`SynthSingularSeriesUpperBoundViaPrimorialLoglog`](lean/Conjectures/Goldbach/SynthSingularSeriesUpperBoundViaPrimorialLoglog.lean) | 95 | 0 | `0cc7226e3` |
+| 383 | 哥德巴赫 | [`Cond2MarkedTail`](lean/Conjectures/Goldbach/Cond2MarkedTail.lean) | 95 | 0 | `db2bc01ba` |
+| 384 | 哥德巴赫 | [`RoughS0HalfEnergyZeroConvolutionAdversaryCore`](lean/Conjectures/Goldbach/RoughS0HalfEnergyZeroConvolutionAdversaryCore.lean) | 95 | 0 | `517894d4a` |
+| 385 | 经典论文开放问题 | [`MarkelDistinctProductOnePairCountEvenGeSix`](lean/Conjectures/PaperProblems/MarkelDistinctProductOnePairCountEvenGeSix.lean) | 95 | 0 | `abb21a0d8` |
+| 386 | 斯坦纳系 S(4,5,21) | [`QuadStepModeComplementResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/QuadStepModeComplementResidualCertificate.lean) | 95 | 0 | `3c1ad9ad8` |
+| 387 | 函数域整体朗兰兹互反律与函子性 | [`DanusF4FlagChartOverlap`](lean/Conjectures/LanglandsBridges/DanusF4FlagChartOverlap.lean) | 95 | 0 | `41f35d291` |
+| 388 | Elliott–Halberstam 矩方法前沿 | [`YounglogfreeConductors`](lean/Conjectures/EhMomentFrontier/YounglogfreeConductors.lean) | 95 | 0 | `63c4af1e5` |
+| 389 | 哥德巴赫 | [`PortWangSquarefreeOccupationFactorialCount`](lean/Conjectures/Goldbach/PortWangSquarefreeOccupationFactorialCount.lean) | 94 | 0 | `4b7de3ff8` |
+| 390 | Erdős 问题 | [`Hgt2LayerKraft`](lean/Conjectures/Erdos/Hgt2LayerKraft.lean) | 94 | 0 | `08646babc` |
+| 391 | BSD 猜想 | [`ClosureVmarkCopairApi`](lean/Conjectures/Bsd/ClosureVmarkCopairApi.lean) | 94 | 1 | `100c43021` |
+| 392 | 函数域整体朗兰兹互反律与函子性 | [`DanusAdjointE7DominantInterval`](lean/Conjectures/LanglandsBridges/DanusAdjointE7DominantInterval.lean) | 94 | 0 | `78041410c` |
+| 393 | BSD 猜想 | [`LowerWavebMixSupportAlignV2`](lean/Conjectures/Bsd/LowerWavebMixSupportAlignV2.lean) | 93 | 1 | `d7beb04f4` |
+| 394 | 斯坦纳系 S(4,5,21) | [`NamedQuintupleCrossAnchorCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/NamedQuintupleCrossAnchorCertificate.lean) | 93 | 0 | `0b6323143` |
+| 395 | BSD 猜想 | [`WaveeP347ChartFoldReflDelta`](lean/Conjectures/Bsd/WaveeP347ChartFoldReflDelta.lean) | 92 | 4 | `b34df49e5` |
+| 396 | 函数域整体朗兰兹互反律与函子性 | [`DanusMinusculeHeightPlane`](lean/Conjectures/LanglandsBridges/DanusMinusculeHeightPlane.lean) | 92 | 0 | `e6b0036d4` |
+| 397 | EDGE-Public 项目群 | [`HcCompoundMinorUltrametricBound`](lean/Conjectures/EdgePublic/HcCompoundMinorUltrametricBound.lean) | 92 | 0 | `e8af30276` |
+| 398 | BSD 猜想 | [`PortWeakLeadingShaNumberField`](lean/Conjectures/Bsd/PortWeakLeadingShaNumberField.lean) | 91 | 0 | `5ba3e368d` |
+| 399 | Elliott–Halberstam 矩方法前沿 | [`YounglogfreeMainAssembly`](lean/Conjectures/EhMomentFrontier/YounglogfreeMainAssembly.lean) | 91 | 0 | `ad64a9c3f` |
+| 400 | 哥德巴赫 | [`SynthShiftedPrimeRichertKuhnGoldbachP2Density`](lean/Conjectures/Goldbach/SynthShiftedPrimeRichertKuhnGoldbachP2Density.lean) | 90 | 0 | `e8b5b5e70` |
+| 401 | BSD 猜想 | [`ClosureRcSqSweepEuler`](lean/Conjectures/Bsd/ClosureRcSqSweepEuler.lean) | 90 | 1 | `fbbc16f62` |
+| 402 | MOLS(10) | [`ThirdTwentyThirdSixtyFirstMomentSixPairRigidityCertificate`](lean/Conjectures/MolsTen/ThirdTwentyThirdSixtyFirstMomentSixPairRigidityCertificate.lean) | 90 | 0 | `595981e2f` |
+| 403 | 斯坦纳系 S(4,5,21) | [`FiveAvoidanceEvenResidualSqueezeCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/FiveAvoidanceEvenResidualSqueezeCertificate.lean) | 89 | 0 | `78af79518` |
+| 404 | 广义拉马努金猜想 | [`ProfiniteDegreeNormalization`](lean/Conjectures/GeneralizedRamanujan/ProfiniteDegreeNormalization.lean) | 89 | 0 | `0957e6c59` |
+| 405 | 函数域整体朗兰兹互反律与函子性 | [`DanusPeriodicBlockPrefix`](lean/Conjectures/LanglandsBridges/DanusPeriodicBlockPrefix.lean) | 89 | 0 | `8d54e6eec` |
+| 406 | 函数域整体朗兰兹互反律与函子性 | [`DanusRibbonLeadingWeight`](lean/Conjectures/LanglandsBridges/DanusRibbonLeadingWeight.lean) | 89 | 0 | `354c81e0a` |
+| 407 | 哥德巴赫 | [`CenteredTriangleVonmangoldtExpansion`](lean/Conjectures/Goldbach/CenteredTriangleVonmangoldtExpansion.lean) | 89 | 0 | `1bafad896` |
+| 408 | 正方形有理距离点问题 | [`EdgeIntegralQuartic`](lean/Conjectures/RationalDistanceSquare/EdgeIntegralQuartic.lean) | 89 | 0 | `4d9f80be0` |
+| 409 | 正方形有理距离点问题 | [`EdgeSquareClass`](lean/Conjectures/RationalDistanceSquare/EdgeSquareClass.lean) | 89 | 0 | `8d75b177b` |
+| 410 | Erdős 问题 | [`Hgt2MarkedDerivative`](lean/Conjectures/Erdos/Hgt2MarkedDerivative.lean) | 88 | 0 | `f842fa5a8` |
+| 411 | BSD 猜想 | [`ClosureErBalletPerformanceOfRun`](lean/Conjectures/Bsd/ClosureErBalletPerformanceOfRun.lean) | 88 | 1 | `be13c3972` |
+| 412 | 经典论文开放问题 | [`MarkelDistinctNonInvolutionCountOddGeThree`](lean/Conjectures/PaperProblems/MarkelDistinctNonInvolutionCountOddGeThree.lean) | 88 | 0 | `3b35541f4` |
+| 413 | 函数域整体朗兰兹互反律与函子性 | [`DanusOrbitGluingSupport`](lean/Conjectures/LanglandsBridges/DanusOrbitGluingSupport.lean) | 88 | 0 | `22a325364` |
+| 414 | 函数域整体朗兰兹互反律与函子性 | [`DanusPermutationAugmentationSimple`](lean/Conjectures/LanglandsBridges/DanusPermutationAugmentationSimple.lean) | 88 | 0 | `8d4db59ad` |
+| 415 | 函数域整体朗兰兹互反律与函子性 | [`DanusPoleJetAnnihilator`](lean/Conjectures/LanglandsBridges/DanusPoleJetAnnihilator.lean) | 87 | 0 | `510cebed7` |
+| 416 | 哥德巴赫 | [`PortRestoreSmallPrimeChains`](lean/Conjectures/Goldbach/PortRestoreSmallPrimeChains.lean) | 86 | 0 | `00253619b` |
+| 417 | 哥德巴赫 | [`JointshiftRoughFactorCount`](lean/Conjectures/Goldbach/JointshiftRoughFactorCount.lean) | 86 | 0 | `27923c637` |
+| 418 | 函数域整体朗兰兹互反律与函子性 | [`DanusE6IntermediateCoroots`](lean/Conjectures/LanglandsBridges/DanusE6IntermediateCoroots.lean) | 86 | 0 | `3792008ef` |
+| 419 | BSD 猜想 | [`ClosureShaActivationTheory`](lean/Conjectures/Bsd/ClosureShaActivationTheory.lean) | 85 | 1 | `f5fe3f60d` |
+| 420 | 哥德巴赫 | [`AtgBoundedVaughanTransfer`](lean/Conjectures/Goldbach/AtgBoundedVaughanTransfer.lean) | 85 | 1 | `3d8790e98` |
+| 421 | 经典论文开放问题 | [`MarkelDistinctNonidentityCountOddGeFive`](lean/Conjectures/PaperProblems/MarkelDistinctNonidentityCountOddGeFive.lean) | 85 | 0 | `536750398` |
+| 422 | 斯坦纳系 S(4,5,21) | [`QuadModeMixedResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/QuadModeMixedResidualCertificate.lean) | 85 | 0 | `1e93e0a25` |
+| 423 | 广义拉马努金猜想 | [`AdmissibleCommutant`](lean/Conjectures/GeneralizedRamanujan/AdmissibleCommutant.lean) | 85 | 1 | `9116a9d74` |
+| 424 | 哥德巴赫 | [`Sparsej4CyclicEnergy`](lean/Conjectures/Goldbach/Sparsej4CyclicEnergy.lean) | 85 | 0 | `61579c671` |
+| 425 | 哥德巴赫 | [`ExploreType2SemiprimeStripUpperToGoldbachLower`](lean/Conjectures/Goldbach/ExploreType2SemiprimeStripUpperToGoldbachLower.lean) | 84 | 0 | `d794085a9` |
+| 426 | 哥德巴赫 | [`SynthErdosRenyiVsGoldbachDensitySieveFloor`](lean/Conjectures/Goldbach/SynthErdosRenyiVsGoldbachDensitySieveFloor.lean) | 84 | 0 | `845e0ce4c` |
+| 427 | BSD 猜想 | [`ClosureMegaEndpointSlope`](lean/Conjectures/Bsd/ClosureMegaEndpointSlope.lean) | 84 | 1 | `593742a1f` |
+| 428 | BSD 猜想 | [`ClosureHwGaussianStripRewardClipcov`](lean/Conjectures/Bsd/ClosureHwGaussianStripRewardClipcov.lean) | 84 | 2 | `47a1c91c7` |
+| 429 | 广义拉马努金猜想 | [`CentralWeilIntertwiner`](lean/Conjectures/GeneralizedRamanujan/CentralWeilIntertwiner.lean) | 84 | 2 | `3e9201749` |
+| 430 | Caccetta–Häggkvist 猜想 | [`ForcedReturnDichotomy`](lean/Conjectures/CaccettaHaggkvist/ForcedReturnDichotomy.lean) | 84 | 0 | `35dfdb000` |
+| 431 | 函数域整体朗兰兹互反律与函子性 | [`DanusExcursionWeightedTranspose`](lean/Conjectures/LanglandsBridges/DanusExcursionWeightedTranspose.lean) | 84 | 0 | `01452d324` |
+| 432 | 哥德巴赫 | [`SynthRamanujanSumEulerProductSingularSeries`](lean/Conjectures/Goldbach/SynthRamanujanSumEulerProductSingularSeries.lean) | 83 | 0 | `4fc7cf224` |
+| 433 | BSD 猜想 | [`PortLeadingShaNumberFieldReal`](lean/Conjectures/Bsd/PortLeadingShaNumberFieldReal.lean) | 83 | 0 | `20ed858af` |
+| 434 | 函数域整体朗兰兹互反律与函子性 | [`MixedPositionClosedRecovery`](lean/Conjectures/LanglandsBridges/MixedPositionClosedRecovery.lean) | 83 | 0 | `4ea1b0bc2` |
+| 435 | 函数域整体朗兰兹互反律与函子性 | [`DanusPositiveGysinDefect`](lean/Conjectures/LanglandsBridges/DanusPositiveGysinDefect.lean) | 83 | 0 | `1eaad72f1` |
+| 436 | 5-流猜想 | [`PortOddnessSixCyclicEightOfSix`](lean/Conjectures/FiveFlow/PortOddnessSixCyclicEightOfSix.lean) | 82 | 0 | `eb2ea6caa` |
+| 437 | 哥德巴赫 | [`Cond2RowPaths`](lean/Conjectures/Goldbach/Cond2RowPaths.lean) | 81 | 0 | `18d393985` |
+| 438 | 广义拉马努金猜想 | [`AffineValuationClassification`](lean/Conjectures/GeneralizedRamanujan/AffineValuationClassification.lean) | 81 | 0 | `aef8cf9fc` |
+| 439 | 函数域整体朗兰兹互反律与函子性 | [`GoldmanVerticalRank`](lean/Conjectures/LanglandsBridges/GoldmanVerticalRank.lean) | 81 | 0 | `c8651d2e3` |
+| 440 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicPrincipalParts`](lean/Conjectures/LanglandsBridges/DanusCubicPrincipalParts.lean) | 81 | 0 | `707a27ad5` |
+| 441 | 函数域整体朗兰兹互反律与函子性 | [`DanusFiniteWeilExtension`](lean/Conjectures/LanglandsBridges/DanusFiniteWeilExtension.lean) | 80 | 0 | `b03c4aad3` |
+| 442 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicCentroidCommutation`](lean/Conjectures/LanglandsBridges/DanusCubicCentroidCommutation.lean) | 80 | 0 | `27786c487` |
+| 443 | 经典论文开放问题 | [`MarkelDistinctOrderNeTwoCountOddGeThree`](lean/Conjectures/PaperProblems/MarkelDistinctOrderNeTwoCountOddGeThree.lean) | 79 | 0 | `75b9fd141` |
+| 444 | EDGE-Public 项目群 | [`TothReturnEnergyAbsorption`](lean/Conjectures/EdgePublic/TothReturnEnergyAbsorption.lean) | 79 | 0 | `ec4c6dcb6` |
+| 445 | 斯坦纳系 S(4,5,21) | [`BlockProfile`](lean/Conjectures/SteinerFourFiveTwentyOne/BlockProfile.lean) | 79 | 0 | `50f836467` |
+| 446 | 函数域整体朗兰兹互反律与函子性 | [`DanusLogarithmicGaugeElimination`](lean/Conjectures/LanglandsBridges/DanusLogarithmicGaugeElimination.lean) | 79 | 0 | `d485fb3b7` |
+| 447 | 函数域整体朗兰兹互反律与函子性 | [`DanusOrderedMonicExpansion`](lean/Conjectures/LanglandsBridges/DanusOrderedMonicExpansion.lean) | 79 | 0 | `92796e858` |
+| 448 | BSD 猜想 | [`ClosureC13Stage`](lean/Conjectures/Bsd/ClosureC13Stage.lean) | 78 | 1 | `1efb20be8` |
+| 449 | 中心手稿 | [`SexticNormObstruction`](lean/Conjectures/CenterManuscripts/SexticNormObstruction.lean) | 78 | 0 | `7a3ce8769` |
+| 450 | 哥德巴赫 | [`AtgGramCorrection`](lean/Conjectures/Goldbach/AtgGramCorrection.lean) | 78 | 0 | `3b3c89a50` |
+| 451 | BSD 猜想 | [`WaveeP347OrientationAlign`](lean/Conjectures/Bsd/WaveeP347OrientationAlign.lean) | 78 | 4 | `03ab7ccda` |
+| 452 | 中心手稿 | [`HqqContactDivisibility`](lean/Conjectures/CenterManuscripts/HqqContactDivisibility.lean) | 78 | 0 | `7ba3299af` |
+| 453 | 斯坦纳系 S(4,5,21) | [`TripleResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/TripleResidualCertificate.lean) | 78 | 0 | `2352429fe` |
+| 454 | 函数域整体朗兰兹互反律与函子性 | [`E7MovingCartanLineOccurrence`](lean/Conjectures/LanglandsBridges/E7MovingCartanLineOccurrence.lean) | 78 | 0 | `0e60f0bb2` |
+| 455 | 函数域整体朗兰兹互反律与函子性 | [`DanusBalancedCubicMonomials`](lean/Conjectures/LanglandsBridges/DanusBalancedCubicMonomials.lean) | 78 | 0 | `63070db82` |
+| 456 | 函数域整体朗兰兹互反律与函子性 | [`DanusDihedralHyperspecialTwist`](lean/Conjectures/LanglandsBridges/DanusDihedralHyperspecialTwist.lean) | 78 | 0 | `7d78cc817` |
+| 457 | 函数域整体朗兰兹互反律与函子性 | [`DanusComplementaryAxisWords`](lean/Conjectures/LanglandsBridges/DanusComplementaryAxisWords.lean) | 78 | 0 | `0a7dc8b09` |
+| 458 | 正方形有理距离点问题 | [`BalancedPowers`](lean/Conjectures/RationalDistanceSquare/BalancedPowers.lean) | 78 | 0 | `80e2ada82` |
+| 459 | 中心手稿 | [`IntegralChartPoleWitness`](lean/Conjectures/CenterManuscripts/IntegralChartPoleWitness.lean) | 77 | 0 | `a6c294c99` |
+| 460 | 哥德巴赫 | [`AtgSpikeDirection`](lean/Conjectures/Goldbach/AtgSpikeDirection.lean) | 77 | 0 | `b19e629d8` |
+| 461 | BSD 猜想 | [`ShaAvStarValComapTpow`](lean/Conjectures/Bsd/ShaAvStarValComapTpow.lean) | 77 | 4 | `bb49c7207` |
+| 462 | 哥德巴赫 | [`ExploreGoldbachRepresentationSupportFromL2Energy`](lean/Conjectures/Goldbach/ExploreGoldbachRepresentationSupportFromL2Energy.lean) | 76 | 0 | `68f83b1e9` |
+| 463 | 中心手稿 | [`PrimeProductFactors`](lean/Conjectures/CenterManuscripts/PrimeProductFactors.lean) | 76 | 0 | `da20242e2` |
+| 464 | MOLS(10) | [`EventownBound`](lean/Conjectures/MolsTen/EventownBound.lean) | 76 | 0 | `fc3030ba9` |
+| 465 | BSD 猜想 | [`ClosureLabelMm1BirthDeathApi`](lean/Conjectures/Bsd/ClosureLabelMm1BirthDeathApi.lean) | 76 | 3 | `f4d630877` |
+| 466 | BSD 猜想 | [`ClosureLabelEntropyRateMarkovApi`](lean/Conjectures/Bsd/ClosureLabelEntropyRateMarkovApi.lean) | 76 | 3 | `9312e7de3` |
+| 467 | 哥德巴赫 | [`RoughShiftSidonOverlapBound`](lean/Conjectures/Goldbach/RoughShiftSidonOverlapBound.lean) | 76 | 0 | `fe93fb84b` |
+| 468 | MOLS(10) | [`CobaltWillowCertificate`](lean/Conjectures/MolsTen/CobaltWillowCertificate.lean) | 76 | 0 | `51e9f2865` |
+| 469 | BSD 猜想（反驳） | [`Refute07b41162db335725683e28cb`](lean/Conjectures/Cuts/Refute07b41162db335725683e28cb.lean) | 75 | 1 | `7cffbc64a` |
+| 470 | 哥德巴赫 | [`AtgRoughPrimePowers`](lean/Conjectures/Goldbach/AtgRoughPrimePowers.lean) | 75 | 0 | `5d2b8e4c7` |
+| 471 | MOLS(10) | [`IndigoPavilionCertificate`](lean/Conjectures/MolsTen/IndigoPavilionCertificate.lean) | 75 | 0 | `4b4886b5c` |
+| 472 | 函数域整体朗兰兹互反律与函子性 | [`DanusConnectedFramingOrbit`](lean/Conjectures/LanglandsBridges/DanusConnectedFramingOrbit.lean) | 75 | 0 | `0777dd625` |
+| 473 | 正方形有理距离点问题 | [`FourSupport`](lean/Conjectures/RationalDistanceSquare/FourSupport.lean) | 75 | 0 | `6d36a9efd` |
+| 474 | BSD 猜想 | [`ClosureHwLegalNoUniformCostDeltaRatio`](lean/Conjectures/Bsd/ClosureHwLegalNoUniformCostDeltaRatio.lean) | 74 | 4 | `16d46f3e1` |
+| 475 | 函数域整体朗兰兹互反律与函子性 | [`DanusInverseWeightsCubeGap`](lean/Conjectures/LanglandsBridges/DanusInverseWeightsCubeGap.lean) | 74 | 0 | `b300b558e` |
+| 476 | BSD 猜想 | [`PortRankBoundsShaRational`](lean/Conjectures/Bsd/PortRankBoundsShaRational.lean) | 73 | 0 | `fac6d3b8c` |
+| 477 | MOLS(10) | [`TwentiethTwentyFourthMomentTwoPairFiberRigidityCertificate`](lean/Conjectures/MolsTen/TwentiethTwentyFourthMomentTwoPairFiberRigidityCertificate.lean) | 73 | 0 | `8d05b043b` |
+| 478 | 函数域整体朗兰兹互反律与函子性 | [`DanusSiteCochainBasisLifts`](lean/Conjectures/LanglandsBridges/DanusSiteCochainBasisLifts.lean) | 73 | 0 | `d967b4ea5` |
+| 479 | 哥德巴赫 | [`ExplorepEZeroHeightCosine`](lean/Conjectures/Goldbach/ExplorepEZeroHeightCosine.lean) | 72 | 0 | `0fafbad80` |
+| 480 | 哥德巴赫 | [`RedMixedMissRigidity`](lean/Conjectures/Goldbach/RedMixedMissRigidity.lean) | 72 | 1 | `28aeaf929` |
+| 481 | 哥德巴赫 | [`AllqMainAssembly`](lean/Conjectures/Goldbach/AllqMainAssembly.lean) | 72 | 0 | `b8c67c332` |
+| 482 | BSD 猜想 | [`ClosureErParticlePin`](lean/Conjectures/Bsd/ClosureErParticlePin.lean) | 71 | 1 | `4cb5d7d3d` |
+| 483 | 函数域整体朗兰兹互反律与函子性 | [`DanusHistoryCoordinateFibres`](lean/Conjectures/LanglandsBridges/DanusHistoryCoordinateFibres.lean) | 71 | 0 | `8abf9366c` |
+| 484 | 函数域整体朗兰兹互反律与函子性 | [`DanusNegativeFlagBlocks`](lean/Conjectures/LanglandsBridges/DanusNegativeFlagBlocks.lean) | 71 | 0 | `4d0d7b363` |
+| 485 | 哥德巴赫 | [`SynthConreyKvMajorArcErrorDomination`](lean/Conjectures/Goldbach/SynthConreyKvMajorArcErrorDomination.lean) | 70 | 0 | `0beda7995` |
+| 486 | Erdős 问题 | [`E66PeriodicMeshBoundaryIncrement`](lean/Conjectures/Erdos/E66PeriodicMeshBoundaryIncrement.lean) | 70 | 0 | `a432d96a1` |
+| 487 | BSD 猜想 | [`LowerP277C07CrossingTheory`](lean/Conjectures/Bsd/LowerP277C07CrossingTheory.lean) | 69 | 3 | `6afd64a15` |
+| 488 | MOLS(10) | [`LatinRectangleLastRow`](lean/Conjectures/MolsTen/LatinRectangleLastRow.lean) | 69 | 0 | `4169dec47` |
+| 489 | 斯坦纳系 S(4,5,21) | [`IrregularPair`](lean/Conjectures/SteinerFourFiveTwentyOne/IrregularPair.lean) | 69 | 0 | `afe041d75` |
+| 490 | 正方形有理距离点问题 | [`FoldPlane`](lean/Conjectures/RationalDistanceSquare/FoldPlane.lean) | 69 | 0 | `2ebf6ffb6` |
+| 491 | 哥德巴赫 | [`BsdClosureRadcomSeedC08`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC08.lean) | 68 | 0 | `7b33c9c13` |
+| 492 | 广义拉马努金猜想 | [`TupleGlobalConjugacy`](lean/Conjectures/GeneralizedRamanujan/TupleGlobalConjugacy.lean) | 68 | 0 | `4e21c54a2` |
+| 493 | 函数域整体朗兰兹互反律与函子性 | [`DanusChevalleyWeightedAdjoint`](lean/Conjectures/LanglandsBridges/DanusChevalleyWeightedAdjoint.lean) | 68 | 0 | `8e50b3ead` |
+| 494 | 函数域整体朗兰兹互反律与函子性 | [`DanusHermitianMiddleFrame`](lean/Conjectures/LanglandsBridges/DanusHermitianMiddleFrame.lean) | 68 | 0 | `dc7cf39ef` |
+| 495 | 哥德巴赫 | [`Cond2WeightedVolume`](lean/Conjectures/Goldbach/Cond2WeightedVolume.lean) | 66 | 0 | `3572e5b62` |
+| 496 | MOLS(10) | [`EighteenthTwentySecondMomentTwoPairFiberRigidityCertificate`](lean/Conjectures/MolsTen/EighteenthTwentySecondMomentTwoPairFiberRigidityCertificate.lean) | 66 | 0 | `04a0f552e` |
+| 497 | EDGE-Public 项目群 | [`HcFiltrationCoordinateCharacterization`](lean/Conjectures/EdgePublic/HcFiltrationCoordinateCharacterization.lean) | 66 | 0 | `d03838689` |
+| 498 | 函数域整体朗兰兹互反律与函子性 | [`DanusCentralAxisCharacterProjector`](lean/Conjectures/LanglandsBridges/DanusCentralAxisCharacterProjector.lean) | 66 | 0 | `9805f930c` |
+| 499 | BSD 猜想 | [`ClosureHwWinRearEnergyConvex`](lean/Conjectures/Bsd/ClosureHwWinRearEnergyConvex.lean) | 65 | 1 | `2f77f5d12` |
+| 500 | 函数域整体朗兰兹互反律与函子性 | [`DanusE8FourthPowerSlice`](lean/Conjectures/LanglandsBridges/DanusE8FourthPowerSlice.lean) | 65 | 0 | `72f12fe9d` |
+| 501 | 哥德巴赫 | [`B33LargeMarkerCofactorExclusion`](lean/Conjectures/Goldbach/B33LargeMarkerCofactorExclusion.lean) | 65 | 0 | `88fab1cc7` |
+| 502 | 正方形有理距离点问题 | [`ParityProfile`](lean/Conjectures/RationalDistanceSquare/ParityProfile.lean) | 65 | 0 | `a2fec17fa` |
+| 503 | BSD 猜想 | [`ClosureC08CoreTrTrV2`](lean/Conjectures/Bsd/ClosureC08CoreTrTrV2.lean) | 64 | 2 | `9b75f7d2b` |
+| 504 | BSD 猜想 | [`ShaAvMxP281GlueMxTheory`](lean/Conjectures/Bsd/ShaAvMxP281GlueMxTheory.lean) | 64 | 4 | `71f6a21b4` |
+| 505 | 广义拉马努金猜想 | [`StandardDegreeRestoration`](lean/Conjectures/GeneralizedRamanujan/StandardDegreeRestoration.lean) | 64 | 1 | `054412847` |
+| 506 | 函数域整体朗兰兹互反律与函子性 | [`DanusContinuedResidueImage`](lean/Conjectures/LanglandsBridges/DanusContinuedResidueImage.lean) | 64 | 0 | `5026cd67d` |
+| 507 | 正方形有理距离点问题 | [`CornerContent`](lean/Conjectures/RationalDistanceSquare/CornerContent.lean) | 64 | 0 | `c2fb0d1de` |
+| 508 | BSD 猜想 | [`ClosureC08CoreTrMulV2`](lean/Conjectures/Bsd/ClosureC08CoreTrMulV2.lean) | 63 | 2 | `1dd4f4e9f` |
+| 509 | BSD 猜想 | [`ClosureC08CoreTrSupV2`](lean/Conjectures/Bsd/ClosureC08CoreTrSupV2.lean) | 63 | 2 | `5ae83454a` |
+| 510 | MOLS(10) | [`NineteenthTwentyNinthMomentTwoPairRigidityCertificate`](lean/Conjectures/MolsTen/NineteenthTwentyNinthMomentTwoPairRigidityCertificate.lean) | 63 | 0 | `26fae536e` |
+| 511 | 函数域整体朗兰兹互反律与函子性 | [`DanusMarkedDivisorFibre`](lean/Conjectures/LanglandsBridges/DanusMarkedDivisorFibre.lean) | 63 | 0 | `4645efba7` |
+| 512 | 哥德巴赫 | [`SynthBsgEnergyThresholdToSumsetCoverageDichotomy`](lean/Conjectures/Goldbach/SynthBsgEnergyThresholdToSumsetCoverageDichotomy.lean) | 62 | 0 | `d4f0e59a5` |
+| 513 | 哥德巴赫 | [`LiLiuMixedLocalSpectrum`](lean/Conjectures/Goldbach/LiLiuMixedLocalSpectrum.lean) | 62 | 0 | `4f79cd811` |
+| 514 | MOLS(10) | [`CloverSlateCertificate`](lean/Conjectures/MolsTen/CloverSlateCertificate.lean) | 62 | 0 | `cd4afe75f` |
+| 515 | 函数域整体朗兰兹互反律与函子性 | [`E8SupportedSecondaryNullReplacement`](lean/Conjectures/LanglandsBridges/E8SupportedSecondaryNullReplacement.lean) | 62 | 0 | `003f6975e` |
+| 516 | 函数域整体朗兰兹互反律与函子性 | [`DanusAnchorSpectrumGap`](lean/Conjectures/LanglandsBridges/DanusAnchorSpectrumGap.lean) | 62 | 0 | `055e2a736` |
+| 517 | 函数域整体朗兰兹互反律与函子性 | [`DanusGradedCyclicReduction`](lean/Conjectures/LanglandsBridges/DanusGradedCyclicReduction.lean) | 62 | 0 | `af1f40ac5` |
+| 518 | 函数域整体朗兰兹互反律与函子性 | [`DanusStalkTruncationNilpotence`](lean/Conjectures/LanglandsBridges/DanusStalkTruncationNilpotence.lean) | 62 | 0 | `f65bc2443` |
+| 519 | 哥德巴赫 | [`TinyPrimeVoidSmallSummandMinfacProduct`](lean/Conjectures/Goldbach/TinyPrimeVoidSmallSummandMinfacProduct.lean) | 62 | 0 | `c0c3e7064` |
+| 520 | BSD 猜想 | [`ShaAvStarMixtureEntry`](lean/Conjectures/Bsd/ShaAvStarMixtureEntry.lean) | 61 | 2 | `e4cadd719` |
+| 521 | Caccetta–Häggkvist 猜想 | [`DeletionContactDichotomy`](lean/Conjectures/CaccettaHaggkvist/DeletionContactDichotomy.lean) | 61 | 0 | `9d1e233ab` |
+| 522 | 函数域整体朗兰兹互反律与函子性 | [`DanusPrimarySandwich`](lean/Conjectures/LanglandsBridges/DanusPrimarySandwich.lean) | 61 | 0 | `7d6d11259` |
+| 523 | 函数域整体朗兰兹互反律与函子性 | [`DanusHomothetyTracePeriods`](lean/Conjectures/LanglandsBridges/DanusHomothetyTracePeriods.lean) | 61 | 0 | `0b17bad69` |
+| 524 | BSD 猜想 | [`WavebC15StageAssembly`](lean/Conjectures/Bsd/WavebC15StageAssembly.lean) | 60 | 1 | `169410115` |
+| 525 | BSD 猜想 | [`WavebMixHmatOnsetInnerInv`](lean/Conjectures/Bsd/WavebMixHmatOnsetInnerInv.lean) | 60 | 1 | `8ccbf0056` |
+| 526 | arXiv 论文开放猜想 | [`EvenBandBlockingPairCountingSkeleton`](lean/Conjectures/ArxivProblems/EvenBandBlockingPairCountingSkeleton.lean) | 60 | 0 | `9e0705844` |
+| 527 | BSD 猜想 | [`PortArithmeticRankbound`](lean/Conjectures/Bsd/PortArithmeticRankbound.lean) | 60 | 0 | `833ae3259` |
+| 528 | 广义拉马努金猜想 | [`CompactLocalIntegers`](lean/Conjectures/GeneralizedRamanujan/CompactLocalIntegers.lean) | 60 | 1 | `c73adc29a` |
+| 529 | 函数域整体朗兰兹互反律与函子性 | [`DanusCorootEnergyKernel`](lean/Conjectures/LanglandsBridges/DanusCorootEnergyKernel.lean) | 60 | 0 | `d8a857b07` |
+| 530 | 函数域整体朗兰兹互反律与函子性 | [`DanusAuxiliaryDualBasis`](lean/Conjectures/LanglandsBridges/DanusAuxiliaryDualBasis.lean) | 60 | 0 | `a464c5e2d` |
+| 531 | 函数域整体朗兰兹互反律与函子性 | [`DanusPrefixJetRecords`](lean/Conjectures/LanglandsBridges/DanusPrefixJetRecords.lean) | 60 | 0 | `d17b92a0c` |
+| 532 | 函数域整体朗兰兹互反律与函子性 | [`DanusStabilizerToralObstruction`](lean/Conjectures/LanglandsBridges/DanusStabilizerToralObstruction.lean) | 60 | 0 | `9acd842b4` |
+| 533 | 哥德巴赫 | [`FixedPrimitiveCoprimeRowSeparation`](lean/Conjectures/Goldbach/FixedPrimitiveCoprimeRowSeparation.lean) | 60 | 0 | `a15c57c73` |
+| 534 | 哥德巴赫 | [`B13InsideProductGcdWindow`](lean/Conjectures/Goldbach/B13InsideProductGcdWindow.lean) | 60 | 0 | `52ac29925` |
+| 535 | BSD 猜想 | [`MapIsoAddatorTotal`](lean/Conjectures/Bsd/MapIsoAddatorTotal.lean) | 59 | 1 | `10a8470ad` |
+| 536 | BSD 猜想 | [`LowerP277C07RawThm`](lean/Conjectures/Bsd/LowerP277C07RawThm.lean) | 59 | 1 | `66c728738` |
+| 537 | BSD 猜想 | [`ClosureHwEllSeparationSource`](lean/Conjectures/Bsd/ClosureHwEllSeparationSource.lean) | 59 | 2 | `f0856db1d` |
+| 538 | PCC/AH 与零点分析 | [`Ig01TailBound`](lean/Conjectures/TriangleLogSaving/Ig01TailBound.lean) | 59 | 0 | `733f72428` |
+| 539 | 函数域整体朗兰兹互反律与函子性 | [`DanusWildBlockTrace`](lean/Conjectures/LanglandsBridges/DanusWildBlockTrace.lean) | 59 | 0 | `ecbe84292` |
+| 540 | 函数域整体朗兰兹互反律与函子性 | [`DanusInertMiddleRootGroup`](lean/Conjectures/LanglandsBridges/DanusInertMiddleRootGroup.lean) | 59 | 0 | `4fdc914ba` |
+| 541 | 函数域整体朗兰兹互反律与函子性 | [`DanusDivisorDefectFiltration`](lean/Conjectures/LanglandsBridges/DanusDivisorDefectFiltration.lean) | 59 | 0 | `a961fe69e` |
+| 542 | 函数域整体朗兰兹互反律与函子性 | [`DanusPairedNilpotentChart`](lean/Conjectures/LanglandsBridges/DanusPairedNilpotentChart.lean) | 59 | 0 | `1fdbf2402` |
+| 543 | 函数域整体朗兰兹互反律与函子性 | [`DanusNormalChartClearedSaturation`](lean/Conjectures/LanglandsBridges/DanusNormalChartClearedSaturation.lean) | 59 | 0 | `7a9b35bf4` |
+| 544 | 正方形有理距离点问题 | [`QuarticContentFive`](lean/Conjectures/RationalDistanceSquare/QuarticContentFive.lean) | 59 | 0 | `1e198a69a` |
+| 545 | 哥德巴赫 | [`ExploreHalaszDaboussiMinorArcParityClosure`](lean/Conjectures/Goldbach/ExploreHalaszDaboussiMinorArcParityClosure.lean) | 58 | 0 | `4c6953239` |
+| 546 | BSD 猜想 | [`PortStripDeficitRankEleven`](lean/Conjectures/Bsd/PortStripDeficitRankEleven.lean) | 58 | 0 | `8124f4528` |
+| 547 | 函数域整体朗兰兹互反律与函子性 | [`DanusInertiaDeterminantCut`](lean/Conjectures/LanglandsBridges/DanusInertiaDeterminantCut.lean) | 58 | 0 | `ca0a0e16f` |
+| 548 | 函数域整体朗兰兹互反律与函子性 | [`DanusSupportedSquareHomotopy`](lean/Conjectures/LanglandsBridges/DanusSupportedSquareHomotopy.lean) | 58 | 0 | `e12d3ad0a` |
+| 549 | 函数域整体朗兰兹互反律与函子性 | [`DanusPlanePoleScaling`](lean/Conjectures/LanglandsBridges/DanusPlanePoleScaling.lean) | 58 | 0 | `629d789c5` |
+| 550 | 正方形有理距离点问题 | [`QuarticReturn`](lean/Conjectures/RationalDistanceSquare/QuarticReturn.lean) | 58 | 0 | `fa262da9f` |
+| 551 | BSD 猜想 | [`BridgeUpperErRadialDeficit`](lean/Conjectures/Bsd/BridgeUpperErRadialDeficit.lean) | 57 | 4 | `328e7bd6f` |
+| 552 | BSD 猜想 | [`ShaAvStarApproxTmul`](lean/Conjectures/Bsd/ShaAvStarApproxTmul.lean) | 57 | 5 | `a2aeea886` |
+| 553 | BSD 猜想 | [`ShaAvArenaEdgeSignCounts`](lean/Conjectures/Bsd/ShaAvArenaEdgeSignCounts.lean) | 57 | 3 | `774b665dd` |
+| 554 | MOLS(10) | [`MacwilliamsCharacterOrthogonality`](lean/Conjectures/MolsTen/MacwilliamsCharacterOrthogonality.lean) | 57 | 0 | `a1715254a` |
+| 555 | 哥德巴赫 | [`LiLiuCentralPositiveQuadraticFloor`](lean/Conjectures/Goldbach/LiLiuCentralPositiveQuadraticFloor.lean) | 57 | 0 | `e564206a2` |
+| 556 | 哥德巴赫 | [`ZpFactorGap`](lean/Conjectures/Goldbach/ZpFactorGap.lean) | 56 | 0 | `37ae35273` |
+| 557 | 哥德巴赫 | [`ExplorepGReciprocalHeight`](lean/Conjectures/Goldbach/ExplorepGReciprocalHeight.lean) | 56 | 0 | `1539b2b09` |
+| 558 | 哥德巴赫 | [`Cond2FiniteRankExpansion`](lean/Conjectures/Goldbach/Cond2FiniteRankExpansion.lean) | 56 | 0 | `3e1904370` |
+| 559 | MOLS(10) | [`LatinPartialTransversalHalf`](lean/Conjectures/MolsTen/LatinPartialTransversalHalf.lean) | 56 | 0 | `c92846ddb` |
+| 560 | BSD 猜想 | [`UpperEchoLaxOrder`](lean/Conjectures/Bsd/UpperEchoLaxOrder.lean) | 56 | 1 | `02fcc90f0` |
+| 561 | 广义拉马努金猜想 | [`LocalCoefficientCriterion`](lean/Conjectures/GeneralizedRamanujan/LocalCoefficientCriterion.lean) | 56 | 0 | `2c1d2c0d9` |
+| 562 | 广义拉马努金猜想 | [`SemisimpleTraceDetection`](lean/Conjectures/GeneralizedRamanujan/SemisimpleTraceDetection.lean) | 56 | 0 | `e409a1e97` |
+| 563 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicJetDerivative`](lean/Conjectures/LanglandsBridges/DanusCubicJetDerivative.lean) | 56 | 0 | `0040a89d0` |
+| 564 | 函数域整体朗兰兹互反律与函子性 | [`DanusOrthogonalCoevaluation`](lean/Conjectures/LanglandsBridges/DanusOrthogonalCoevaluation.lean) | 56 | 0 | `8ff8d3140` |
+| 565 | 函数域整体朗兰兹互反律与函子性 | [`DanusSchrodingerCentralKernel`](lean/Conjectures/LanglandsBridges/DanusSchrodingerCentralKernel.lean) | 56 | 0 | `d1fe85cee` |
+| 566 | 哥德巴赫 | [`ExploreVoronoiTotientDispersionRemainderBudget`](lean/Conjectures/Goldbach/ExploreVoronoiTotientDispersionRemainderBudget.lean) | 55 | 0 | `6de03be22` |
+| 567 | BSD 猜想 | [`ShaV3ArchTheory`](lean/Conjectures/Bsd/ShaV3ArchTheory.lean) | 55 | 1 | `bee88568a` |
+| 568 | BSD 猜想 | [`ClosureLabelKlLikelihoodApi`](lean/Conjectures/Bsd/ClosureLabelKlLikelihoodApi.lean) | 55 | 3 | `2a1742ed2` |
+| 569 | 中心手稿 | [`LarkspurMarjoramSpeedwell`](lean/Conjectures/CenterManuscripts/LarkspurMarjoramSpeedwell.lean) | 55 | 0 | `19c96a290` |
+| 570 | 函数域整体朗兰兹互反律与函子性 | [`DanusThirdOrderOrbitAlgebra`](lean/Conjectures/LanglandsBridges/DanusThirdOrderOrbitAlgebra.lean) | 55 | 0 | `96736047a` |
+| 571 | 函数域整体朗兰兹互反律与函子性 | [`DanusReverseFlagSplitting`](lean/Conjectures/LanglandsBridges/DanusReverseFlagSplitting.lean) | 55 | 0 | `79928dbb8` |
+| 572 | 函数域整体朗兰兹互反律与函子性 | [`DanusMarkedDivisorMultiplicity`](lean/Conjectures/LanglandsBridges/DanusMarkedDivisorMultiplicity.lean) | 55 | 0 | `977152de4` |
+| 573 | 函数域整体朗兰兹互反律与函子性 | [`DanusEqualPairLatticeCut`](lean/Conjectures/LanglandsBridges/DanusEqualPairLatticeCut.lean) | 55 | 0 | `a81ebf6b8` |
+| 574 | 函数域整体朗兰兹互反律与函子性 | [`DanusOddCoefficientIdeal`](lean/Conjectures/LanglandsBridges/DanusOddCoefficientIdeal.lean) | 55 | 0 | `17610167a` |
+| 575 | 哥德巴赫 | [`Cond2TiedPrefixes`](lean/Conjectures/Goldbach/Cond2TiedPrefixes.lean) | 54 | 0 | `4f79ddc65` |
+| 576 | MOLS(10) | [`WhistPartnerRoundCount`](lean/Conjectures/MolsTen/WhistPartnerRoundCount.lean) | 54 | 0 | `abe1a469a` |
+| 577 | 哥德巴赫 | [`JointshiftCheapDensityCap`](lean/Conjectures/Goldbach/JointshiftCheapDensityCap.lean) | 54 | 1 | `78c40e847` |
+| 578 | MOLS(10) | [`TwelveMomentSinglePairRigidityCertificate`](lean/Conjectures/MolsTen/TwelveMomentSinglePairRigidityCertificate.lean) | 54 | 0 | `f59151cb1` |
+| 579 | 函数域整体朗兰兹互反律与函子性 | [`DanusCentralIsogenyCommutator`](lean/Conjectures/LanglandsBridges/DanusCentralIsogenyCommutator.lean) | 54 | 0 | `2901687fd` |
+| 580 | 函数域整体朗兰兹互反律与函子性 | [`DanusFrameSquarePoles`](lean/Conjectures/LanglandsBridges/DanusFrameSquarePoles.lean) | 54 | 0 | `d76fa3578` |
+| 581 | 正方形有理距离点问题 | [`CrossedFactors`](lean/Conjectures/RationalDistanceSquare/CrossedFactors.lean) | 54 | 0 | `a785a865a` |
+| 582 | 哥德巴赫 | [`ExplorePrimorialReflectionSievedGoldbachClosure`](lean/Conjectures/Goldbach/ExplorePrimorialReflectionSievedGoldbachClosure.lean) | 53 | 0 | `2c64ceeda` |
+| 583 | 哥德巴赫 | [`Cond2ColumnMoment`](lean/Conjectures/Goldbach/Cond2ColumnMoment.lean) | 53 | 0 | `a64526be9` |
+| 584 | 中心手稿 | [`QuarticNormObstruction`](lean/Conjectures/CenterManuscripts/QuarticNormObstruction.lean) | 53 | 0 | `62fe23247` |
+| 585 | 斯坦纳系 S(4,5,21) | [`PairResidualCertificate`](lean/Conjectures/SteinerFourFiveTwentyOne/PairResidualCertificate.lean) | 53 | 0 | `9b851fa40` |
+| 586 | BSD 猜想 | [`PortRadcomTwentythreeCoefficient`](lean/Conjectures/Bsd/PortRadcomTwentythreeCoefficient.lean) | 53 | 0 | `2556e9168` |
+| 587 | BSD 猜想 | [`PortRadcomSixtyCoefficient`](lean/Conjectures/Bsd/PortRadcomSixtyCoefficient.lean) | 53 | 0 | `125b1266a` |
+| 588 | BSD 猜想 | [`PortRadcomOnehundredtwelveCoefficient`](lean/Conjectures/Bsd/PortRadcomOnehundredtwelveCoefficient.lean) | 53 | 0 | `4ed9b5649` |
+| 589 | BSD 猜想 | [`PortRadcomOnehundredeighteenCoefficient`](lean/Conjectures/Bsd/PortRadcomOnehundredeighteenCoefficient.lean) | 53 | 0 | `e3eee1586` |
+| 590 | BSD 猜想 | [`PortRadcomOnehundredsixtyfourCoefficient`](lean/Conjectures/Bsd/PortRadcomOnehundredsixtyfourCoefficient.lean) | 53 | 0 | `6bc4ed66b` |
+| 591 | BSD 猜想 | [`PortRadcomOnehundredninetyfiveCoefficient`](lean/Conjectures/Bsd/PortRadcomOnehundredninetyfiveCoefficient.lean) | 53 | 0 | `13689d382` |
+| 592 | BSD 猜想 | [`PortRadcomTwohundredsevenCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredsevenCoefficient.lean) | 53 | 0 | `de9940311` |
+| 593 | BSD 猜想 | [`PortRadcomTwohundredtwentyfourCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredtwentyfourCoefficient.lean) | 53 | 0 | `52d57aaa0` |
+| 594 | 广义拉马努金猜想 | [`FrobeniusLiftTransport`](lean/Conjectures/GeneralizedRamanujan/FrobeniusLiftTransport.lean) | 53 | 0 | `0c6d90f29` |
+| 595 | BSD 猜想 | [`PortRadcomTwohundredtwentyeightCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredtwentyeightCoefficient.lean) | 53 | 0 | `30d122e34` |
+| 596 | BSD 猜想 | [`PortRadcomTwohundredfiftyeightCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredfiftyeightCoefficient.lean) | 53 | 0 | `27fcee648` |
+| 597 | BSD 猜想 | [`PortRadcomTwohundredsixtyfourCoefficient`](lean/Conjectures/Bsd/PortRadcomTwohundredsixtyfourCoefficient.lean) | 53 | 0 | `32c63100a` |
+| 598 | 函数域整体朗兰兹互反律与函子性 | [`DanusTruncatedWeightInvertibility`](lean/Conjectures/LanglandsBridges/DanusTruncatedWeightInvertibility.lean) | 53 | 0 | `cc15ee17e` |
+| 599 | 函数域整体朗兰兹互反律与函子性 | [`DanusSmoothDenseIrreducibility`](lean/Conjectures/LanglandsBridges/DanusSmoothDenseIrreducibility.lean) | 53 | 0 | `2196fb532` |
+| 600 | 函数域整体朗兰兹互反律与函子性 | [`DanusFlagRegularSection`](lean/Conjectures/LanglandsBridges/DanusFlagRegularSection.lean) | 53 | 0 | `a2dbe337f` |
+| 601 | 哥德巴赫 | [`ExploreSelbergQuadraticFormDiagonalizationMinimum`](lean/Conjectures/Goldbach/ExploreSelbergQuadraticFormDiagonalizationMinimum.lean) | 52 | 0 | `ea533021a` |
+| 602 | 哥德巴赫 | [`LiLiuRampTransfer`](lean/Conjectures/Goldbach/LiLiuRampTransfer.lean) | 52 | 0 | `0954aba83` |
+| 603 | BSD 猜想 | [`ShaAvStarEuclideanVarignon`](lean/Conjectures/Bsd/ShaAvStarEuclideanVarignon.lean) | 52 | 3 | `325f6ef59` |
+| 604 | 函数域整体朗兰兹互反律与函子性 | [`DanusSphericalTangentKernel`](lean/Conjectures/LanglandsBridges/DanusSphericalTangentKernel.lean) | 52 | 0 | `10ee72d35` |
+| 605 | 哥德巴赫 | [`PrimeLagShiftedEvenTargetSeparation`](lean/Conjectures/Goldbach/PrimeLagShiftedEvenTargetSeparation.lean) | 52 | 0 | `0e3032f02` |
+| 606 | 正方形有理距离点问题 | [`PrimeBlock`](lean/Conjectures/RationalDistanceSquare/PrimeBlock.lean) | 52 | 0 | `9b0463868` |
+| 607 | BSD 猜想 | [`LowerP277C07RebaseTheory`](lean/Conjectures/Bsd/LowerP277C07RebaseTheory.lean) | 51 | 3 | `5dbc968b6` |
+| 608 | BSD 猜想 | [`ShaAvStarComparisonTmul`](lean/Conjectures/Bsd/ShaAvStarComparisonTmul.lean) | 51 | 3 | `a69febdf9` |
+| 609 | 哥德巴赫 | [`ParityDyadicWindowCongruenceAndPrimepow`](lean/Conjectures/Goldbach/ParityDyadicWindowCongruenceAndPrimepow.lean) | 51 | 0 | `b19a70be7` |
+| 610 | MOLS(10) | [`QuartzMeadowCertificate`](lean/Conjectures/MolsTen/QuartzMeadowCertificate.lean) | 51 | 0 | `cfc7ff42d` |
+| 611 | 函数域整体朗兰兹互反律与函子性 | [`DanusHighestStalkRestriction`](lean/Conjectures/LanglandsBridges/DanusHighestStalkRestriction.lean) | 51 | 0 | `8916a29c5` |
+| 612 | 正方形有理距离点问题 | [`EdgeProduct`](lean/Conjectures/RationalDistanceSquare/EdgeProduct.lean) | 51 | 0 | `0c840b457` |
+| 613 | 哥德巴赫 | [`AtgKernelSections`](lean/Conjectures/Goldbach/AtgKernelSections.lean) | 50 | 0 | `a8721b923` |
+| 614 | BSD 猜想 | [`ClosureVmarkAxesClosed`](lean/Conjectures/Bsd/ClosureVmarkAxesClosed.lean) | 50 | 1 | `3f09b291d` |
+| 615 | 哥德巴赫 | [`SurplusAffinePhase`](lean/Conjectures/Goldbach/SurplusAffinePhase.lean) | 50 | 0 | `b09fe1018` |
+| 616 | BSD 猜想 | [`PortStrongWeakRational`](lean/Conjectures/Bsd/PortStrongWeakRational.lean) | 50 | 0 | `5bd075278` |
+| 617 | 函数域整体朗兰兹互反律与函子性 | [`E8HyperplaneSquareAndSupportedLift`](lean/Conjectures/LanglandsBridges/E8HyperplaneSquareAndSupportedLift.lean) | 50 | 0 | `4cfe401f2` |
+| 618 | 函数域整体朗兰兹互反律与函子性 | [`DanusRibbonDeterminantPrecision`](lean/Conjectures/LanglandsBridges/DanusRibbonDeterminantPrecision.lean) | 50 | 0 | `281e58879` |
+| 619 | 正方形有理距离点问题 | [`ThreeProfile`](lean/Conjectures/RationalDistanceSquare/ThreeProfile.lean) | 50 | 0 | `4e35d9a41` |
+| 620 | 正方形有理距离点问题 | [`NearDivisors`](lean/Conjectures/RationalDistanceSquare/NearDivisors.lean) | 50 | 0 | `b4e1fc8d4` |
+| 621 | 正方形有理距离点问题 | [`CornerPrimeTest`](lean/Conjectures/RationalDistanceSquare/CornerPrimeTest.lean) | 50 | 0 | `0424e4b36` |
+| 622 | 哥德巴赫 | [`ExplorepGFactorExit`](lean/Conjectures/Goldbach/ExplorepGFactorExit.lean) | 49 | 0 | `c9618d41d` |
+| 623 | BSD 猜想 | [`ShaAvStarComparisonZeroRight`](lean/Conjectures/Bsd/ShaAvStarComparisonZeroRight.lean) | 49 | 2 | `41d0c8115` |
+| 624 | 函数域整体朗兰兹互反律与函子性 | [`DanusSecondNormPolar`](lean/Conjectures/LanglandsBridges/DanusSecondNormPolar.lean) | 49 | 0 | `4edefbd81` |
+| 625 | 函数域整体朗兰兹互反律与函子性 | [`DanusDominantCorootBound`](lean/Conjectures/LanglandsBridges/DanusDominantCorootBound.lean) | 49 | 0 | `92d88259b` |
+| 626 | 函数域整体朗兰兹互反律与函子性 | [`DanusHeightHilbertProduct`](lean/Conjectures/LanglandsBridges/DanusHeightHilbertProduct.lean) | 49 | 0 | `2881d79ce` |
+| 627 | 函数域整体朗兰兹互反律与函子性 | [`DanusEnvelopeLevelSurjection`](lean/Conjectures/LanglandsBridges/DanusEnvelopeLevelSurjection.lean) | 49 | 0 | `75049e705` |
+| 628 | 函数域整体朗兰兹互反律与函子性 | [`DanusDeckPathDescent`](lean/Conjectures/LanglandsBridges/DanusDeckPathDescent.lean) | 49 | 0 | `25d95cfc5` |
+| 629 | 函数域整体朗兰兹互反律与函子性 | [`DanusAdjointWindowRank`](lean/Conjectures/LanglandsBridges/DanusAdjointWindowRank.lean) | 49 | 0 | `9f7a74725` |
+| 630 | 哥德巴赫 | [`PiCutOptimum`](lean/Conjectures/Goldbach/PiCutOptimum.lean) | 49 | 0 | `af8662104` |
+| 631 | 哥德巴赫 | [`BsdClosureRadcomEnergyFclosed`](lean/Conjectures/Goldbach/BsdClosureRadcomEnergyFclosed.lean) | 48 | 0 | `b0a667087` |
+| 632 | 中心手稿 | [`CubicProjectiveCandidates`](lean/Conjectures/CenterManuscripts/CubicProjectiveCandidates.lean) | 48 | 0 | `c6f12790b` |
+| 633 | BSD 猜想 | [`ClosureHwJointFiveReduced`](lean/Conjectures/Bsd/ClosureHwJointFiveReduced.lean) | 48 | 4 | `d10eff331` |
+| 634 | 广义拉马努金猜想 | [`SemisimpleTripleLift`](lean/Conjectures/GeneralizedRamanujan/SemisimpleTripleLift.lean) | 48 | 0 | `298dc01da` |
+| 635 | 广义拉马努金猜想 | [`SpanningActionDescent`](lean/Conjectures/GeneralizedRamanujan/SpanningActionDescent.lean) | 48 | 0 | `99802c099` |
+| 636 | 中心手稿 | [`BrackenHeatherCombe`](lean/Conjectures/CenterManuscripts/BrackenHeatherCombe.lean) | 48 | 0 | `fd8c22d4d` |
+| 637 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicWeightHessian`](lean/Conjectures/LanglandsBridges/DanusCubicWeightHessian.lean) | 48 | 0 | `8a62df29a` |
+| 638 | 函数域整体朗兰兹互反律与函子性 | [`DanusJordanGraphShear`](lean/Conjectures/LanglandsBridges/DanusJordanGraphShear.lean) | 48 | 0 | `69708e0ab` |
+| 639 | 函数域整体朗兰兹互反律与函子性 | [`DanusRelativeWeylIntegrality`](lean/Conjectures/LanglandsBridges/DanusRelativeWeylIntegrality.lean) | 48 | 0 | `75d74cb69` |
+| 640 | BSD 猜想 | [`ClosureC08OrbitLeIffV2`](lean/Conjectures/Bsd/ClosureC08OrbitLeIffV2.lean) | 47 | 2 | `2c39a766c` |
+| 641 | 哥德巴赫 | [`Cond2ExteriorKernel`](lean/Conjectures/Goldbach/Cond2ExteriorKernel.lean) | 47 | 0 | `12c876c83` |
+| 642 | 中心手稿 | [`HighResidueMapUnique`](lean/Conjectures/CenterManuscripts/HighResidueMapUnique.lean) | 47 | 0 | `5a473a0ff` |
+| 643 | BSD 猜想 | [`ClosureVmarkShorteningDetect`](lean/Conjectures/Bsd/ClosureVmarkShorteningDetect.lean) | 47 | 1 | `89993fb7c` |
+| 644 | BSD 猜想 | [`LowerC15StageAtGlueV2`](lean/Conjectures/Bsd/LowerC15StageAtGlueV2.lean) | 47 | 2 | `af2ec2bdb` |
+| 645 | 广义拉马努金猜想 | [`TangentConjugation`](lean/Conjectures/GeneralizedRamanujan/TangentConjugation.lean) | 47 | 0 | `bc7213116` |
+| 646 | MOLS(10) | [`CedarCompassCertificate`](lean/Conjectures/MolsTen/CedarCompassCertificate.lean) | 47 | 0 | `48fb6a161` |
+| 647 | 函数域整体朗兰兹互反律与函子性 | [`DanusGeometricFiniteImage`](lean/Conjectures/LanglandsBridges/DanusGeometricFiniteImage.lean) | 47 | 0 | `658f94e20` |
+| 648 | 函数域整体朗兰兹互反律与函子性 | [`DanusZeroSlopePolynomialBound`](lean/Conjectures/LanglandsBridges/DanusZeroSlopePolynomialBound.lean) | 47 | 0 | `05dd4da00` |
+| 649 | 函数域整体朗兰兹互反律与函子性 | [`DanusExceptionalQuadricNormalization`](lean/Conjectures/LanglandsBridges/DanusExceptionalQuadricNormalization.lean) | 47 | 0 | `6579272fa` |
+| 650 | 函数域整体朗兰兹互反律与函子性 | [`DanusCentralGraphFibreProduct`](lean/Conjectures/LanglandsBridges/DanusCentralGraphFibreProduct.lean) | 47 | 0 | `6a05a6c09` |
+| 651 | 函数域整体朗兰兹互反律与函子性 | [`DanusSocleTestSaturation`](lean/Conjectures/LanglandsBridges/DanusSocleTestSaturation.lean) | 47 | 0 | `4ec8692e6` |
+| 652 | 哥德巴赫 | [`SynthB48BktMinkowskiHurwitzModularGate`](lean/Conjectures/Goldbach/SynthB48BktMinkowskiHurwitzModularGate.lean) | 46 | 0 | `90400f55b` |
+| 653 | BSD 猜想 | [`ClosureEctowerRenwidthStandardRenOn`](lean/Conjectures/Bsd/ClosureEctowerRenwidthStandardRenOn.lean) | 46 | 1 | `601ec6357` |
+| 654 | BSD 猜想 | [`ShaAvStarApproxPerturb`](lean/Conjectures/Bsd/ShaAvStarApproxPerturb.lean) | 46 | 5 | `ef1946bf5` |
+| 655 | 哥德巴赫 | [`SurplusAffineSplit`](lean/Conjectures/Goldbach/SurplusAffineSplit.lean) | 46 | 0 | `50768a4f8` |
+| 656 | 中心手稿 | [`AconiteBryonyCatmint`](lean/Conjectures/CenterManuscripts/AconiteBryonyCatmint.lean) | 46 | 0 | `108c9d8d8` |
+| 657 | EDGE-Public 项目群 | [`HcFiltrationInversePreservation`](lean/Conjectures/EdgePublic/HcFiltrationInversePreservation.lean) | 46 | 0 | `71bf89eef` |
+| 658 | 函数域整体朗兰兹互反律与函子性 | [`DanusSubgroupIdealStabilizer`](lean/Conjectures/LanglandsBridges/DanusSubgroupIdealStabilizer.lean) | 46 | 0 | `8358ac09c` |
+| 659 | 函数域整体朗兰兹互反律与函子性 | [`DanusGroupedDegreeFactors`](lean/Conjectures/LanglandsBridges/DanusGroupedDegreeFactors.lean) | 46 | 1 | `f9759e836` |
+| 660 | 函数域整体朗兰兹互反律与函子性 | [`DanusTwoPointLiftEquivalence`](lean/Conjectures/LanglandsBridges/DanusTwoPointLiftEquivalence.lean) | 46 | 0 | `4db0358dd` |
+| 661 | 斯坦纳系 S(4,5,21) | [`LinkInternalWitness`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkInternalWitness.lean) | 46 | 0 | `9f25e1ac7` |
+| 662 | 正方形有理距离点问题 | [`TwentyFourLegs`](lean/Conjectures/RationalDistanceSquare/TwentyFourLegs.lean) | 46 | 0 | `127309fc6` |
+| 663 | 中心手稿 | [`SurfaceDegreeDescent`](lean/Conjectures/CenterManuscripts/SurfaceDegreeDescent.lean) | 45 | 1 | `2304375e4` |
+| 664 | MOLS(10) | [`DataProcessingKlAggregation`](lean/Conjectures/MolsTen/DataProcessingKlAggregation.lean) | 45 | 0 | `c2ef2bcac` |
+| 665 | 函数域整体朗兰兹互反律与函子性 | [`DanusGraphKernelRotation`](lean/Conjectures/LanglandsBridges/DanusGraphKernelRotation.lean) | 45 | 0 | `b3300c48a` |
+| 666 | 函数域整体朗兰兹互反律与函子性 | [`DanusPrincipalGradingCentralizer`](lean/Conjectures/LanglandsBridges/DanusPrincipalGradingCentralizer.lean) | 45 | 0 | `afef7a274` |
+| 667 | 函数域整体朗兰兹互反律与函子性 | [`DanusEndpointAnnihilatorExponent`](lean/Conjectures/LanglandsBridges/DanusEndpointAnnihilatorExponent.lean) | 45 | 0 | `5a0840c19` |
+| 668 | 斯坦纳系 S(4,5,21) | [`LinkThirdTriple`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkThirdTriple.lean) | 45 | 0 | `cf4800850` |
+| 669 | 正方形有理距离点问题 | [`CoveredPrimes`](lean/Conjectures/RationalDistanceSquare/CoveredPrimes.lean) | 45 | 0 | `4a752aef4` |
+| 670 | BSD 猜想 | [`PatchUpperV2DownFinishAndUpperChain`](lean/Conjectures/Bsd/PatchUpperV2DownFinishAndUpperChain.lean) | 44 | 8 | `c81a7b5b2` |
+| 671 | 3n+1（考拉兹）猜想 | [`SyracuseThirtySevenClassSplit`](lean/Conjectures/Collatz/SyracuseThirtySevenClassSplit.lean) | 44 | 0 | `fc2037551` |
+| 672 | BSD 猜想 | [`ClosureHwSImageSource`](lean/Conjectures/Bsd/ClosureHwSImageSource.lean) | 44 | 2 | `1bef04162` |
+| 673 | 广义拉马努金猜想 | [`DifferentialVanishingFamily`](lean/Conjectures/GeneralizedRamanujan/DifferentialVanishingFamily.lean) | 44 | 0 | `23fa35d53` |
+| 674 | 函数域整体朗兰兹互反律与函子性 | [`DanusLeviErasureCriterion`](lean/Conjectures/LanglandsBridges/DanusLeviErasureCriterion.lean) | 44 | 0 | `da39ad460` |
+| 675 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicLoopCosetFibre`](lean/Conjectures/LanglandsBridges/DanusCubicLoopCosetFibre.lean) | 44 | 0 | `cc1a7760f` |
+| 676 | 函数域整体朗兰兹互反律与函子性 | [`DanusCotangentTraceInvariant`](lean/Conjectures/LanglandsBridges/DanusCotangentTraceInvariant.lean) | 44 | 0 | `010b57073` |
+| 677 | 函数域整体朗兰兹互反律与函子性 | [`DanusDoublePoleDualTest`](lean/Conjectures/LanglandsBridges/DanusDoublePoleDualTest.lean) | 44 | 0 | `84b94f5de` |
+| 678 | 斯坦纳系 S(4,5,21) | [`LinkNoClosedPair`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkNoClosedPair.lean) | 44 | 0 | `738387cf8` |
+| 679 | Erdős 问题 | [`Hgt2ShiftMoment`](lean/Conjectures/Erdos/Hgt2ShiftMoment.lean) | 43 | 0 | `9805c58c9` |
+| 680 | 孤独跑者 | [`NineRunnerBoundedRatioCase`](lean/Conjectures/LonelyRunner/NineRunnerBoundedRatioCase.lean) | 43 | 0 | `b29c3c93f` |
+| 681 | BSD 猜想 | [`ClosureVmarkTransferPromoRightShard2InflateRetainDual`](lean/Conjectures/Bsd/ClosureVmarkTransferPromoRightShard2InflateRetainDual.lean) | 43 | 2 | `5afed6ae0` |
+| 682 | 广义拉马努金猜想 | [`FiniteCharacterSeparation`](lean/Conjectures/GeneralizedRamanujan/FiniteCharacterSeparation.lean) | 43 | 0 | `f7e9bcf44` |
+| 683 | 函数域整体朗兰兹互反律与函子性 | [`DanusCellMultiplierTranslation`](lean/Conjectures/LanglandsBridges/DanusCellMultiplierTranslation.lean) | 43 | 0 | `bf6c1da11` |
+| 684 | 函数域整体朗兰兹互反律与函子性 | [`DanusCompactScalarImageFactor`](lean/Conjectures/LanglandsBridges/DanusCompactScalarImageFactor.lean) | 43 | 0 | `2aaecdab9` |
+| 685 | BSD 猜想 | [`UpperSsPasBoardPackV2`](lean/Conjectures/Bsd/UpperSsPasBoardPackV2.lean) | 42 | 1 | `aa4b04d87` |
+| 686 | 广义拉马努金猜想 | [`WhittakerTensorDescent`](lean/Conjectures/GeneralizedRamanujan/WhittakerTensorDescent.lean) | 42 | 0 | `2a6dd91c3` |
+| 687 | 中心手稿 | [`BonesetGoldenrodSkullcap`](lean/Conjectures/CenterManuscripts/BonesetGoldenrodSkullcap.lean) | 42 | 0 | `1e2ab2e7a` |
+| 688 | 函数域整体朗兰兹互反律与函子性 | [`DanusTrialityCorootFrames`](lean/Conjectures/LanglandsBridges/DanusTrialityCorootFrames.lean) | 42 | 0 | `020317aae` |
+| 689 | 函数域整体朗兰兹互反律与函子性 | [`DanusHighestCorootFrameJet`](lean/Conjectures/LanglandsBridges/DanusHighestCorootFrameJet.lean) | 42 | 0 | `e9c6ce7e9` |
+| 690 | 函数域整体朗兰兹互反律与函子性 | [`DanusLeadingHeckeVector`](lean/Conjectures/LanglandsBridges/DanusLeadingHeckeVector.lean) | 42 | 0 | `2ef7f1883` |
+| 691 | 函数域整体朗兰兹互反律与函子性 | [`DanusUnitaryTraceOneLift`](lean/Conjectures/LanglandsBridges/DanusUnitaryTraceOneLift.lean) | 42 | 0 | `5a15e6d11` |
+| 692 | 函数域整体朗兰兹互反律与函子性 | [`DanusCubicChartParametrization`](lean/Conjectures/LanglandsBridges/DanusCubicChartParametrization.lean) | 42 | 0 | `acdc1ccfa` |
+| 693 | 正方形有理距离点问题 | [`CornerCommonPrime`](lean/Conjectures/RationalDistanceSquare/CornerCommonPrime.lean) | 42 | 0 | `d6dd2e1a5` |
+| 694 | 哥德巴赫 | [`BsdClosureRadcomSeedC02Book`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC02Book.lean) | 41 | 0 | `b02209cdf` |
+| 695 | BSD 猜想 | [`ShaAvArenaEdgeSignDecomposition`](lean/Conjectures/Bsd/ShaAvArenaEdgeSignDecomposition.lean) | 41 | 3 | `b8a9cf225` |
+| 696 | BSD 猜想 | [`ShaAvArenaEdgeHadamard`](lean/Conjectures/Bsd/ShaAvArenaEdgeHadamard.lean) | 41 | 3 | `91c6c67ff` |
+| 697 | 函数域整体朗兰兹互反律与函子性 | [`DanusLeviIdealInvariants`](lean/Conjectures/LanglandsBridges/DanusLeviIdealInvariants.lean) | 41 | 0 | `874d638e0` |
+| 698 | 函数域整体朗兰兹互反律与函子性 | [`DanusMinusculeCentralSpan`](lean/Conjectures/LanglandsBridges/DanusMinusculeCentralSpan.lean) | 41 | 0 | `bc8cb9199` |
+| 699 | 函数域整体朗兰兹互反律与函子性 | [`DanusPathCentroid`](lean/Conjectures/LanglandsBridges/DanusPathCentroid.lean) | 41 | 0 | `834ce83b8` |
+| 700 | 哥德巴赫 | [`B23LongStepCapBelowTarget`](lean/Conjectures/Goldbach/B23LongStepCapBelowTarget.lean) | 41 | 0 | `352898c5d` |
+| 701 | 哥德巴赫 | [`ExploreSidonSetMinimalAdditiveEnergyCharacterization`](lean/Conjectures/Goldbach/ExploreSidonSetMinimalAdditiveEnergyCharacterization.lean) | 40 | 0 | `07ced41c7` |
+| 702 | MOLS(10) | [`OrthogonalMateTransversalIff`](lean/Conjectures/MolsTen/OrthogonalMateTransversalIff.lean) | 40 | 0 | `010d14b95` |
+| 703 | 3n+1（考拉兹）猜想 | [`EscapeEntropyRoot`](lean/Conjectures/Collatz/EscapeEntropyRoot.lean) | 40 | 0 | `eab9dacef` |
+| 704 | 经典论文开放问题 | [`MarkelDistinctExistsProperNontrivialSubgroup`](lean/Conjectures/PaperProblems/MarkelDistinctExistsProperNontrivialSubgroup.lean) | 40 | 0 | `d9b7f38c7` |
+| 705 | MOLS(10) | [`LatinRectangleHallCondition`](lean/Conjectures/MolsTen/LatinRectangleHallCondition.lean) | 40 | 0 | `a13e4ad5a` |
+| 706 | BSD 猜想 | [`ShaAvStarEuclideanStewartSegment`](lean/Conjectures/Bsd/ShaAvStarEuclideanStewartSegment.lean) | 40 | 3 | `5702c31c0` |
+| 707 | MOLS(10) | [`HilbertDoubleSumBound`](lean/Conjectures/MolsTen/HilbertDoubleSumBound.lean) | 40 | 0 | `e83f78f6d` |
+| 708 | 广义拉马努金猜想 | [`TruncatedRootCoordinates`](lean/Conjectures/GeneralizedRamanujan/TruncatedRootCoordinates.lean) | 40 | 0 | `8e85994ca` |
+| 709 | 函数域整体朗兰兹互反律与函子性 | [`DanusComplementaryDivisorTangent`](lean/Conjectures/LanglandsBridges/DanusComplementaryDivisorTangent.lean) | 40 | 0 | `a4271ae4e` |
+| 710 | 函数域整体朗兰兹互反律与函子性 | [`DanusProductPoleBidegrees`](lean/Conjectures/LanglandsBridges/DanusProductPoleBidegrees.lean) | 40 | 0 | `0d42e529a` |
+| 711 | 哥德巴赫 | [`LiLiuWindowSignedPointwiseSpectralSplit`](lean/Conjectures/Goldbach/LiLiuWindowSignedPointwiseSpectralSplit.lean) | 40 | 0 | `017b51046` |
+| 712 | BSD 猜想 | [`ClosureHwFlatsPressDiag`](lean/Conjectures/Bsd/ClosureHwFlatsPressDiag.lean) | 39 | 1 | `af4bf7d29` |
+| 713 | BSD 猜想 | [`UpperEchoTwinsEquiv`](lean/Conjectures/Bsd/UpperEchoTwinsEquiv.lean) | 39 | 1 | `6911e9bca` |
+| 714 | 广义拉马努金猜想 | [`AffineFiberOrigin`](lean/Conjectures/GeneralizedRamanujan/AffineFiberOrigin.lean) | 39 | 0 | `fc7bcb276` |
+| 715 | 函数域整体朗兰兹互反律与函子性 | [`DanusSelfAdjointRoot`](lean/Conjectures/LanglandsBridges/DanusSelfAdjointRoot.lean) | 39 | 0 | `520e1ae2f` |
+| 716 | 函数域整体朗兰兹互反律与函子性 | [`DanusRationalFrameKernel`](lean/Conjectures/LanglandsBridges/DanusRationalFrameKernel.lean) | 39 | 0 | `72eb3c931` |
+| 717 | 函数域整体朗兰兹互反律与函子性 | [`DanusNormalMarkedTranslation`](lean/Conjectures/LanglandsBridges/DanusNormalMarkedTranslation.lean) | 39 | 0 | `40e7b8414` |
+| 718 | 哥德巴赫 | [`ParityZmodInvolutionPolarization`](lean/Conjectures/Goldbach/ParityZmodInvolutionPolarization.lean) | 38 | 0 | `b87354914` |
+| 719 | 经典论文开放问题 | [`MarkelDistinctOrderGeSix`](lean/Conjectures/PaperProblems/MarkelDistinctOrderGeSix.lean) | 38 | 0 | `31a8f9693` |
+| 720 | 哥德巴赫 | [`SurplusAffineMarks`](lean/Conjectures/Goldbach/SurplusAffineMarks.lean) | 38 | 0 | `195795242` |
+| 721 | 广义拉马努金猜想 | [`FaithfulBlockRetwist`](lean/Conjectures/GeneralizedRamanujan/FaithfulBlockRetwist.lean) | 38 | 1 | `30c4f4c34` |
+| 722 | 函数域整体朗兰兹互反律与函子性 | [`DanusInvariantQuotientDescent`](lean/Conjectures/LanglandsBridges/DanusInvariantQuotientDescent.lean) | 38 | 0 | `d25cb2a5e` |
+| 723 | BSD 猜想 | [`ClosureHwSStepCoverFinite`](lean/Conjectures/Bsd/ClosureHwSStepCoverFinite.lean) | 37 | 1 | `53f4281c4` |
+| 724 | MOLS(10) | [`HuffmanKraftExpectedLengthBound`](lean/Conjectures/MolsTen/HuffmanKraftExpectedLengthBound.lean) | 37 | 0 | `12a885184` |
+| 725 | 正方形有理距离点问题 | [`NormalizeResidues`](lean/Conjectures/RationalDistanceSquare/NormalizeResidues.lean) | 37 | 0 | `cce07caa2` |
+| 726 | 正方形有理距离点问题 | [`PrimePowerGap`](lean/Conjectures/RationalDistanceSquare/PrimePowerGap.lean) | 37 | 0 | `93e2c9630` |
+| 727 | MOLS(10) | [`S4EvenCyclicNoTransversal`](lean/Conjectures/MolsTen/S4EvenCyclicNoTransversal.lean) | 36 | 0 | `2689b8ddf` |
+| 728 | BSD 猜想 | [`MegaC10Spine`](lean/Conjectures/Bsd/MegaC10Spine.lean) | 36 | 1 | `38fc8857a` |
+| 729 | BSD 猜想（反驳） | [`Refute9de72aa48bbb7e14c3cce89d`](lean/Conjectures/Cuts/Refute9de72aa48bbb7e14c3cce89d.lean) | 36 | 1 | `ffaf4181f` |
+| 730 | 中心手稿 | [`ChenWeylNormalization`](lean/Conjectures/CenterManuscripts/ChenWeylNormalization.lean) | 36 | 0 | `152fcb28a` |
+| 731 | 广义拉马努金猜想 | [`NeutralSimpleWitness`](lean/Conjectures/GeneralizedRamanujan/NeutralSimpleWitness.lean) | 36 | 0 | `ff4719381` |
+| 732 | arXiv 论文开放猜想 | [`EvenBandBlockingAlphaFiftyNineEightyThreeExplicit`](lean/Conjectures/ArxivProblems/EvenBandBlockingAlphaFiftyNineEightyThreeExplicit.lean) | 36 | 0 | `a295b696b` |
+| 733 | BSD 猜想 | [`ClosureHwFamilyMassUniformK`](lean/Conjectures/Bsd/ClosureHwFamilyMassUniformK.lean) | 36 | 2 | `801a37625` |
+| 734 | MOLS(10) | [`NineteenMomentRectangleRigidityCertificate`](lean/Conjectures/MolsTen/NineteenMomentRectangleRigidityCertificate.lean) | 36 | 0 | `909555ba1` |
+| 735 | 广义拉马努金猜想 | [`CompactActionDensity`](lean/Conjectures/GeneralizedRamanujan/CompactActionDensity.lean) | 36 | 0 | `9540804d9` |
+| 736 | 函数域整体朗兰兹互反律与函子性 | [`DanusTopCoefficientLiftIndependence`](lean/Conjectures/LanglandsBridges/DanusTopCoefficientLiftIndependence.lean) | 36 | 0 | `329acd25d` |
+| 737 | 哥德巴赫 | [`BsdClosureRadcomSeedC07`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC07.lean) | 35 | 0 | `a702298c0` |
+| 738 | BSD 猜想 | [`ClosureP15RfIsCrossV2`](lean/Conjectures/Bsd/ClosureP15RfIsCrossV2.lean) | 35 | 1 | `dd6b70dfb` |
+| 739 | 经典论文开放问题 | [`MarkelDistinctClassSizeGeThree`](lean/Conjectures/PaperProblems/MarkelDistinctClassSizeGeThree.lean) | 35 | 0 | `d1537be95` |
+| 740 | BSD 猜想 | [`WavefC09SkyBasicMonotone`](lean/Conjectures/Bsd/WavefC09SkyBasicMonotone.lean) | 35 | 1 | `1d90061fe` |
+| 741 | BSD 猜想 | [`ShaAvArenaEdgeComplement`](lean/Conjectures/Bsd/ShaAvArenaEdgeComplement.lean) | 35 | 3 | `7c604d5bc` |
+| 742 | BSD 猜想 | [`ClosureLabelBanditUcbApi`](lean/Conjectures/Bsd/ClosureLabelBanditUcbApi.lean) | 35 | 3 | `1b0bbaba9` |
+| 743 | BSD 猜想 | [`PortRadcomDistinctNine`](lean/Conjectures/Bsd/PortRadcomDistinctNine.lean) | 35 | 0 | `c804d5156` |
+| 744 | 中心手稿 | [`HeliotropeCalendulaVerbena`](lean/Conjectures/CenterManuscripts/HeliotropeCalendulaVerbena.lean) | 35 | 0 | `0305f0bd0` |
+| 745 | MOLS(10) | [`ThirtyFourMomentShiftedQuantifiedCertificate`](lean/Conjectures/MolsTen/ThirtyFourMomentShiftedQuantifiedCertificate.lean) | 35 | 0 | `da568a968` |
+| 746 | MOLS(10) | [`FibonacciExponentTenMomentCertificate`](lean/Conjectures/MolsTen/FibonacciExponentTenMomentCertificate.lean) | 35 | 0 | `db9594cf3` |
+| 747 | 函数域整体朗兰兹互反律与函子性 | [`DanusHorizontalFlagLift`](lean/Conjectures/LanglandsBridges/DanusHorizontalFlagLift.lean) | 35 | 0 | `7547fd976` |
+| 748 | 哥德巴赫 | [`BulkKernelHalfPeriod`](lean/Conjectures/Goldbach/BulkKernelHalfPeriod.lean) | 35 | 0 | `dd1bd6489` |
+| 749 | 哥德巴赫 | [`ExplorepGCycleApex`](lean/Conjectures/Goldbach/ExplorepGCycleApex.lean) | 34 | 0 | `7569cb164` |
+| 750 | 中心手稿 | [`LocalFactorialPeriod`](lean/Conjectures/CenterManuscripts/LocalFactorialPeriod.lean) | 34 | 0 | `f646790bd` |
+| 751 | BSD 猜想 | [`LowerP277C07StageGlue`](lean/Conjectures/Bsd/LowerP277C07StageGlue.lean) | 34 | 3 | `2d9975ec6` |
+| 752 | 3n+1（考拉兹）猜想 | [`BasinAffineStep`](lean/Conjectures/Collatz/BasinAffineStep.lean) | 34 | 0 | `9388c6fb6` |
+| 753 | BSD 猜想 | [`UpperPorBrakeFuel`](lean/Conjectures/Bsd/UpperPorBrakeFuel.lean) | 34 | 1 | `407274c30` |
+| 754 | BSD 猜想 | [`PortFullRankAssemblyRational`](lean/Conjectures/Bsd/PortFullRankAssemblyRational.lean) | 34 | 0 | `11bd206cc` |
+| 755 | MOLS(10) | [`TwentyNineMomentRectangleRigidityCertificate`](lean/Conjectures/MolsTen/TwentyNineMomentRectangleRigidityCertificate.lean) | 34 | 0 | `9803ae094` |
+| 756 | MOLS(10) | [`ThirtyFiveMomentCompositeQuantifiedCertificate`](lean/Conjectures/MolsTen/ThirtyFiveMomentCompositeQuantifiedCertificate.lean) | 34 | 0 | `010c2eac6` |
+| 757 | MOLS(10) | [`MotzkinQuantifiedMomentLatticeCertificate`](lean/Conjectures/MolsTen/MotzkinQuantifiedMomentLatticeCertificate.lean) | 34 | 0 | `e821acb3f` |
+| 758 | 哥德巴赫 | [`ExploreSmoothRoughDickmanComplementConservation`](lean/Conjectures/Goldbach/ExploreSmoothRoughDickmanComplementConservation.lean) | 33 | 0 | `82c951752` |
+| 759 | BSD 猜想 | [`ShaAvImpossibleV1ShowTheory`](lean/Conjectures/Bsd/ShaAvImpossibleV1ShowTheory.lean) | 33 | 1 | `b90ec3d60` |
+| 760 | MOLS(10) | [`MolsUpperBound`](lean/Conjectures/MolsTen/MolsUpperBound.lean) | 33 | 0 | `eeb64a2a3` |
+| 761 | 经典论文开放问题 | [`MarkelDistinctTwoDvdExponent`](lean/Conjectures/PaperProblems/MarkelDistinctTwoDvdExponent.lean) | 33 | 0 | `08c5eb57e` |
+| 762 | BSD 猜想 | [`ShaV2WearTheory`](lean/Conjectures/Bsd/ShaV2WearTheory.lean) | 33 | 1 | `5f7a35a0a` |
+| 763 | 朗兰兹纲领 | [`AsaiSign`](lean/Conjectures/Langlands/AsaiSign.lean) | 33 | 0 | `47371f07a` |
+| 764 | MOLS(10) | [`TribonacciFiberLanternCertificate`](lean/Conjectures/MolsTen/TribonacciFiberLanternCertificate.lean) | 33 | 0 | `069e5c93b` |
+| 765 | MOLS(10) | [`SableOrchardCertificate`](lean/Conjectures/MolsTen/SableOrchardCertificate.lean) | 33 | 0 | `21abedac9` |
+| 766 | 斯坦纳系 S(4,5,21) | [`PairHitFour`](lean/Conjectures/SteinerFourFiveTwentyOne/PairHitFour.lean) | 33 | 0 | `a75601dbf` |
+| 767 | 函数域整体朗兰兹互反律与函子性 | [`DanusParabolicLatticeLift`](lean/Conjectures/LanglandsBridges/DanusParabolicLatticeLift.lean) | 33 | 0 | `7f8b1751e` |
+| 768 | 函数域整体朗兰兹互反律与函子性 | [`DanusCoactionTwoTermExactness`](lean/Conjectures/LanglandsBridges/DanusCoactionTwoTermExactness.lean) | 33 | 0 | `f69c42844` |
+| 769 | 函数域整体朗兰兹互反律与函子性 | [`DanusGenusOneBlockDescent`](lean/Conjectures/LanglandsBridges/DanusGenusOneBlockDescent.lean) | 33 | 0 | `c14f5d31f` |
+| 770 | BSD 猜想 | [`ClosureC04ProvidepacerSlowGrowth`](lean/Conjectures/Bsd/ClosureC04ProvidepacerSlowGrowth.lean) | 32 | 1 | `a33e00c0c` |
+| 771 | 哥德巴赫 | [`RedFifthDefectSpectrum`](lean/Conjectures/Goldbach/RedFifthDefectSpectrum.lean) | 32 | 1 | `691a0f0cb` |
+| 772 | MOLS(10) | [`ElboIdentity`](lean/Conjectures/MolsTen/ElboIdentity.lean) | 32 | 0 | `b5d5db1f9` |
+| 773 | 正方形有理距离点问题 | [`SignedCorner`](lean/Conjectures/RationalDistanceSquare/SignedCorner.lean) | 32 | 0 | `36e523c52` |
+| 774 | 哥德巴赫 | [`AntOkpolyMonicLinearNoBinaryMonicIrreducibles`](lean/Conjectures/Goldbach/AntOkpolyMonicLinearNoBinaryMonicIrreducibles.lean) | 31 | 0 | `cf68e8557` |
+| 775 | 经典论文开放问题 | [`MarkelDistinctInvertingSquare`](lean/Conjectures/PaperProblems/MarkelDistinctInvertingSquare.lean) | 31 | 0 | `a6c76518a` |
+| 776 | 经典论文开放问题 | [`MarkelDistinctClassCountGeThree`](lean/Conjectures/PaperProblems/MarkelDistinctClassCountGeThree.lean) | 31 | 0 | `924ebe387` |
+| 777 | BSD 猜想 | [`WavebMixReachesEmptyDetection`](lean/Conjectures/Bsd/WavebMixReachesEmptyDetection.lean) | 31 | 1 | `403acf72b` |
+| 778 | 哥德巴赫 | [`LiouvilleRed2MissedTargetCertificate`](lean/Conjectures/Goldbach/LiouvilleRed2MissedTargetCertificate.lean) | 31 | 0 | `d81903a1c` |
+| 779 | 广义拉马努金猜想 | [`WeightNormPrescription`](lean/Conjectures/GeneralizedRamanujan/WeightNormPrescription.lean) | 31 | 0 | `69a3a314e` |
+| 780 | MOLS(10) | [`TwentyFiveMomentRectangleRigidityCertificate`](lean/Conjectures/MolsTen/TwentyFiveMomentRectangleRigidityCertificate.lean) | 31 | 0 | `109a3e297` |
+| 781 | 函数域整体朗兰兹互反律与函子性 | [`DanusRedundantCentralJets`](lean/Conjectures/LanglandsBridges/DanusRedundantCentralJets.lean) | 31 | 0 | `319eb0817` |
+| 782 | 斯坦纳系 S(4,5,21) | [`LinkEightCut`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkEightCut.lean) | 31 | 0 | `84a7883dd` |
+| 783 | MOLS(10) | [`HalfSubsquaresIntersectionBound`](lean/Conjectures/MolsTen/HalfSubsquaresIntersectionBound.lean) | 30 | 0 | `d86647191` |
+| 784 | 广义拉马努金猜想 | [`JointAvoidance`](lean/Conjectures/GeneralizedRamanujan/JointAvoidance.lean) | 30 | 0 | `4b018ae45` |
+| 785 | 广义拉马努金猜想 | [`CompactDeterminantTest`](lean/Conjectures/GeneralizedRamanujan/CompactDeterminantTest.lean) | 30 | 0 | `a8f4606eb` |
+| 786 | BSD 猜想 | [`PortBsd386MassDispersion`](lean/Conjectures/Bsd/PortBsd386MassDispersion.lean) | 30 | 0 | `afc2afeef` |
+| 787 | 哥德巴赫 | [`BlueRoughStripSmallRadicalSecondMomentCertificate`](lean/Conjectures/Goldbach/BlueRoughStripSmallRadicalSecondMomentCertificate.lean) | 30 | 0 | `d5cc63786` |
+| 788 | arXiv 论文开放猜想 | [`EvenBandGroupedCoefficientSharpBudgetSynthesis`](lean/Conjectures/ArxivProblems/EvenBandGroupedCoefficientSharpBudgetSynthesis.lean) | 30 | 0 | `b45f247cb` |
+| 789 | Kourovka 群论问题集 | [`UniformLogClassBoundOrderMulClassSizeDvdCard`](lean/Conjectures/Kourovka/UniformLogClassBoundOrderMulClassSizeDvdCard.lean) | 30 | 0 | `13f5648da` |
+| 790 | 中心手稿 | [`HawthornValeCipher`](lean/Conjectures/CenterManuscripts/HawthornValeCipher.lean) | 30 | 0 | `b9bfc3db0` |
+| 791 | MOLS(10) | [`BellPartitionMomentTapestryCertificate`](lean/Conjectures/MolsTen/BellPartitionMomentTapestryCertificate.lean) | 30 | 0 | `f9a7db8b3` |
+| 792 | BSD 猜想 | [`PortArithmeticRadialOnehundredtwentyeightOnehundredtwentyninth`](lean/Conjectures/Bsd/PortArithmeticRadialOnehundredtwentyeightOnehundredtwentyninth.lean) | 30 | 0 | `74b7de483` |
+| 793 | 函数域整体朗兰兹互反律与函子性 | [`DanusMovingRowDivisibility`](lean/Conjectures/LanglandsBridges/DanusMovingRowDivisibility.lean) | 30 | 0 | `77be5fb7d` |
+| 794 | 斯坦纳系 S(4,5,21) | [`LinkClosedPairs`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkClosedPairs.lean) | 30 | 0 | `4d6dd4482` |
+| 795 | 哥德巴赫 | [`AnfSparseTolevIntegerExponentObstruction`](lean/Conjectures/Goldbach/AnfSparseTolevIntegerExponentObstruction.lean) | 29 | 0 | `c9641d2df` |
+| 796 | BSD 猜想 | [`ClosureP15RfIsCrossTotal`](lean/Conjectures/Bsd/ClosureP15RfIsCrossTotal.lean) | 29 | 1 | `5fb233c5c` |
+| 797 | BSD 猜想 | [`WaveeP347TransferStepInterval`](lean/Conjectures/Bsd/WaveeP347TransferStepInterval.lean) | 29 | 4 | `7db35bc84` |
+| 798 | BSD 猜想 | [`ClosureLabelEoqNewsvendorApi`](lean/Conjectures/Bsd/ClosureLabelEoqNewsvendorApi.lean) | 29 | 3 | `451553edd` |
+| 799 | BSD 猜想 | [`PortArithmeticRadialOnehundredthirteenOnehundredfourteenth`](lean/Conjectures/Bsd/PortArithmeticRadialOnehundredthirteenOnehundredfourteenth.lean) | 29 | 0 | `4ef33af33` |
+| 800 | 斯坦纳系 S(4,5,21) | [`LinkLastVertex`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkLastVertex.lean) | 29 | 0 | `fd672f138` |
+| 801 | 哥德巴赫 | [`BsdClosureRadcomTwoCores`](lean/Conjectures/Goldbach/BsdClosureRadcomTwoCores.lean) | 28 | 0 | `1fa7f5117` |
+| 802 | 哥德巴赫 | [`BsdClosureSeedProductionPnt`](lean/Conjectures/Goldbach/BsdClosureSeedProductionPnt.lean) | 28 | 0 | `9f60dcb94` |
+| 803 | MOLS(10) | [`AzumaMartingaleVarianceIdentity`](lean/Conjectures/MolsTen/AzumaMartingaleVarianceIdentity.lean) | 28 | 0 | `e5a68b438` |
+| 804 | BSD 猜想 | [`ClosureLabelShamirLagrangeApi`](lean/Conjectures/Bsd/ClosureLabelShamirLagrangeApi.lean) | 28 | 3 | `8c4f5d6e6` |
+| 805 | BSD 猜想 | [`ClosureHwBudgetsDivert`](lean/Conjectures/Bsd/ClosureHwBudgetsDivert.lean) | 27 | 1 | `3fe2d473c` |
+| 806 | 经典论文开放问题 | [`GiugaPrescribedEightFactorValues`](lean/Conjectures/PaperProblems/GiugaPrescribedEightFactorValues.lean) | 27 | 0 | `e54aa426e` |
+| 807 | MOLS(10) | [`TransversalPartitionMate`](lean/Conjectures/MolsTen/TransversalPartitionMate.lean) | 27 | 0 | `4ee8018fd` |
+| 808 | BSD 猜想 | [`ShaAvArenaEdgeCatalan`](lean/Conjectures/Bsd/ShaAvArenaEdgeCatalan.lean) | 27 | 3 | `1720a13a6` |
+| 809 | MOLS(10) | [`EffectiveResistanceEnergyIdentity`](lean/Conjectures/MolsTen/EffectiveResistanceEnergyIdentity.lean) | 27 | 0 | `2475e7dfa` |
+| 810 | 朗兰兹纲领 | [`CentralQuotient`](lean/Conjectures/Langlands/CentralQuotient.lean) | 27 | 0 | `14871ab7d` |
+| 811 | BSD 猜想 | [`ClosureLabelOrderstatSpacingApi`](lean/Conjectures/Bsd/ClosureLabelOrderstatSpacingApi.lean) | 27 | 3 | `7b9fe5553` |
+| 812 | BSD 猜想 | [`PortCertifiedWeakComponent`](lean/Conjectures/Bsd/PortCertifiedWeakComponent.lean) | 27 | 0 | `49a9f978f` |
+| 813 | 斯坦纳系 S(4,5,21) | [`LinkShortCut`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkShortCut.lean) | 27 | 0 | `cc4022125` |
+| 814 | 斯坦纳系 S(4,5,21) | [`LinkSplitWitness`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkSplitWitness.lean) | 27 | 0 | `e86878e85` |
+| 815 | 哥德巴赫 | [`AnfSparseMissingDigit1CarryObstruction`](lean/Conjectures/Goldbach/AnfSparseMissingDigit1CarryObstruction.lean) | 26 | 0 | `e7fffce3a` |
+| 816 | 哥德巴赫 | [`BsdClosureRadcomExpMulLe`](lean/Conjectures/Goldbach/BsdClosureRadcomExpMulLe.lean) | 26 | 0 | `d38aa252e` |
+| 817 | BSD 猜想 | [`BridgeLowerEcMrpC11C13ToShort`](lean/Conjectures/Bsd/BridgeLowerEcMrpC11C13ToShort.lean) | 26 | 1 | `0c7d8e60b` |
+| 818 | 中心手稿 | [`ChenDyadicRestriction`](lean/Conjectures/CenterManuscripts/ChenDyadicRestriction.lean) | 26 | 0 | `cd92e2c02` |
+| 819 | BSD 猜想 | [`WaveeP347TransferStepdataNormalization`](lean/Conjectures/Bsd/WaveeP347TransferStepdataNormalization.lean) | 26 | 4 | `b6d328b22` |
+| 820 | BSD 猜想 | [`WaveeP347TransferStepTelescoping`](lean/Conjectures/Bsd/WaveeP347TransferStepTelescoping.lean) | 26 | 4 | `d7ab5e853` |
+| 821 | BSD 猜想 | [`ClosureLabelCopulaFrechetApi`](lean/Conjectures/Bsd/ClosureLabelCopulaFrechetApi.lean) | 26 | 3 | `c2d0a5423` |
+| 822 | 广义拉马努金猜想 | [`TorsorLayerCorrection`](lean/Conjectures/GeneralizedRamanujan/TorsorLayerCorrection.lean) | 26 | 0 | `f559de6fb` |
+| 823 | 经典论文开放问题 | [`MarkelDistinctProductOneThirteenthFifteenthPairOdd1`](lean/Conjectures/PaperProblems/MarkelDistinctProductOneThirteenthFifteenthPairOdd1.lean) | 26 | 0 | `dbb2a214c` |
+| 824 | MOLS(10) | [`ViterbiPathProductBound`](lean/Conjectures/MolsTen/ViterbiPathProductBound.lean) | 26 | 0 | `99cd5b8fe` |
+| 825 | 函数域整体朗兰兹互反律与函子性 | [`DanusPermutedVertexTrace`](lean/Conjectures/LanglandsBridges/DanusPermutedVertexTrace.lean) | 26 | 0 | `38a0d512f` |
+| 826 | 斯坦纳系 S(4,5,21) | [`LinkInsideTriples`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkInsideTriples.lean) | 26 | 0 | `a388dac9c` |
+| 827 | 斯坦纳系 S(4,5,21) | [`LinkLongCut`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkLongCut.lean) | 26 | 0 | `3089cea66` |
+| 828 | 经典论文开放问题 | [`MarkelDistinctInvertingPowers`](lean/Conjectures/PaperProblems/MarkelDistinctInvertingPowers.lean) | 25 | 0 | `7d0483b56` |
+| 829 | 广义拉马努金猜想 | [`CompletionTransport`](lean/Conjectures/GeneralizedRamanujan/CompletionTransport.lean) | 25 | 1 | `035ff2397` |
+| 830 | 广义拉马努金猜想 | [`DeligneRootGeneration`](lean/Conjectures/GeneralizedRamanujan/DeligneRootGeneration.lean) | 25 | 0 | `f0b5f4465` |
+| 831 | 广义拉马努金猜想 | [`FiniteResidueAgreement`](lean/Conjectures/GeneralizedRamanujan/FiniteResidueAgreement.lean) | 25 | 0 | `c03b2c0ee` |
+| 832 | 函数域整体朗兰兹互反律与函子性 | [`DanusFourOrderGraphTerm`](lean/Conjectures/LanglandsBridges/DanusFourOrderGraphTerm.lean) | 25 | 0 | `e67bb273b` |
+| 833 | 斯坦纳系 S(4,5,21) | [`LinkOutsideEdges`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkOutsideEdges.lean) | 25 | 0 | `55e2e8d1a` |
+| 834 | 经典论文开放问题 | [`MarkelDistinctExistsOddPrimeDvd`](lean/Conjectures/PaperProblems/MarkelDistinctExistsOddPrimeDvd.lean) | 24 | 0 | `6c0966826` |
+| 835 | BSD 猜想 | [`WavefC09SkyVolBlockSwapBound`](lean/Conjectures/Bsd/WavefC09SkyVolBlockSwapBound.lean) | 24 | 1 | `4b6350bec` |
+| 836 | BSD 猜想 | [`ClosureLabelAndersonAccelerationApi`](lean/Conjectures/Bsd/ClosureLabelAndersonAccelerationApi.lean) | 24 | 3 | `b79be19da` |
+| 837 | MOLS(10) | [`MerkleTreeProofCountingBound`](lean/Conjectures/MolsTen/MerkleTreeProofCountingBound.lean) | 24 | 0 | `e36359479` |
+| 838 | BSD 猜想 | [`ClosureLabelPaddedMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelPaddedMergeSortApi.lean) | 24 | 3 | `e22671038` |
+| 839 | BSD 猜想 | [`W28ValidTransportPriceBoundUnifiedYkerTaylorGlobalJetHarmonic`](lean/Conjectures/Bsd/W28ValidTransportPriceBoundUnifiedYkerTaylorGlobalJetHarmonic.lean) | 24 | 2 | `b5922a8c0` |
+| 840 | 斯坦纳系 S(4,5,21) | [`LinkSecondSix`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkSecondSix.lean) | 24 | 0 | `2690fe648` |
+| 841 | 斯坦纳系 S(4,5,21) | [`LinkOutsideDichotomy`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkOutsideDichotomy.lean) | 24 | 0 | `3b7b0939d` |
+| 842 | 哥德巴赫 | [`GouModFourSmallPrimeSquareMultipliersProductModFour`](lean/Conjectures/Goldbach/GouModFourSmallPrimeSquareMultipliersProductModFour.lean) | 24 | 0 | `4d902f455` |
+| 843 | 广义拉马努金猜想 | [`DeligneWeilRecovery`](lean/Conjectures/GeneralizedRamanujan/DeligneWeilRecovery.lean) | 23 | 0 | `ca5d631af` |
+| 844 | MOLS(10) | [`NoOrthogonalPairOrderTwo`](lean/Conjectures/MolsTen/NoOrthogonalPairOrderTwo.lean) | 22 | 0 | `32c50c23f` |
+| 845 | BSD 猜想 | [`WavebMixRestorationCoreReductionV2`](lean/Conjectures/Bsd/WavebMixRestorationCoreReductionV2.lean) | 22 | 1 | `f50581cb2` |
+| 846 | BSD 猜想 | [`ShaAvArenaEdgeMatching`](lean/Conjectures/Bsd/ShaAvArenaEdgeMatching.lean) | 22 | 3 | `8dbd9a554` |
+| 847 | BSD 猜想 | [`ShaAvArenaEdgeCovering`](lean/Conjectures/Bsd/ShaAvArenaEdgeCovering.lean) | 22 | 3 | `a7bf76e25` |
+| 848 | Kourovka 群论问题集 | [`UniformLogClassBoundProductCard`](lean/Conjectures/Kourovka/UniformLogClassBoundProductCard.lean) | 22 | 0 | `72054af11` |
+| 849 | 斯坦纳系 S(4,5,21) | [`PairCount51`](lean/Conjectures/SteinerFourFiveTwentyOne/PairCount51.lean) | 22 | 0 | `bece9af66` |
+| 850 | 斯坦纳系 S(4,5,21) | [`LinkClosedInter`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkClosedInter.lean) | 22 | 0 | `3ec350e21` |
+| 851 | 斯坦纳系 S(4,5,21) | [`LinkSingleCycle`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkSingleCycle.lean) | 22 | 0 | `07511091f` |
+| 852 | 正方形有理距离点问题 | [`ThirteenClasses`](lean/Conjectures/RationalDistanceSquare/ThirteenClasses.lean) | 22 | 0 | `334f11719` |
+| 853 | BSD 猜想 | [`ClosureMegaMixReturnsThm`](lean/Conjectures/Bsd/ClosureMegaMixReturnsThm.lean) | 21 | 1 | `99b27e41c` |
+| 854 | 朗兰兹纲领 | [`EllipticImage`](lean/Conjectures/Langlands/EllipticImage.lean) | 21 | 0 | `59050ef75` |
+| 855 | MOLS(10) | [`PagerankStationaryConservationIdentity`](lean/Conjectures/MolsTen/PagerankStationaryConservationIdentity.lean) | 21 | 0 | `d1ad7adfd` |
+| 856 | MOLS(10) | [`JacksonNetworkTrafficEquationIdentity`](lean/Conjectures/MolsTen/JacksonNetworkTrafficEquationIdentity.lean) | 21 | 0 | `d76ff1387` |
+| 857 | MOLS(10) | [`GradientClippingNormScalingBound`](lean/Conjectures/MolsTen/GradientClippingNormScalingBound.lean) | 21 | 0 | `4e4d2aa2b` |
+| 858 | 中心手稿 | [`RankWeakBsdFromEntireOrderBounds`](lean/Conjectures/CenterManuscripts/RankWeakBsdFromEntireOrderBounds.lean) | 21 | 0 | `d3eb55878` |
+| 859 | 哥德巴赫 | [`AlpogePrimeConductorSquarefreeDivisor`](lean/Conjectures/Goldbach/AlpogePrimeConductorSquarefreeDivisor.lean) | 21 | 0 | `c7c4eb2db` |
+| 860 | 中心手稿 | [`LocalDenominatorPrecision`](lean/Conjectures/CenterManuscripts/LocalDenominatorPrecision.lean) | 20 | 0 | `d4e76e0a2` |
+| 861 | 中心手稿 | [`LocalCosetWitnessBound`](lean/Conjectures/CenterManuscripts/LocalCosetWitnessBound.lean) | 20 | 0 | `5849d2800` |
+| 862 | BSD 猜想（反驳） | [`Refute692898810d69e8d2783c6428`](lean/Conjectures/Cuts/Refute692898810d69e8d2783c6428.lean) | 20 | 1 | `951372864` |
+| 863 | 经典论文开放问题 | [`GiugaPrescribedSmallValues`](lean/Conjectures/PaperProblems/GiugaPrescribedSmallValues.lean) | 20 | 0 | `1c63eb631` |
+| 864 | BSD 猜想 | [`LowerP317BookCompactTheoryV2`](lean/Conjectures/Bsd/LowerP317BookCompactTheoryV2.lean) | 20 | 1 | `cdc6e2249` |
+| 865 | 经典论文开放问题 | [`MarkelDistinctCommutatorNeBot`](lean/Conjectures/PaperProblems/MarkelDistinctCommutatorNeBot.lean) | 20 | 0 | `1a85a1aad` |
+| 866 | 朗兰兹纲领 | [`OddAlternating`](lean/Conjectures/Langlands/OddAlternating.lean) | 20 | 0 | `3d8d6ac77` |
+| 867 | 广义拉马努金猜想 | [`DeterminantDefect`](lean/Conjectures/GeneralizedRamanujan/DeterminantDefect.lean) | 20 | 0 | `e73546cd9` |
+| 868 | 广义拉马努金猜想 | [`DegreeResidues`](lean/Conjectures/GeneralizedRamanujan/DegreeResidues.lean) | 20 | 0 | `499a0ea17` |
+| 869 | BSD 猜想 | [`ClosureLabelSimpsonRuleApi`](lean/Conjectures/Bsd/ClosureLabelSimpsonRuleApi.lean) | 20 | 3 | `983168e36` |
+| 870 | 哥德巴赫 | [`FocusThreeBandCostIdentity`](lean/Conjectures/Goldbach/FocusThreeBandCostIdentity.lean) | 20 | 0 | `f20b38905` |
+| 871 | BSD 猜想 | [`PortWeakNumberFieldOfComponents`](lean/Conjectures/Bsd/PortWeakNumberFieldOfComponents.lean) | 20 | 0 | `a40749d17` |
+| 872 | BSD 猜想 | [`PortCertifiedWeakRationalOrderNumberFieldShaLeadingRational`](lean/Conjectures/Bsd/PortCertifiedWeakRationalOrderNumberFieldShaLeadingRational.lean) | 20 | 0 | `2bee7b55a` |
+| 873 | 函数域整体朗兰兹互反律与函子性 | [`DanusOppositionCentralSplitting`](lean/Conjectures/LanglandsBridges/DanusOppositionCentralSplitting.lean) | 20 | 0 | `9a7e5205b` |
+| 874 | BSD 猜想 | [`ClosureMegaMixTransferApi`](lean/Conjectures/Bsd/ClosureMegaMixTransferApi.lean) | 19 | 1 | `7249e97bd` |
+| 875 | BSD 猜想 | [`ClosureMegaMixComparisonThm`](lean/Conjectures/Bsd/ClosureMegaMixComparisonThm.lean) | 19 | 1 | `33a9af781` |
+| 876 | BSD 猜想 | [`ClosureMegaMixConstruction`](lean/Conjectures/Bsd/ClosureMegaMixConstruction.lean) | 19 | 1 | `4eecddd2e` |
+| 877 | BSD 猜想 | [`WaveeP347TransferPipelineReduction`](lean/Conjectures/Bsd/WaveeP347TransferPipelineReduction.lean) | 19 | 4 | `4e529f80e` |
+| 878 | MOLS(10) | [`OddOrderGroupOrthogonalMate`](lean/Conjectures/MolsTen/OddOrderGroupOrthogonalMate.lean) | 19 | 0 | `425e073eb` |
+| 879 | BSD 猜想 | [`WavefC09SkyVolCalculus`](lean/Conjectures/Bsd/WavefC09SkyVolCalculus.lean) | 19 | 1 | `5138640dd` |
+| 880 | BSD 猜想 | [`LowerP277C07OperationTheoryV2`](lean/Conjectures/Bsd/LowerP277C07OperationTheoryV2.lean) | 19 | 1 | `4fbe5524b` |
+| 881 | 朗兰兹纲领 | [`AsaiConjugation`](lean/Conjectures/Langlands/AsaiConjugation.lean) | 19 | 0 | `63ed1335b` |
+| 882 | BSD 猜想 | [`ClosureLabelCouponCrpApi`](lean/Conjectures/Bsd/ClosureLabelCouponCrpApi.lean) | 19 | 3 | `48bb0fb6f` |
+| 883 | MOLS(10) | [`WeightDecayShrinkageIdentity`](lean/Conjectures/MolsTen/WeightDecayShrinkageIdentity.lean) | 19 | 0 | `38b5a0454` |
+| 884 | MOLS(10) | [`DeltaEncodingTelescopingIdentity`](lean/Conjectures/MolsTen/DeltaEncodingTelescopingIdentity.lean) | 19 | 0 | `0e61feb1a` |
+| 885 | MOLS(10) | [`BatchNormalizationVarianceIdentity`](lean/Conjectures/MolsTen/BatchNormalizationVarianceIdentity.lean) | 19 | 0 | `1618a12cb` |
+| 886 | MOLS(10) | [`SampleCompressionPredictorPigeonholeCertificate`](lean/Conjectures/MolsTen/SampleCompressionPredictorPigeonholeCertificate.lean) | 19 | 0 | `b8f7847c8` |
+| 887 | 哥德巴赫 | [`BsdClosureRadcomSeedC03bCoh`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC03bCoh.lean) | 18 | 0 | `fae2e91b1` |
+| 888 | BSD 猜想 | [`ClosureHwLayoutAssemblyExists`](lean/Conjectures/Bsd/ClosureHwLayoutAssemblyExists.lean) | 18 | 3 | `71f057ec7` |
+| 889 | MOLS(10) | [`BloomFilterOccupancyBound`](lean/Conjectures/MolsTen/BloomFilterOccupancyBound.lean) | 18 | 0 | `d59f90093` |
+| 890 | arXiv 论文开放猜想 | [`EvenBandGcdAssembly`](lean/Conjectures/ArxivProblems/EvenBandGcdAssembly.lean) | 18 | 0 | `910f2b724` |
+| 891 | 零错误容量与覆盖码 | [`ProductIndependentSetCertificate`](lean/Conjectures/ZeroErrorCodes/ProductIndependentSetCertificate.lean) | 18 | 0 | `7548f1a43` |
+| 892 | BSD 猜想 | [`DeltaMinNonzeroApi`](lean/Conjectures/Bsd/DeltaMinNonzeroApi.lean) | 18 | 0 | `a65eba9c6` |
+| 893 | 中心手稿 | [`DamsonSorrelThicket`](lean/Conjectures/CenterManuscripts/DamsonSorrelThicket.lean) | 18 | 0 | `6dbe78024` |
+| 894 | 斯坦纳系 S(4,5,21) | [`LinkSaturatedCut`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkSaturatedCut.lean) | 18 | 0 | `feb23b9f6` |
+| 895 | 哥德巴赫 | [`BlueRoughStripOddComplementDyadic`](lean/Conjectures/Goldbach/BlueRoughStripOddComplementDyadic.lean) | 18 | 0 | `efd8282ce` |
+| 896 | 哥德巴赫 | [`AlpogeRamifiedSquaredDivisorConductor`](lean/Conjectures/Goldbach/AlpogeRamifiedSquaredDivisorConductor.lean) | 18 | 0 | `58e004f3c` |
+| 897 | 哥德巴赫 | [`AnfHlpowerHongzeLiPrimeTwoPrimeSqSqueeze`](lean/Conjectures/Goldbach/AnfHlpowerHongzeLiPrimeTwoPrimeSqSqueeze.lean) | 18 | 0 | `961d82a63` |
+| 898 | 哥德巴赫 | [`BsdClosureRadcomSeedC03aCat`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedC03aCat.lean) | 17 | 0 | `380662fdb` |
+| 899 | 哥德巴赫 | [`BsdClosureRadcomSeedEcTowerA`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedEcTowerA.lean) | 17 | 0 | `6c0a2fc26` |
+| 900 | BSD 猜想 | [`ClosureEctowerStandardDoubledOfZeroDiagonal`](lean/Conjectures/Bsd/ClosureEctowerStandardDoubledOfZeroDiagonal.lean) | 17 | 1 | `008b82a2f` |
+| 901 | BSD 猜想 | [`ShaV3DescentAndReduceToSeed`](lean/Conjectures/Bsd/ShaV3DescentAndReduceToSeed.lean) | 17 | 1 | `f89e5b992` |
+| 902 | MOLS(10) | [`AbelianOrthomorphismMate`](lean/Conjectures/MolsTen/AbelianOrthomorphismMate.lean) | 17 | 0 | `03e08cbd5` |
+| 903 | BSD 猜想 | [`LowerFinalHorizRealizeContract`](lean/Conjectures/Bsd/LowerFinalHorizRealizeContract.lean) | 17 | 1 | `6c5542608` |
+| 904 | 朗兰兹纲领 | [`ConeTail`](lean/Conjectures/Langlands/ConeTail.lean) | 17 | 0 | `5b1f11c01` |
+| 905 | MOLS(10) | [`RingAllReduceCommunicationCountingIdentity`](lean/Conjectures/MolsTen/RingAllReduceCommunicationCountingIdentity.lean) | 17 | 0 | `3944d02e8` |
+| 906 | BSD 猜想 | [`ClosureLabelFibonacciMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelFibonacciMergeSortApi.lean) | 17 | 3 | `3ba00b992` |
+| 907 | Kourovka 群论问题集 | [`UniformLogClassBoundAbelianLogClassBound`](lean/Conjectures/Kourovka/UniformLogClassBoundAbelianLogClassBound.lean) | 17 | 0 | `53aaa0794` |
+| 908 | 哥德巴赫 | [`LiLiuWindowSignedObstructionCertificate`](lean/Conjectures/Goldbach/LiLiuWindowSignedObstructionCertificate.lean) | 17 | 0 | `0fd43aeaf` |
+| 909 | 中心手稿 | [`SlateHeronCompass`](lean/Conjectures/CenterManuscripts/SlateHeronCompass.lean) | 17 | 0 | `a909ff750` |
+| 910 | 函数域整体朗兰兹互反律与函子性 | [`DanusStalkTensorReflection`](lean/Conjectures/LanglandsBridges/DanusStalkTensorReflection.lean) | 17 | 0 | `dd6c6264d` |
+| 911 | 斯坦纳系 S(4,5,21) | [`LinkClosedEven`](lean/Conjectures/SteinerFourFiveTwentyOne/LinkClosedEven.lean) | 17 | 0 | `6334c092d` |
+| 912 | 哥德巴赫 | [`AlpogeErhPairParitySeparation`](lean/Conjectures/Goldbach/AlpogeErhPairParitySeparation.lean) | 17 | 0 | `ac21e920d` |
+| 913 | 哥德巴赫 | [`AlpogeAquilaUltralongCofactorCoprimeProduct`](lean/Conjectures/Goldbach/AlpogeAquilaUltralongCofactorCoprimeProduct.lean) | 17 | 0 | `82df80739` |
+| 914 | 正方形有理距离点问题 | [`FiveClasses`](lean/Conjectures/RationalDistanceSquare/FiveClasses.lean) | 17 | 0 | `56e61a054` |
+| 915 | 正方形有理距离点问题 | [`ElevenClasses`](lean/Conjectures/RationalDistanceSquare/ElevenClasses.lean) | 17 | 0 | `af8199f86` |
+| 916 | 哥德巴赫 | [`ExploreExplicitFormulaOffLineZeroContributionSplit`](lean/Conjectures/Goldbach/ExploreExplicitFormulaOffLineZeroContributionSplit.lean) | 16 | 0 | `9bcd9471c` |
+| 917 | 朗兰兹纲领 | [`DiscriminantCharacter`](lean/Conjectures/Langlands/DiscriminantCharacter.lean) | 16 | 0 | `da6a4c354` |
+| 918 | BSD 猜想 | [`ClosureLabelCrtGarnerApi`](lean/Conjectures/Bsd/ClosureLabelCrtGarnerApi.lean) | 16 | 3 | `4c58bff65` |
+| 919 | MOLS(10) | [`LookaheadSlowWeightIdentity`](lean/Conjectures/MolsTen/LookaheadSlowWeightIdentity.lean) | 16 | 0 | `edca9d7e7` |
+| 920 | BSD 猜想 | [`ClosureLabelBronzedMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelBronzedMergeSortApi.lean) | 16 | 3 | `4eae77fe9` |
+| 921 | BSD 猜想 | [`ClosureLabelShavedMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelShavedMergeSortApi.lean) | 16 | 3 | `4f014656f` |
+| 922 | BSD 猜想 | [`ClosureHwSignedCancellationExcess`](lean/Conjectures/Bsd/ClosureHwSignedCancellationExcess.lean) | 16 | 1 | `5cb7a1d0f` |
+| 923 | BSD 猜想 | [`WavecChartColumnsWeave`](lean/Conjectures/Bsd/WavecChartColumnsWeave.lean) | 15 | 1 | `0f56b058c` |
+| 924 | BSD 猜想（反驳） | [`Refute1cbb3d9ab52e56b8eb16aa9d`](lean/Conjectures/Cuts/Refute1cbb3d9ab52e56b8eb16aa9d.lean) | 15 | 1 | `0788aba2a` |
+| 925 | 3n+1（考拉兹）猜想 | [`SyracuseValuationResidues`](lean/Conjectures/Collatz/SyracuseValuationResidues.lean) | 15 | 0 | `3fd8550d5` |
+| 926 | BSD 猜想 | [`LowerFinalShortCurveAdapter`](lean/Conjectures/Bsd/LowerFinalShortCurveAdapter.lean) | 15 | 1 | `d6d7c9df9` |
+| 927 | 广义拉马努金猜想 | [`LatticeDifference`](lean/Conjectures/GeneralizedRamanujan/LatticeDifference.lean) | 15 | 0 | `b6a1db1a8` |
+| 928 | 朗兰兹纲领 | [`OuterProjection`](lean/Conjectures/Langlands/OuterProjection.lean) | 15 | 0 | `2fd6d9c84` |
+| 929 | BSD 猜想 | [`ClosureLabelSqrtDecompositionApi`](lean/Conjectures/Bsd/ClosureLabelSqrtDecompositionApi.lean) | 15 | 3 | `358c84033` |
+| 930 | BSD 猜想 | [`ClosureLabelOscillatingMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelOscillatingMergeSortApi.lean) | 15 | 3 | `887c0726f` |
+| 931 | MOLS(10) | [`ExponentialMovingAverageIdentity`](lean/Conjectures/MolsTen/ExponentialMovingAverageIdentity.lean) | 15 | 0 | `394177245` |
+| 932 | MOLS(10) | [`FiniteElementStiffnessAssemblyIdentity`](lean/Conjectures/MolsTen/FiniteElementStiffnessAssemblyIdentity.lean) | 15 | 0 | `a903acab1` |
+| 933 | arXiv 论文开放猜想 | [`CayleyFourCoveredCasesAssemblyColoring`](lean/Conjectures/ArxivProblems/CayleyFourCoveredCasesAssemblyColoring.lean) | 15 | 3 | `3abb0b6f4` |
+| 934 | BSD 猜想 | [`PortCertifiedWeakRational`](lean/Conjectures/Bsd/PortCertifiedWeakRational.lean) | 15 | 0 | `622aca67e` |
+| 935 | 中心手稿 | [`CedarQuillMeadow`](lean/Conjectures/CenterManuscripts/CedarQuillMeadow.lean) | 15 | 0 | `0f67ec578` |
+| 936 | 哥德巴赫 | [`BsdClosureRadcomSeedEcTowerB`](lean/Conjectures/Goldbach/BsdClosureRadcomSeedEcTowerB.lean) | 14 | 0 | `eb390be5e` |
+| 937 | MOLS(10) | [`OddOrderGroupCompleteMappingExplicit`](lean/Conjectures/MolsTen/OddOrderGroupCompleteMappingExplicit.lean) | 14 | 0 | `b871126dd` |
+| 938 | 朗兰兹纲领 | [`AsaiSquare`](lean/Conjectures/Langlands/AsaiSquare.lean) | 14 | 0 | `45e3f20e0` |
+| 939 | MOLS(10) | [`DiscreteHarmonicMaximumPrinciple`](lean/Conjectures/MolsTen/DiscreteHarmonicMaximumPrinciple.lean) | 14 | 0 | `2e6be67a3` |
+| 940 | MOLS(10) | [`AstarHeuristicConsistencyBound`](lean/Conjectures/MolsTen/AstarHeuristicConsistencyBound.lean) | 14 | 0 | `e7537645b` |
+| 941 | MOLS(10) | [`VolumeRenderingWeightIdentity`](lean/Conjectures/MolsTen/VolumeRenderingWeightIdentity.lean) | 14 | 0 | `b66c373ac` |
+| 942 | BSD 猜想 | [`ClosureLabelBrushedMergeSortApi`](lean/Conjectures/Bsd/ClosureLabelBrushedMergeSortApi.lean) | 14 | 3 | `2808e9874` |
+| 943 | BSD 猜想 | [`ShaAvArenaEdgeFreivalds`](lean/Conjectures/Bsd/ShaAvArenaEdgeFreivalds.lean) | 14 | 3 | `b0736feb5` |
+| 944 | 高斯整数 Beal 方程 | [`QuarticElevenNormBound`](lean/Conjectures/GaussianBeal/QuarticElevenNormBound.lean) | 14 | 0 | `9c99c9ba3` |
+| 945 | BSD 猜想 | [`PortLfunctionRationalOfNumberField`](lean/Conjectures/Bsd/PortLfunctionRationalOfNumberField.lean) | 14 | 0 | `5d9532138` |
+| 946 | 哥德巴赫 | [`FiniteMinorFixed105DstarCertificate`](lean/Conjectures/Goldbach/FiniteMinorFixed105DstarCertificate.lean) | 14 | 0 | `5394bb63b` |
+| 947 | 哥德巴赫 | [`RoughGaussianOrderedCollisionUpperCertificate`](lean/Conjectures/Goldbach/RoughGaussianOrderedCollisionUpperCertificate.lean) | 14 | 0 | `9680185af` |
+| 948 | 哥德巴赫 | [`AlpogeConditionalHalfSplitSeparation`](lean/Conjectures/Goldbach/AlpogeConditionalHalfSplitSeparation.lean) | 14 | 0 | `525639ad2` |
+| 949 | 哥德巴赫 | [`AlpogeAquilaCofactorCoprimeSplit`](lean/Conjectures/Goldbach/AlpogeAquilaCofactorCoprimeSplit.lean) | 14 | 0 | `9ec406a64` |
+| 950 | 中心手稿 | [`UnitEnlargeSupport`](lean/Conjectures/CenterManuscripts/UnitEnlargeSupport.lean) | 13 | 0 | `3f97cddf3` |
+| 951 | 哥德巴赫 | [`LiouvilleDoubleSquareFactorInvariant`](lean/Conjectures/Goldbach/LiouvilleDoubleSquareFactorInvariant.lean) | 13 | 0 | `cbab10eb5` |
+| 952 | MOLS(10) | [`NormalizedSecondRowDerangement`](lean/Conjectures/MolsTen/NormalizedSecondRowDerangement.lean) | 13 | 0 | `7a4a4c921` |
+| 953 | MOLS(10) | [`OddOrderCompleteMapping`](lean/Conjectures/MolsTen/OddOrderCompleteMapping.lean) | 13 | 0 | `0d9d84b42` |
+| 954 | MOLS(10) | [`LatinSymbolExistsUnique`](lean/Conjectures/MolsTen/LatinSymbolExistsUnique.lean) | 13 | 0 | `be765fd66` |
+| 955 | MOLS(10) | [`PriceEquation`](lean/Conjectures/MolsTen/PriceEquation.lean) | 13 | 0 | `7d7b265e8` |
+| 956 | 广义拉马努金猜想 | [`ExtremeWeight`](lean/Conjectures/GeneralizedRamanujan/ExtremeWeight.lean) | 13 | 0 | `1389f3e01` |
+| 957 | 广义拉马努金猜想 | [`DegreeTwist`](lean/Conjectures/GeneralizedRamanujan/DegreeTwist.lean) | 13 | 0 | `b0b476bea` |
+| 958 | MOLS(10) | [`ProximalPolicyClippingCertificate`](lean/Conjectures/MolsTen/ProximalPolicyClippingCertificate.lean) | 13 | 0 | `d5c33fd80` |
+| 959 | MOLS(10) | [`MixtureOfExpertsRoutingCountingBound`](lean/Conjectures/MolsTen/MixtureOfExpertsRoutingCountingBound.lean) | 13 | 0 | `e092b6a68` |
+| 960 | MOLS(10) | [`LdpcParityCheckDoubleCountingBound`](lean/Conjectures/MolsTen/LdpcParityCheckDoubleCountingBound.lean) | 13 | 0 | `c62dedfde` |
+| 961 | MOLS(10) | [`OrthogonalLatinSquarePairBijectionCertificate`](lean/Conjectures/MolsTen/OrthogonalLatinSquarePairBijectionCertificate.lean) | 13 | 0 | `ef0cd64de` |
+| 962 | MOLS(10) | [`SymbolPermutationOrthogonalityCertificate`](lean/Conjectures/MolsTen/SymbolPermutationOrthogonalityCertificate.lean) | 13 | 0 | `efc4898ea` |
+| 963 | 哥德巴赫 | [`Chi4StaggeredSieveUniformMarginCertificate`](lean/Conjectures/Goldbach/Chi4StaggeredSieveUniformMarginCertificate.lean) | 13 | 0 | `17a25e2b9` |
+| 964 | 哥德巴赫 | [`AlpogeDetectiveMicroarcHalfOdd`](lean/Conjectures/Goldbach/AlpogeDetectiveMicroarcHalfOdd.lean) | 13 | 0 | `b43148002` |
+| 965 | 哥德巴赫 | [`LinnikTwoCarryShortPrimeFirstMomentUniqueHalving`](lean/Conjectures/Goldbach/LinnikTwoCarryShortPrimeFirstMomentUniqueHalving.lean) | 13 | 0 | `a2a018d64` |
+| 966 | 哥德巴赫 | [`BsdClosureRadcomDerivRightShift`](lean/Conjectures/Goldbach/BsdClosureRadcomDerivRightShift.lean) | 12 | 0 | `32afe6cbf` |
+| 967 | 哥德巴赫 | [`BsdClosureEcSlopeOfNe`](lean/Conjectures/Goldbach/BsdClosureEcSlopeOfNe.lean) | 12 | 0 | `bffe10dbf` |
+| 968 | MOLS(10) | [`GradientDescentLemma`](lean/Conjectures/MolsTen/GradientDescentLemma.lean) | 12 | 0 | `0a216ca8a` |
+| 969 | 广义拉马努金猜想 | [`OpenOrbit`](lean/Conjectures/GeneralizedRamanujan/OpenOrbit.lean) | 12 | 0 | `597fa2a52` |
+| 970 | 朗兰兹纲领 | [`TensorSpectrum`](lean/Conjectures/Langlands/TensorSpectrum.lean) | 12 | 0 | `22d571bd0` |
+| 971 | 朗兰兹纲领 | [`CocycleLaw`](lean/Conjectures/Langlands/CocycleLaw.lean) | 12 | 0 | `055b4755e` |
+| 972 | 朗兰兹纲领（反驳） | [`Refute1ae7de938d8943b77b773b2a`](lean/Conjectures/Cuts/Refute1ae7de938d8943b77b773b2a.lean) | 12 | 0 | `3fbc877f2` |
+| 973 | MOLS(10) | [`SpectralNormalizationScalingBound`](lean/Conjectures/MolsTen/SpectralNormalizationScalingBound.lean) | 12 | 0 | `f5537f85f` |
+| 974 | MOLS(10) | [`LsmCompactionGeometricBound`](lean/Conjectures/MolsTen/LsmCompactionGeometricBound.lean) | 12 | 0 | `9e107d51f` |
+| 975 | MOLS(10) | [`AdaptiveComputationHaltingBound`](lean/Conjectures/MolsTen/AdaptiveComputationHaltingBound.lean) | 12 | 0 | `459753a19` |
+| 976 | 中心手稿 | [`HqqPairedTwistsPtWitnessNe`](lean/Conjectures/CenterManuscripts/HqqPairedTwistsPtWitnessNe.lean) | 12 | 0 | `cd05982ee` |
+| 977 | 哥德巴赫 | [`LiLiuMissPositiveRankCertificate`](lean/Conjectures/Goldbach/LiLiuMissPositiveRankCertificate.lean) | 12 | 0 | `829355f56` |
+| 978 | 哥德巴赫 | [`BlueType2B22FarGapResidualCertificate`](lean/Conjectures/Goldbach/BlueType2B22FarGapResidualCertificate.lean) | 12 | 0 | `6a1309645` |
+| 979 | 哥德巴赫 | [`TernaryWitnessPrimeMidpointInsertionCertificate`](lean/Conjectures/Goldbach/TernaryWitnessPrimeMidpointInsertionCertificate.lean) | 12 | 0 | `aa8ee0135` |
+| 980 | 哥德巴赫 | [`B13NondividingResidueOuterCertificate`](lean/Conjectures/Goldbach/B13NondividingResidueOuterCertificate.lean) | 12 | 0 | `8cfeebf09` |
+| 981 | 哥德巴赫 | [`Red2SemiprimeDiagonalDivisor`](lean/Conjectures/Goldbach/Red2SemiprimeDiagonalDivisor.lean) | 12 | 0 | `497c1f948` |
+| 982 | 哥德巴赫 | [`AlpogeDirectParityDivisorScale`](lean/Conjectures/Goldbach/AlpogeDirectParityDivisorScale.lean) | 12 | 0 | `7cbf8b453` |
+| 983 | 哥德巴赫 | [`AnfMinpGranvillePartitionParitySqueeze`](lean/Conjectures/Goldbach/AnfMinpGranvillePartitionParitySqueeze.lean) | 12 | 0 | `90891125d` |
+| 984 | 哥德巴赫 | [`ExploreSelbergSieveBinaryGoldbachFactorFourVsTwo`](lean/Conjectures/Goldbach/ExploreSelbergSieveBinaryGoldbachFactorFourVsTwo.lean) | 11 | 0 | `d6a9607bd` |
+| 985 | 哥德巴赫 | [`LiouvilleCubeEqualsSelf`](lean/Conjectures/Goldbach/LiouvilleCubeEqualsSelf.lean) | 11 | 0 | `34865f1a6` |
+| 986 | BSD 猜想 | [`ShaAvStarEuclideanCircumcenterpoint`](lean/Conjectures/Bsd/ShaAvStarEuclideanCircumcenterpoint.lean) | 11 | 3 | `ece6175c0` |
+| 987 | 哥德巴赫的另一猜想 | [`PortFiniteOfThirdException`](lean/Conjectures/GoldbachOther/PortFiniteOfThirdException.lean) | 11 | 0 | `b9a48fdd7` |
+| 988 | 哥德巴赫 | [`LiouvilleSquareCofactorInvariant`](lean/Conjectures/Goldbach/LiouvilleSquareCofactorInvariant.lean) | 10 | 0 | `08e201aed` |
+| 989 | BSD 猜想 | [`ShaAvStarEuclideanBrianchon`](lean/Conjectures/Bsd/ShaAvStarEuclideanBrianchon.lean) | 10 | 3 | `7eab994f7` |
+| 990 | MOLS(10) | [`LittleLawOccupancyCounting`](lean/Conjectures/MolsTen/LittleLawOccupancyCounting.lean) | 10 | 0 | `babc5e670` |
+| 991 | BSD 猜想 | [`ShaAvStarEuclideanPoncelet`](lean/Conjectures/Bsd/ShaAvStarEuclideanPoncelet.lean) | 10 | 3 | `0911adbc7` |
+| 992 | 哥德巴赫 | [`RoughGaussianFirstMassLowerCertificate`](lean/Conjectures/Goldbach/RoughGaussianFirstMassLowerCertificate.lean) | 10 | 0 | `a83b7492f` |
+| 993 | 哥德巴赫 | [`PythagoreanShiftSharedMarginalsCertificate`](lean/Conjectures/Goldbach/PythagoreanShiftSharedMarginalsCertificate.lean) | 10 | 0 | `8a9602df3` |
+| 994 | 哥德巴赫 | [`BlueCentralChenSmallFactorCapCertificate`](lean/Conjectures/Goldbach/BlueCentralChenSmallFactorCapCertificate.lean) | 10 | 0 | `341323d5d` |
+| 995 | 哥德巴赫 | [`R32OrderedPrimePairWindow`](lean/Conjectures/Goldbach/R32OrderedPrimePairWindow.lean) | 10 | 0 | `d3349bc6e` |
+| 996 | 哥德巴赫 | [`RedARoughThreeFactorProductSandwich`](lean/Conjectures/Goldbach/RedARoughThreeFactorProductSandwich.lean) | 10 | 0 | `164be84b5` |
+| 997 | 哥德巴赫 | [`ExploreOfflineZeroFractionSymmetryPairingBound`](lean/Conjectures/Goldbach/ExploreOfflineZeroFractionSymmetryPairingBound.lean) | 9 | 0 | `397a1c637` |
+| 998 | 哥德巴赫 | [`LiouvilleFourthPowerUnitSign`](lean/Conjectures/Goldbach/LiouvilleFourthPowerUnitSign.lean) | 9 | 0 | `4b3e3236a` |
+| 999 | 哥德巴赫 | [`LiouvilleSquaredSquareSign`](lean/Conjectures/Goldbach/LiouvilleSquaredSquareSign.lean) | 9 | 0 | `f6e7d9a04` |
+| 1000 | BSD 猜想 | [`UpperAsmCoreAirportV1`](lean/Conjectures/Bsd/UpperAsmCoreAirportV1.lean) | 9 | 1 | `bd7ef222b` |
+| 1001 | MOLS(10) | [`ChebyshevSumInequality`](lean/Conjectures/MolsTen/ChebyshevSumInequality.lean) | 9 | 0 | `509f57e18` |
+| 1002 | 广义拉马努金猜想 | [`CompactReflection`](lean/Conjectures/GeneralizedRamanujan/CompactReflection.lean) | 9 | 0 | `a8b96b35d` |
+| 1003 | MOLS(10) | [`ShamirSecretSharingThresholdCountingBound`](lean/Conjectures/MolsTen/ShamirSecretSharingThresholdCountingBound.lean) | 9 | 0 | `776ccf6ee` |
+| 1004 | BSD 猜想 | [`ShaAvStarEuclideanSine`](lean/Conjectures/Bsd/ShaAvStarEuclideanSine.lean) | 9 | 3 | `b24749e16` |
+| 1005 | BSD 猜想 | [`ShaAvStarEuclideanInradius`](lean/Conjectures/Bsd/ShaAvStarEuclideanInradius.lean) | 9 | 3 | `d58c793df` |
+| 1006 | MOLS(10) | [`TransposeOrthogonalityCertificate`](lean/Conjectures/MolsTen/TransposeOrthogonalityCertificate.lean) | 9 | 0 | `12f3972c8` |
+| 1007 | Kourovka 群论问题集 | [`UniformLogClassBoundAbelianConjclassesCardEq`](lean/Conjectures/Kourovka/UniformLogClassBoundAbelianConjclassesCardEq.lean) | 9 | 0 | `550ca7a74` |
+| 1008 | 哥德巴赫 | [`SpectralPolynomialBoxCumulativeResidualCertificate`](lean/Conjectures/Goldbach/SpectralPolynomialBoxCumulativeResidualCertificate.lean) | 9 | 0 | `007d74897` |
+| 1009 | 哥德巴赫 | [`LinnikSinglePowerThirdSupportCertificate`](lean/Conjectures/Goldbach/LinnikSinglePowerThirdSupportCertificate.lean) | 9 | 0 | `6ab2c8060` |
+| 1010 | 哥德巴赫 | [`SynthSelbergUpperSieveMinusSatheP2NetMargin`](lean/Conjectures/Goldbach/SynthSelbergUpperSieveMinusSatheP2NetMargin.lean) | 8 | 0 | `6bd5e8eb7` |
+| 1011 | 哥德巴赫 | [`BsdClosureRadcomAleLe`](lean/Conjectures/Goldbach/BsdClosureRadcomAleLe.lean) | 8 | 0 | `5356311a3` |
+| 1012 | BSD 猜想 | [`ClosureP15RfBound`](lean/Conjectures/Bsd/ClosureP15RfBound.lean) | 8 | 1 | `9c8e31ca8` |
+| 1013 | BSD 猜想 | [`LowerP277C08SplitSpineGlue`](lean/Conjectures/Bsd/LowerP277C08SplitSpineGlue.lean) | 8 | 3 | `e57c99f3e` |
+| 1014 | 经典论文开放问题 | [`MarkelClassSizeBounds`](lean/Conjectures/PaperProblems/MarkelClassSizeBounds.lean) | 8 | 0 | `47433b123` |
+| 1015 | BSD 猜想 | [`UpperEchoFlashResonance`](lean/Conjectures/Bsd/UpperEchoFlashResonance.lean) | 8 | 1 | `33550e3ad` |
+| 1016 | BSD 猜想 | [`UpperAsmCoreFairwayV1`](lean/Conjectures/Bsd/UpperAsmCoreFairwayV1.lean) | 8 | 1 | `1ff852c12` |
+| 1017 | 广义拉马努金猜想 | [`GenericSlice`](lean/Conjectures/GeneralizedRamanujan/GenericSlice.lean) | 8 | 0 | `55604b871` |
+| 1018 | MOLS(10) | [`DouglasRachfordResidualIdentity`](lean/Conjectures/MolsTen/DouglasRachfordResidualIdentity.lean) | 8 | 0 | `fb65814e2` |
+| 1019 | MOLS(10) | [`DiffusionNoiseScheduleProductBound`](lean/Conjectures/MolsTen/DiffusionNoiseScheduleProductBound.lean) | 8 | 0 | `9cf45724b` |
+| 1020 | BSD 猜想 | [`ShaAvStarEuclideanPedalpoint`](lean/Conjectures/Bsd/ShaAvStarEuclideanPedalpoint.lean) | 8 | 3 | `66bb6e311` |
+| 1021 | 中心手稿 | [`HilbertRationalRankFromCertified`](lean/Conjectures/CenterManuscripts/HilbertRationalRankFromCertified.lean) | 8 | 0 | `a34a179a8` |
+| 1022 | 矩阵乘法的乘法次数 | [`RestrictionBilinearCertificate`](lean/Conjectures/MatmulRank/RestrictionBilinearCertificate.lean) | 8 | 0 | `3de5d922f` |
+| 1023 | 经典论文开放问题 | [`MarkelQuotientClassCountLe`](lean/Conjectures/PaperProblems/MarkelQuotientClassCountLe.lean) | 8 | 0 | `3fbe2431f` |
+| 1024 | MOLS(10) | [`DecisionTreeSortingLowerBound`](lean/Conjectures/MolsTen/DecisionTreeSortingLowerBound.lean) | 7 | 0 | `fedb6a060` |
+| 1025 | 哥德巴赫 | [`BlueDyadicRoughDampedMarginCertificate`](lean/Conjectures/Goldbach/BlueDyadicRoughDampedMarginCertificate.lean) | 7 | 0 | `80aaf6da6` |
+| 1026 | 哥德巴赫 | [`LiLiuCoprimePrimeNondivisor`](lean/Conjectures/Goldbach/LiLiuCoprimePrimeNondivisor.lean) | 7 | 0 | `90638bdde` |
+| 1027 | 哥德巴赫 | [`BsdClosureRadcomAleOfEps`](lean/Conjectures/Goldbach/BsdClosureRadcomAleOfEps.lean) | 6 | 0 | `c03b3016e` |
+| 1028 | BSD 猜想 | [`ClosureCohRhoRf`](lean/Conjectures/Bsd/ClosureCohRhoRf.lean) | 6 | 1 | `edf7868ee` |
+| 1029 | BSD 猜想 | [`ClosureCohIsrf`](lean/Conjectures/Bsd/ClosureCohIsrf.lean) | 6 | 1 | `6a584102f` |
+| 1030 | BSD 猜想 | [`ClosureP15RestrictionTheory`](lean/Conjectures/Bsd/ClosureP15RestrictionTheory.lean) | 6 | 1 | `a69f1174a` |
+| 1031 | BSD 猜想 | [`ClosureP15RfDefect`](lean/Conjectures/Bsd/ClosureP15RfDefect.lean) | 6 | 1 | `a0c56977f` |
+| 1032 | BSD 猜想 | [`ClosureP15RfMult`](lean/Conjectures/Bsd/ClosureP15RfMult.lean) | 6 | 1 | `0082dc34b` |
+| 1033 | BSD 猜想 | [`ClosureP15RfRho`](lean/Conjectures/Bsd/ClosureP15RfRho.lean) | 6 | 1 | `18bf2badc` |
+| 1034 | 哥德巴赫 | [`SquaresModEightValues`](lean/Conjectures/Goldbach/SquaresModEightValues.lean) | 6 | 0 | `7529db734` |
+| 1035 | 经典论文开放问题 | [`MarkelClassEquation`](lean/Conjectures/PaperProblems/MarkelClassEquation.lean) | 6 | 0 | `61093e77d` |
+| 1036 | MOLS(10) | [`LawvereFixedPointTheorem`](lean/Conjectures/MolsTen/LawvereFixedPointTheorem.lean) | 6 | 0 | `50dbb31b3` |
+| 1037 | 素性证书 | [`NonresidueCert139104940714063`](lean/Conjectures/PrimeCertificates/NonresidueCert139104940714063.lean) | 6 | 0 | `c2a4ef1c6` |
+| 1038 | MOLS(10) | [`VerletReversibilityIdentity`](lean/Conjectures/MolsTen/VerletReversibilityIdentity.lean) | 6 | 0 | `76620d0e0` |
+| 1039 | 素性证书 | [`Terndet98289070630026311522646756463905514442`](lean/Conjectures/PrimeCertificates/Terndet98289070630026311522646756463905514442.lean) | 6 | 0 | `d0bad39eb` |
+| 1040 | MOLS(10) | [`GradientClippingNormBound`](lean/Conjectures/MolsTen/GradientClippingNormBound.lean) | 6 | 0 | `5da8d208b` |
+| 1041 | 哥德巴赫 | [`FrontierAntispikeShiftTransferCertificate`](lean/Conjectures/Goldbach/FrontierAntispikeShiftTransferCertificate.lean) | 6 | 0 | `5c3b4bf5c` |
+| 1042 | 中心手稿 | [`HqqSeventeenPolyMergeCoeff`](lean/Conjectures/CenterManuscripts/HqqSeventeenPolyMergeCoeff.lean) | 6 | 0 | `8c7ab5b68` |
+| 1043 | 中心手稿 | [`HqqPairedTwistsOkProductSquarefree`](lean/Conjectures/CenterManuscripts/HqqPairedTwistsOkProductSquarefree.lean) | 6 | 0 | `f796e6099` |
+| 1044 | 哥德巴赫 | [`BinaryShiftSharedExponentCertificate`](lean/Conjectures/Goldbach/BinaryShiftSharedExponentCertificate.lean) | 6 | 0 | `417e8f463` |
+| 1045 | 哥德巴赫 | [`Gn24BistableWallNarcissus`](lean/Conjectures/Goldbach/Gn24BistableWallNarcissus.lean) | 6 | 0 | `54c438c00` |
+| 1046 | 经典论文开放问题 | [`MarkelClassSizeCentralizerIndex`](lean/Conjectures/PaperProblems/MarkelClassSizeCentralizerIndex.lean) | 5 | 0 | `24f6010f3` |
+| 1047 | 哥德巴赫 | [`LiLiuCentralPositiveObstructionCertificate`](lean/Conjectures/Goldbach/LiLiuCentralPositiveObstructionCertificate.lean) | 5 | 0 | `1402ad2cf` |
+| 1048 | 哥德巴赫 | [`B12SecondaryVaughanBilateralCertificate`](lean/Conjectures/Goldbach/B12SecondaryVaughanBilateralCertificate.lean) | 5 | 0 | `5b9ee6456` |
+| 1049 | 哥德巴赫 | [`BalancedChenPrimePairsCertificate`](lean/Conjectures/Goldbach/BalancedChenPrimePairsCertificate.lean) | 5 | 0 | `149695b76` |
+| 1050 | 哥德巴赫 | [`CubicBalancedGoldbachValuesCertificate`](lean/Conjectures/Goldbach/CubicBalancedGoldbachValuesCertificate.lean) | 5 | 0 | `c39779f9e` |
+| 1051 | 哥德巴赫 | [`ChenCommonPrimeTwoTargetsCertificate`](lean/Conjectures/Goldbach/ChenCommonPrimeTwoTargetsCertificate.lean) | 5 | 0 | `7d85ef71e` |
+| 1052 | 哥德巴赫 | [`ChenShortTargetWindowCertificate`](lean/Conjectures/Goldbach/ChenShortTargetWindowCertificate.lean) | 5 | 0 | `2842d6d33` |
+| 1053 | 哥德巴赫 | [`ChenTwoFactorWindowsCertificate`](lean/Conjectures/Goldbach/ChenTwoFactorWindowsCertificate.lean) | 5 | 0 | `3279fba5e` |
+| 1054 | 哥德巴赫 | [`BlueHeckeFiberShortDisplacementsCertificate`](lean/Conjectures/Goldbach/BlueHeckeFiberShortDisplacementsCertificate.lean) | 5 | 0 | `5cffc1fe0` |
+| 1055 | 哥德巴赫 | [`BlueRomanovLocalSmallShiftPairsCertificate`](lean/Conjectures/Goldbach/BlueRomanovLocalSmallShiftPairsCertificate.lean) | 5 | 0 | `4a827163f` |
+| 1056 | 哥德巴赫 | [`RomanovSeparatedBandSupportCertificate`](lean/Conjectures/Goldbach/RomanovSeparatedBandSupportCertificate.lean) | 5 | 0 | `b307f2563` |
+| 1057 | 哥德巴赫 | [`LinnikSinglePowerEscapeAtDoubleMissesCertificate`](lean/Conjectures/Goldbach/LinnikSinglePowerEscapeAtDoubleMissesCertificate.lean) | 5 | 0 | `6e6d98a87` |
+| 1058 | 哥德巴赫 | [`FixedWheelRenewalGapDriftCertificate`](lean/Conjectures/Goldbach/FixedWheelRenewalGapDriftCertificate.lean) | 5 | 0 | `c86b78a1a` |
+| 1059 | 哥德巴赫 | [`EisensteinTernaryGoldbachCertificate`](lean/Conjectures/Goldbach/EisensteinTernaryGoldbachCertificate.lean) | 5 | 0 | `9a89fe5a7` |
+| 1060 | 哥德巴赫 | [`PrimorialPrimitiveParityBlockEnergyCertificate`](lean/Conjectures/Goldbach/PrimorialPrimitiveParityBlockEnergyCertificate.lean) | 5 | 0 | `77c9d36fa` |
+| 1061 | 哥德巴赫 | [`GaussianNormPrimeAngleMinorTransferCertificate`](lean/Conjectures/Goldbach/GaussianNormPrimeAngleMinorTransferCertificate.lean) | 5 | 0 | `8470e07e0` |
+| 1062 | 哥德巴赫 | [`LiLiuSplitTwistedPairMassBudgetCertificate`](lean/Conjectures/Goldbach/LiLiuSplitTwistedPairMassBudgetCertificate.lean) | 5 | 0 | `d60bda85e` |
+| 1063 | 哥德巴赫 | [`LinnikOneCarryShortPrimeFirstMomentCertificate`](lean/Conjectures/Goldbach/LinnikOneCarryShortPrimeFirstMomentCertificate.lean) | 5 | 0 | `ed6820364` |
+| 1064 | 哥德巴赫 | [`Watt1995MultiplicativeExceptionalMaassLargeSieveCertificate`](lean/Conjectures/Goldbach/Watt1995MultiplicativeExceptionalMaassLargeSieveCertificate.lean) | 5 | 0 | `8e5205b1f` |
+| 1065 | 哥德巴赫 | [`GouModFourBalancedMultiplierDispersionCertificate`](lean/Conjectures/Goldbach/GouModFourBalancedMultiplierDispersionCertificate.lean) | 5 | 0 | `0c96420cc` |
+| 1066 | 哥德巴赫 | [`AntQneg7QuadrantBinaryConjectureCertificate`](lean/Conjectures/Goldbach/AntQneg7QuadrantBinaryConjectureCertificate.lean) | 5 | 0 | `501ce7241` |
+| 1067 | 哥德巴赫 | [`AlpogeDyadicOddZeroAdditiveWindowCertificate`](lean/Conjectures/Goldbach/AlpogeDyadicOddZeroAdditiveWindowCertificate.lean) | 5 | 0 | `5e8e6def2` |
+| 1068 | 哥德巴赫 | [`AlpogeDetectiveCubicTraceLowerTransferCertificate`](lean/Conjectures/Goldbach/AlpogeDetectiveCubicTraceLowerTransferCertificate.lean) | 5 | 0 | `09b6d40cc` |
+| 1069 | 哥德巴赫 | [`CkSqrtUnconditionalLiouvilleCertificate`](lean/Conjectures/Goldbach/CkSqrtUnconditionalLiouvilleCertificate.lean) | 5 | 0 | `907056b50` |
+| 1070 | 哥德巴赫 | [`AnfLemoineOddPrimesOpenCertificate`](lean/Conjectures/Goldbach/AnfLemoineOddPrimesOpenCertificate.lean) | 5 | 0 | `63ee0f384` |
+| 1071 | 哥德巴赫 | [`FiniteStandardMiddleTo3999999999857269825Certificate`](lean/Conjectures/Goldbach/FiniteStandardMiddleTo3999999999857269825Certificate.lean) | 5 | 0 | `f42ac83e0` |
+| 1072 | 哥德巴赫 | [`NtqLegFixedCertificate`](lean/Conjectures/Goldbach/NtqLegFixedCertificate.lean) | 5 | 0 | `230a7eced` |
+| 1073 | 哥德巴赫 | [`Gn10RamseyFusionCertificate`](lean/Conjectures/Goldbach/Gn10RamseyFusionCertificate.lean) | 5 | 0 | `650355c3e` |
+| 1074 | 哥德巴赫 | [`Gn25AdaptiveSecondOrderBalanceCertificate`](lean/Conjectures/Goldbach/Gn25AdaptiveSecondOrderBalanceCertificate.lean) | 5 | 0 | `d02241b20` |
+| 1075 | 哥德巴赫 | [`Gn37StackedGraphGenusCertificate`](lean/Conjectures/Goldbach/Gn37StackedGraphGenusCertificate.lean) | 5 | 0 | `45ae0d8a1` |
+| 1076 | 样本压缩猜想 | [`UniformRoundingS7LatestTightenedWinnerCertificate`](lean/Conjectures/SampleCompression/UniformRoundingS7LatestTightenedWinnerCertificate.lean) | 5 | 0 | `16e89a423` |
+| 1077 | 哥德巴赫 | [`Gn57ScaledBinaryMantissaCertificate`](lean/Conjectures/Goldbach/Gn57ScaledBinaryMantissaCertificate.lean) | 5 | 0 | `0e1d3d2f8` |
+| 1078 | 哥德巴赫 | [`Gs10InteriorLaneFaultCoreCertificate`](lean/Conjectures/Goldbach/Gs10InteriorLaneFaultCoreCertificate.lean) | 5 | 0 | `b8e7e06b1` |
+| 1079 | 哥德巴赫 | [`ExplorepDOctantPrimeFloorCertificate`](lean/Conjectures/Goldbach/ExplorepDOctantPrimeFloorCertificate.lean) | 5 | 0 | `74d6fbfef` |
+| 1080 | 哥德巴赫 | [`Gn06InversePermutationPatternCertificate`](lean/Conjectures/Goldbach/Gn06InversePermutationPatternCertificate.lean) | 5 | 0 | `be7536739` |
+| 1081 | 哥德巴赫 | [`LiouvilleCorrelationLimsupUnboundedWindowRecord`](lean/Conjectures/Goldbach/LiouvilleCorrelationLimsupUnboundedWindowRecord.lean) | 5 | 0 | `64386106c` |
+| 1082 | 哥德巴赫 | [`TernaryWitnessPrimeMidpointInsertionMidNote`](lean/Conjectures/Goldbach/TernaryWitnessPrimeMidpointInsertionMidNote.lean) | 5 | 0 | `d71d8547c` |
+| 1083 | 哥德巴赫 | [`LiuSmoothBformWeightedNote`](lean/Conjectures/Goldbach/LiuSmoothBformWeightedNote.lean) | 5 | 0 | `715cd1848` |
+| 1084 | 哥德巴赫 | [`TmGoldbach15BlankSearchSingletonList`](lean/Conjectures/Goldbach/TmGoldbach15BlankSearchSingletonList.lean) | 5 | 0 | `367596efa` |
+| 1085 | 样本压缩猜想 | [`UniformRoundingS7SharpenedWinnerCertificate`](lean/Conjectures/SampleCompression/UniformRoundingS7SharpenedWinnerCertificate.lean) | 5 | 0 | `85ecc5692` |
+| 1086 | 哥德巴赫 | [`TmGoldbach14BlankSearchOrchard`](lean/Conjectures/Goldbach/TmGoldbach14BlankSearchOrchard.lean) | 5 | 0 | `64f69e1a4` |
+| 1087 | 样本压缩猜想 | [`UniformRoundingS7FreshlyTightenedWinnerCertificate`](lean/Conjectures/SampleCompression/UniformRoundingS7FreshlyTightenedWinnerCertificate.lean) | 5 | 0 | `8adb75205` |
+| 1088 | 素性证书 | [`Pellcert3145957432880439877573562749820930923`](lean/Conjectures/PrimeCertificates/Pellcert3145957432880439877573562749820930923.lean) | 4 | 0 | `0db60c968` |
+| 1089 | 素性证书 | [`Pellcert1960496018625847459087726827123457296`](lean/Conjectures/PrimeCertificates/Pellcert1960496018625847459087726827123457296.lean) | 4 | 0 | `a662c94bd` |
+| 1090 | 中心手稿 | [`HqqSeventeenPolyConst`](lean/Conjectures/CenterManuscripts/HqqSeventeenPolyConst.lean) | 4 | 0 | `fab244451` |
+| 1091 | 中心手稿 | [`HilbertEllipticDecidablePred`](lean/Conjectures/CenterManuscripts/HilbertEllipticDecidablePred.lean) | 4 | 0 | `2e90484e9` |
+| 1092 | 哥德巴赫 | [`RoughFifthTwoPositiveWeightsSemiprimeNullCertificate`](lean/Conjectures/Goldbach/RoughFifthTwoPositiveWeightsSemiprimeNullCertificate.lean) | 4 | 0 | `d760c2d89` |
 
 ### B. 独立完证并严格核验 — 按代码规模前 25 篇（共 120 篇，11,707 行）
 
@@ -1268,11 +1280,11 @@
 
 请在上游仓库的 `lean/` 目录中执行下列命令。部分合入文件含有 Lean 风格或弃用警告。复现独立完证的严格检查时，另加 `-DwarningAsError=true`。
 
-- **独立 Mathlib 模块（`社区依赖 = 0`，共 964 篇）**：
+- **独立 Mathlib 模块（`社区依赖 = 0`，共 972 篇）**：
   ```bash
   lake env lean path/to/AI4Math/lean/Conjectures/<Desk>/<Module>.lean
   ```
-- **依赖社区前置模块（`社区依赖 > 0`，共 239 篇）**：
+- **依赖社区前置模块（`社区依赖 > 0`，共 240 篇）**：
   将文件复制至上游仓库对应 commit（见 [`manifest.json`](manifest.json)）或更新版本的 `lean/Conjectures/<Desk>/` 目录后运行：
   ```bash
   lake env lean Conjectures/<Desk>/<Module>.lean

@@ -9,11 +9,11 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "total_proofs": 1203,
-  "merged_upstream_count": 1083,
+  "total_proofs": 1212,
+  "merged_upstream_count": 1092,
   "independent_verified_count": 120,
-  "standalone_mathlib_count": 964,
-  "total_lines": 193595,
+  "standalone_mathlib_count": 972,
+  "total_lines": 194727,
   "proofs": [
     {
       "gap_id": "L-goldbach-alpoge-liu-chen-buthe-weighted-theta-discrepancy",
@@ -14960,6 +14960,116 @@
       "standalone_mathlib": true,
       "upstream_commit": "0442b60ba",
       "upstream_commit_full": "0442b60ba7a495fbf1cb7749c8ce42833b226526"
+    },
+    {
+      "gap_id": "L-langlands-bridges-v4-global-reductive-hopf-presentation",
+      "module": "Conjectures.LanglandsBridges.V4GlobalReductiveHopfPresentation",
+      "file": "lean/Conjectures/LanglandsBridges/V4GlobalReductiveHopfPresentation.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 140,
+      "community_imports": [
+        "Conjectures.LanglandsBridges.V4GeometricNormalPSubgroups"
+      ],
+      "standalone_mathlib": false,
+      "upstream_commit": "b5defec31",
+      "upstream_commit_full": "b5defec31c8ccd70efa82788d01288a7250be3fc"
+    },
+    {
+      "gap_id": "L-goldbach-sparsej4-cyclic-energy",
+      "module": "Conjectures.Goldbach.Sparsej4CyclicEnergy",
+      "file": "lean/Conjectures/Goldbach/Sparsej4CyclicEnergy.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 85,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "61579c671",
+      "upstream_commit_full": "61579c6718c91d6135a96e851de4e46d3b3ab604"
+    },
+    {
+      "gap_id": "L-goldbach-allq-cubic-jet",
+      "module": "Conjectures.Goldbach.AllqCubicJet",
+      "file": "lean/Conjectures/Goldbach/AllqCubicJet.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 163,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "fcdd8132d",
+      "upstream_commit_full": "fcdd8132d88bf5fc5416774b2bb4ba8470aac258"
+    },
+    {
+      "gap_id": "L-goldbach-allq-hankel-tail",
+      "module": "Conjectures.Goldbach.AllqHankelTail",
+      "file": "lean/Conjectures/Goldbach/AllqHankelTail.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 187,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "79113dcaa",
+      "upstream_commit_full": "79113dcaa1fa06829ee376d39c4adee2b0cf2437"
+    },
+    {
+      "gap_id": "L-eh-moment-frontier-younglogfree-mertens-balance",
+      "module": "Conjectures.EhMomentFrontier.YounglogfreeMertensBalance",
+      "file": "lean/Conjectures/EhMomentFrontier/YounglogfreeMertensBalance.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 146,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "148571e7d",
+      "upstream_commit_full": "148571e7dda2e943743ef4a03551555484f52fae"
+    },
+    {
+      "gap_id": "L-eh-moment-frontier-younglogfree-conductors",
+      "module": "Conjectures.EhMomentFrontier.YounglogfreeConductors",
+      "file": "lean/Conjectures/EhMomentFrontier/YounglogfreeConductors.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 95,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "63c4af1e5",
+      "upstream_commit_full": "63c4af1e572aa1933e16180479a3ec2b07171b88"
+    },
+    {
+      "gap_id": "L-eh-moment-frontier-younglogfree-kernel-curvature",
+      "module": "Conjectures.EhMomentFrontier.YounglogfreeKernelCurvature",
+      "file": "lean/Conjectures/EhMomentFrontier/YounglogfreeKernelCurvature.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 153,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b30864c88",
+      "upstream_commit_full": "b30864c88d28c7e0241c9df8dfe15155834cfe42"
+    },
+    {
+      "gap_id": "L-goldbach-allq-main-assembly",
+      "module": "Conjectures.Goldbach.AllqMainAssembly",
+      "file": "lean/Conjectures/Goldbach/AllqMainAssembly.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 72,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "b8c67c332",
+      "upstream_commit_full": "b8c67c33251accdd65ecdbc849a3d4d9ce53c4d2"
+    },
+    {
+      "gap_id": "L-eh-moment-frontier-younglogfree-main-assembly",
+      "module": "Conjectures.EhMomentFrontier.YounglogfreeMainAssembly",
+      "file": "lean/Conjectures/EhMomentFrontier/YounglogfreeMainAssembly.lean",
+      "status": "merged_upstream",
+      "date": "2027-01-02",
+      "lines": 91,
+      "community_imports": [],
+      "standalone_mathlib": true,
+      "upstream_commit": "ad64a9c3f",
+      "upstream_commit_full": "ad64a9c3fb2e7207b1ae1fbf0b17ce7c77033c93"
     }
   ],
   "desks_merged_upstream": {
@@ -14987,6 +15097,10 @@
       "count": 24,
       "lines": 5653
     },
+    "EhMomentFrontier": {
+      "count": 4,
+      "lines": 485
+    },
     "Erdos": {
       "count": 44,
       "lines": 21216
@@ -15004,8 +15118,8 @@
       "lines": 1847
     },
     "Goldbach": {
-      "count": 268,
-      "lines": 47383
+      "count": 272,
+      "lines": 47890
     },
     "GoldbachOther": {
       "count": 1,
@@ -15020,8 +15134,8 @@
       "lines": 218
     },
     "LanglandsBridges": {
-      "count": 169,
-      "lines": 15616
+      "count": 170,
+      "lines": 15756
     },
     "Legendre": {
       "count": 1,
